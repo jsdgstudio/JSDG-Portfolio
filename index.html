@@ -1,32 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-    <link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
 
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<head>
+  <link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style>
-  :root {
-    --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji",
-      "Segoe UI Symbol","Noto Color Emoji", sans-serif;
-  }
-</style>
-    
-    <title>JSDG Portfolio</title> 
+    :root {
+      --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji",
+        "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
+    }
+  </style>
+
+  <title>JSDG Portfolio</title>
 </head>
 
 <body class="min-h-screen flex flex-col bg-gradient-to-b from-[#161616] to-black font-sans text-neutral-200">
 
   <div class="relative min-h-[80vh] overflow-hidden">
     <div class="pointer-events-none absolute inset-0 -z-10">
-      <video class="w-full h-full object-cover" autoplay muted loop playsinline>
+      <video class="w-full h-full object-cover" style="filter: brightness(0.8);" autoplay muted loop playsinline>
         <source src="Assets/bg.mp4" type="video/mp4" />
       </video>
       <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-[#161616]/40 to-black/70"></div>
@@ -41,7 +42,7 @@
         backdrop-filter: blur(8px);
         padding: 1rem 0;
       }
-      
+
       .header-content {
         display: flex;
         justify-content: space-between;
@@ -50,19 +51,19 @@
         margin: 0 auto;
         padding: 0 1.5rem;
       }
-      
+
       .logo-container {
         display: flex;
         align-items: center;
         gap: 0.75rem;
       }
-      
+
       .logo-text {
         font-weight: 700;
         font-size: 1.5rem;
         color: white;
       }
-      
+
       .logo-img {
         height: 2.5rem;
         width: auto;
@@ -84,7 +85,7 @@
         height: auto;
         display: block;
       }
-      
+
       #menu-toggle {
         display: flex;
         flex-direction: column;
@@ -96,7 +97,7 @@
         cursor: pointer;
         padding: 0;
       }
-      
+
       .menu-line {
         display: block;
         width: 100%;
@@ -104,13 +105,13 @@
         background-color: white;
         transition: all 0.3s ease;
       }
-      
+
       .nav-links {
         display: none;
         gap: 1.5rem;
         padding: 1rem 0;
       }
-      
+
       .nav-links.active {
         display: flex !important;
         flex-direction: column;
@@ -123,12 +124,12 @@
         backdrop-filter: blur(8px);
         z-index: 1000;
       }
-      
+
       @media (min-width: 768px) {
         #menu-toggle {
           display: none;
         }
-        
+
         .nav-links {
           display: flex;
           position: static;
@@ -138,7 +139,7 @@
           box-shadow: none;
         }
       }
-      
+
       .nav-link {
         color: #e5e7eb;
         font-size: 0.875rem;
@@ -146,12 +147,12 @@
         text-decoration: none;
         transition: color 0.2s ease;
       }
-      
+
       .nav-link:hover {
         color: white;
         text-decoration: underline;
       }
-      
+
       .lang-toggle {
         font-size: 0.75rem;
         color: #d1d5db;
@@ -159,7 +160,7 @@
         text-decoration: none;
         transition: color 0.2s ease;
       }
-      
+
       .lang-toggle:hover {
         color: white;
         text-decoration: underline;
@@ -172,13 +173,13 @@
           <img src="Assets/JSDG-01.svg" alt="JSDG Logo" class="logo-img">
           <h1 class="logo-text">JSDG</h1>
         </div>
-        
+
         <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-menu">
           <span class="menu-line"></span>
           <span class="menu-line"></span>
           <span class="menu-line"></span>
         </button>
-        
+
         <nav id="primary-menu" class="nav-links" aria-label="Main navigation">
           <a href="#" class="nav-link" id="nav-home">Inicio</a>
           <a href="#" class="nav-link" id="nav-portfolio">Portfolio</a>
@@ -201,12 +202,10 @@
           Diseño experiencias que conectan personas, ideas y tecnología.
         </p>
         <div class="flex flex-col items-center gap-2">
-          <a 
-            id="hero-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20quisiera%20cotizar%20un%20proyecto" 
+          <a id="hero-cta"
+            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20quisiera%20cotizar%20un%20proyecto"
             target="blank"
-            class="md:text-xl text-center px-6 py-2 border border-white rounded-full transition-opacity duration-200 inline-block"
-          >
+            class="md:text-xl text-center px-6 bg-white text-black py-2 border border-white rounded-full transition-opacity duration-200 inline-block">
             Hablemos sobre tu proyecto
           </a>
           <button id="lang-toggle" class="lang-toggle tracking-[0.2em]">
@@ -217,16 +216,45 @@
     </main>
   </div>
 
+  <section id="spline-section"
+    class="relative w-full h-[550px] md:h-[650px] lg:h-[700px] overflow-hidden bg-transparent">
+    <div class="w-full h-full">
+      <iframe src="https://my.spline.design/cubic-qDw9VirTV5Ces3766wvkblvB/" frameborder="0" width="100%"
+        height="100%"></iframe>
+    </div>
+    <div id="spline-content"
+      class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-8 p-4">
+      <h2
+        class="text-white font-black tracking-tight text-center leading-none spline-title-text drop-shadow-2xl max-w-4xl">
+        DISEÑO QUE <br /> <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">COBRA
+          VIDA</span>
+      </h2>
+      <p class="text-neutral-300 text-lg md:text-xl max-w-2xl text-center font-light tracking-wide drop-shadow-md">
+        Fusionando creatividad y tecnología para crear experiencias digitales inolvidables.
+      </p>
+      <a href="#nav-portfolio"
+        class="pointer-events-auto group relative px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.4)]">
+        <span class="relative z-10">Ver Portafolio</span>
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-purple-100 to-pink-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        </div>
+      </a>
+    </div>
+  </section>
+
   <style>
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateX(-10px); }
-      to { opacity: 1; transform: translateX(0); }
+    .spline-title-text {
+      font-size: clamp(2.5rem, 8vw, 6rem);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
     }
 
     .service-card-laser {
       position: relative;
       overflow: hidden;
-      border-color: rgba(168, 85, 247, 0.45); /* morado base */
+      border-color: rgba(168, 85, 247, 0.45);
+      /* morado base */
       box-shadow: 0 18px 45px rgba(15, 23, 42, 0.7);
       transition:
         box-shadow 0.3s ease,
@@ -275,7 +303,8 @@
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-     <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service1-title" class="text-lg font-semibold">Starter – Landing Page</h3>
@@ -294,18 +323,17 @@
           <li id="service1-b3">• Entrega en 5 días hábiles</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service1-cta"
+          <a id="service1-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Starter%20%E2%80%93%20Landing%20Page"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Contratar Landing
           </a>
         </div>
       </article>
 
-      <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service2-title" class="text-lg font-semibold">Professional – Sitio Corporativo</h3>
@@ -324,18 +352,17 @@
           <li id="service2-b3">• Capacitación básica para actualizaciones</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service2-cta"
+          <a id="service2-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Professional%20%E2%80%93%20Sitio%20Corporativo"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Crear mi sitio
           </a>
         </div>
       </article>
 
-     <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service3-title" class="text-lg font-semibold">Advanced – WordPress + Blog</h3>
@@ -354,18 +381,17 @@
           <li id="service3-b3">• 2 sesiones de soporte post-lanzamiento</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service3-cta"
+          <a id="service3-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Advanced%20%E2%80%93%20WordPress%20%2B%20Blog"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Solicitar cotización
           </a>
         </div>
       </article>
 
-      <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service4-title" class="text-lg font-semibold">Branding – Identidad de Marca</h3>
@@ -384,18 +410,17 @@
           <li id="service4-b3">• Plantillas editables</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service4-cta"
+          <a id="service4-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Branding%20%E2%80%93%20Identidad%20de%20Marca"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Hablemos de branding
           </a>
         </div>
       </article>
 
-      <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service5-title" class="text-lg font-semibold">Contenido Digital – Packs</h3>
@@ -413,18 +438,17 @@
           <li id="service5-b2">• Entrega editable y guía visual</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service5-cta"
+          <a id="service5-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Contenido%20Digital%20%E2%80%93%20Packs"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Contratar contenido
           </a>
         </div>
       </article>
 
-      <article class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
+      <article
+        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
         <header class="flex items-start justify-between gap-4">
           <div>
             <h3 id="service6-title" class="text-lg font-semibold">Soporte y Mantenimiento</h3>
@@ -442,12 +466,10 @@
           <li id="service6-b2">• Subida de contenido y backups</li>
         </ul>
         <div class="mt-5">
-          <a
-            id="service6-cta"
+          <a id="service6-cta"
             href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Soporte%20y%20Mantenimiento"
             target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors"
-          >
+            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
             Contratar soporte
           </a>
         </div>
@@ -462,149 +484,189 @@
         <a href="#" id="footer-projects" class="hover:text-white transition-colors">Proyectos</a>
         <a href="#" id="footer-services" class="hover:text-white transition-colors">Servicios</a>
         <a href="#" id="footer-blog" class="hover:text-white transition-colors">Blog</a>
-        <a href="mailto:jsdg.studio@gmail.com" id="footer-contact" class="hover:text-white transition-colors">Contacto</a>
+        <a href="mailto:jsdg.studio@gmail.com" id="footer-contact"
+          class="hover:text-white transition-colors">Contacto</a>
       </nav>
       <div class="mt-6 flex justify-center gap-5">
-        <a href="https://www.linkedin.com/in/jssdg/" aria-label="LinkedIn" class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.linkedin.com/in/jssdg/" aria-label="LinkedIn"
+          class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
-            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9z"/>
+            <path
+              d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9z" />
           </svg>
         </a>
-        <a href="https://www.behance.net/jaimesilva" aria-label="Behance" class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" class="h-5 w-5" aria-hidden="true" focusable="false">
-            <path d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04v0c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z"/>
-            <path d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z"/>
-            <path d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z"/>
-            <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
+        <a href="https://www.behance.net/jaimesilva" aria-label="Behance"
+          class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" class="h-5 w-5"
+            aria-hidden="true" focusable="false">
+            <path
+              d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04v0c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z" />
+            <path
+              d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z" />
+            <path
+              d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z" />
+            <path
+              d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z" />
           </svg>
-        </a>
-      </div>
-      <p class="mt-6 text-center text-xs text-neutral-400">Jaime Silva | JSDG | 2025</p>
-    </div>
-  </footer>
 
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const menuToggle = document.getElementById('menu-toggle');
-    const primaryMenu = document.getElementById('primary-menu');
-    
-    if (menuToggle && primaryMenu) {
-      menuToggle.addEventListener('click', function() {
-        const isExpanded = this.getAttribute('aria-expanded') === 'true' || false;
-        this.setAttribute('aria-expanded', !isExpanded);
-        primaryMenu.classList.toggle('active');
-      });
-      
-      const navLinks = primaryMenu.querySelectorAll('.nav-link');
-      navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          if (window.innerWidth < 768) {
-            menuToggle.setAttribute('aria-expanded', 'false');
-            primaryMenu.classList.remove('active');
-          }
-        });
-      });
-    }
+          <script>
+            document.addEventListener('DOMContentLoaded', function () {
+              const menuToggle = document.getElementById('menu-toggle');
+              const primaryMenu = document.getElementById('primary-menu');
 
-    const heroLogo = document.getElementById('hero-logo');
-    if (heroLogo) {
-      window.addEventListener('scroll', () => {
-        const rotation = window.scrollY * 0.3;
-        heroLogo.style.transform = `rotate(${rotation}deg)`;
-        heroLogo.style.transformOrigin = '50% 50%';
-      });
-    }
+              if (menuToggle && primaryMenu) {
+                menuToggle.addEventListener('click', function () {
+                  const isExpanded = this.getAttribute('aria-expanded') === 'true' || false;
+                  this.setAttribute('aria-expanded', !isExpanded);
+                  primaryMenu.classList.toggle('active');
+                });
 
-    const langToggle = document.getElementById('lang-toggle');
-    const heroTitle = document.getElementById('hero-title');
-    const heroSubtitle = document.getElementById('hero-subtitle');
-    const heroCta = document.getElementById('hero-cta');
-    const navHome = document.getElementById('nav-home');
-    const navPortfolio = document.getElementById('nav-portfolio');
-    const navServices = document.getElementById('nav-services');
-    const navAbout = document.getElementById('nav-about');
-    const navContact = document.getElementById('nav-contact');
-    const footerAbout = document.getElementById('footer-about');
-    const footerProjects = document.getElementById('footer-projects');
-    const footerServices = document.getElementById('footer-services');
-    const footerBlog = document.getElementById('footer-blog');
-    const footerContact = document.getElementById('footer-contact');
+                const navLinks = primaryMenu.querySelectorAll('.nav-link');
+                navLinks.forEach(link => {
+                  link.addEventListener('click', () => {
+                    if (window.innerWidth < 768) {
+                      menuToggle.setAttribute('aria-expanded', 'false');
+                      primaryMenu.classList.remove('active');
+                    }
+                  });
+                });
+              }
 
-    let currentLang = 'es';
+              const heroLogo = document.getElementById('hero-logo');
+              if (heroLogo) {
+                window.addEventListener('scroll', () => {
+                  const rotation = window.scrollY * 0.3;
+                  heroLogo.style.transform = `rotate(${rotation}deg)`;
+                  heroLogo.style.transformOrigin = '50% 50%';
+                });
+              }
 
-    const translations = {
-      es: {
-        heroTitle: 'Transformo conceptos en identidad visual',
-        heroSubtitle: 'Diseño experiencias que conectan personas, ideas y tecnología.',
-        heroCta: 'Hablemos sobre tu proyecto',
-        navHome: 'Inicio',
-        navPortfolio: 'Portfolio',
-        navServices: 'Servicios',
-        navAbout: 'Sobre mí',
-        navContact: 'Contacto',
-        footerAbout: 'Sobre mí',
-        footerProjects: 'Proyectos',
-        footerServices: 'Servicios',
-        footerBlog: 'Blog',
-        footerContact: 'Contacto',
-        whatsappText: 'Hola, quisiera cotizar un proyecto'
-      },
-      en: {
-        heroTitle: 'I transform concepts into visual identity',
-        heroSubtitle: 'I design experiences that connect people, ideas and technology.',
-        heroCta: "Let's talk about your project",
-        navHome: 'Home',
-        navPortfolio: 'Portfolio',
-        navServices: 'Services',
-        navAbout: 'About me',
-        navContact: 'Contact',
-        footerAbout: 'About me',
-        footerProjects: 'Projects',
-        footerServices: 'Services',
-        footerBlog: 'Blog',
-        footerContact: 'Contact',
-        whatsappText: "Hi, I'd like to get a quote for a project"
-      }
-    };
+              const langToggle = document.getElementById('lang-toggle');
+              const heroTitle = document.getElementById('hero-title');
+              const heroSubtitle = document.getElementById('hero-subtitle');
+              const heroCta = document.getElementById('hero-cta');
+              const navHome = document.getElementById('nav-home');
+              const navPortfolio = document.getElementById('nav-portfolio');
+              const navServices = document.getElementById('nav-services');
+              const navAbout = document.getElementById('nav-about');
+              const navContact = document.getElementById('nav-contact');
+              const footerAbout = document.getElementById('footer-about');
+              const footerProjects = document.getElementById('footer-projects');
+              const footerServices = document.getElementById('footer-services');
+              const footerBlog = document.getElementById('footer-blog');
+              const footerContact = document.getElementById('footer-contact');
 
-    function setLanguage(lang) {
-      const t = translations[lang];
-      if (!t) return;
+              let currentLang = 'es';
 
-      if (heroTitle) heroTitle.textContent = t.heroTitle;
-      if (heroSubtitle) heroSubtitle.textContent = t.heroSubtitle;
-      if (heroCta) heroCta.textContent = t.heroCta;
-      if (navHome) navHome.textContent = t.navHome;
-      if (navPortfolio) navPortfolio.textContent = t.navPortfolio;
-      if (navServices) navServices.textContent = t.navServices;
-      if (navAbout) navAbout.textContent = t.navAbout;
-      if (navContact) navContact.textContent = t.navContact;
-      if (footerAbout) footerAbout.textContent = t.footerAbout;
-      if (footerProjects) footerProjects.textContent = t.footerProjects;
-      if (footerServices) footerServices.textContent = t.footerServices;
-      if (footerBlog) footerBlog.textContent = t.footerBlog;
-      if (footerContact) footerContact.textContent = t.footerContact;
+              const translations = {
+                es: {
+                  heroTitle: 'Transformo conceptos en identidad visual',
+                  heroSubtitle: 'Diseño experiencias que conectan personas, ideas y tecnología.',
+                  heroCta: 'Hablemos sobre tu proyecto',
+                  navHome: 'Inicio',
+                  navPortfolio: 'Portfolio',
+                  navServices: 'Servicios',
+                  navAbout: 'Sobre mí',
+                  navContact: 'Contacto',
+                  footerAbout: 'Sobre mí',
+                  footerProjects: 'Proyectos',
+                  footerServices: 'Servicios',
+                  footerBlog: 'Blog',
+                  footerContact: 'Contacto',
+                  whatsappText: 'Hola, quisiera cotizar un proyecto'
+                },
+                en: {
+                  heroTitle: 'I transform concepts into visual identity',
+                  heroSubtitle: 'I design experiences that connect people, ideas and technology.',
+                  heroCta: "Let's talk about your project",
+                  navHome: 'Home',
+                  navPortfolio: 'Portfolio',
+                  navServices: 'Services',
+                  navAbout: 'About me',
+                  navContact: 'Contact',
+                  footerAbout: 'About me',
+                  footerProjects: 'Projects',
+                  footerServices: 'Services',
+                  footerBlog: 'Blog',
+                  footerContact: 'Contact',
+                  whatsappText: "Hi, I'd like to get a quote for a project"
+                }
+              };
 
-      if (heroCta) {
-        const baseUrl = 'https://api.whatsapp.com/send?phone=56971075121&text=';
-        const encodedText = encodeURIComponent(t.whatsappText);
-        heroCta.href = baseUrl + encodedText;
-      }
+              function setLanguage(lang) {
+                const t = translations[lang];
+                if (!t) return;
 
-      const htmlEl = document.documentElement;
-      if (htmlEl) {
-        htmlEl.setAttribute('lang', lang === 'es' ? 'es' : 'en');
-      }
-    }
+                if (heroTitle) heroTitle.textContent = t.heroTitle;
+                if (heroSubtitle) heroSubtitle.textContent = t.heroSubtitle;
+                if (heroCta) heroCta.textContent = t.heroCta;
+                if (navHome) navHome.textContent = t.navHome;
+                if (navPortfolio) navPortfolio.textContent = t.navPortfolio;
+                if (navServices) navServices.textContent = t.navServices;
+                if (navAbout) navAbout.textContent = t.navAbout;
+                if (navContact) navContact.textContent = t.navContact;
+                if (footerAbout) footerAbout.textContent = t.footerAbout;
+                if (footerProjects) footerProjects.textContent = t.footerProjects;
+                if (footerServices) footerServices.textContent = t.footerServices;
+                if (footerBlog) footerBlog.textContent = t.footerBlog;
+                if (footerContact) footerContact.textContent = t.footerContact;
 
-    if (langToggle) {
-      langToggle.addEventListener('click', () => {
-        currentLang = currentLang === 'es' ? 'en' : 'es';
-        setLanguage(currentLang);
-      });
-    }
-  });
-</script>
+                if (heroCta) {
+                  const baseUrl = 'https://api.whatsapp.com/send?phone=56971075121&text=';
+                  const encodedText = encodeURIComponent(t.whatsappText);
+                  heroCta.href = baseUrl + encodedText;
+                }
+
+                const htmlEl = document.documentElement;
+                if (htmlEl) {
+                  htmlEl.setAttribute('lang', lang === 'es' ? 'es' : 'en');
+                }
+              }
+
+              if (langToggle) {
+                langToggle.addEventListener('click', () => {
+                  currentLang = currentLang === 'es' ? 'en' : 'es';
+                  setLanguage(currentLang);
+                });
+              }
+
+              const splineSection = document.getElementById('spline-section');
+              const splineContent = document.getElementById('spline-content');
+
+              if (splineSection && splineContent) {
+                // Initial state
+                splineContent.style.opacity = '0';
+
+                window.addEventListener('scroll', () => {
+                  const rect = splineSection.getBoundingClientRect();
+                  const windowHeight = window.innerHeight;
+
+                  // Calculate how far the center of the section is from the center of the viewport
+                  const sectionCenter = rect.top + rect.height / 2;
+                  const viewportCenter = windowHeight / 2;
+                  const distance = Math.abs(viewportCenter - sectionCenter);
+
+                  // Define the range where it should be visible
+                  // Visible when within 40% of viewport height from center
+                  const maxDistance = windowHeight * 0.5;
+
+                  let opacity = 1 - (distance / maxDistance);
+
+                  // Clamp and ease
+                  opacity = Math.max(0, Math.min(1, opacity));
+                  opacity = Math.pow(opacity, 1.5); // Easing for smoother fade
+
+                  splineContent.style.opacity = opacity;
+
+                  // Add subtle parallax/scale effect
+                  const scale = 0.9 + (opacity * 0.1);
+                  const translateY = (viewportCenter - sectionCenter) * 0.1;
+                  splineContent.style.transform = `scale(${scale}) translateY(${translateY}px)`;
+                });
+              }
+            });
+          </script>
 
 </body>
+
 </html>
