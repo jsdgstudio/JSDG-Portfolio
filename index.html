@@ -1,672 +1,920 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <title data-i18n="meta.title">Jaime Silva — Designer &amp; Front-End Developer</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="Assets/JSDG-favicon.svg" type="image/svg+xml">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="canonical" href="https://jsdg-portfolio.vercel.app/" />
+  <link rel="alternate" hreflang="en" href="https://jsdg-portfolio.vercel.app/" />
+  <link rel="alternate" hreflang="es" href="https://jsdg-portfolio.vercel.app/?lang=es" />
+  <link rel="alternate" hreflang="x-default" href="https://jsdg-portfolio.vercel.app/" />
 
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style>
-    :root {
-      --font-sans: "Lato", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-        "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji",
-        "Segoe UI Symbol", "Noto Color Emoji", sans-serif;
-    }
-  </style>
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://jsdg-portfolio.vercel.app/" />
+  <meta property="og:site_name" content="Jaime Silva" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_CL" />
+  <meta property="og:title" content="Jaime Silva — Designer &amp; Front-End Developer" data-i18n-attr="content:meta.title" />
+  <meta property="og:description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <meta property="og:image" content="https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="1280" />
 
-  <title>JSDG Portfolio</title>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jaime Silva — Designer &amp; Front-End Developer" data-i18n-attr="content:meta.title" />
+  <meta name="twitter:description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <meta name="twitter:image" content="https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <script src="i18n.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaime Silva",
+    "url": "https://jsdg-portfolio.vercel.app/",
+    "image": "https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp",
+    "jobTitle": "Designer & Front-End Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "TT estudio"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Concepción",
+      "addressCountry": "CL"
+    },
+    "knowsAbout": [
+      "Design Systems",
+      "Front-End Development",
+      "Product Design",
+      "Brand & Visual Identity",
+      "Editorial Design",
+      "AI Integration"
+    ],
+    "sameAs": [
+      "https://linkedin.com/in/jssdg",
+      "https://behance.net/jaimesilva"
+    ]
+  }
+  </script>
 </head>
+<body>
 
-<body class="min-h-screen flex flex-col bg-gradient-to-b from-[#161616] to-black font-sans text-neutral-200">
-
-  <div class="relative min-h-[80vh] overflow-hidden">
-    <div class="pointer-events-none absolute inset-0 -z-10">
-      <video class="w-full h-full object-cover" style="filter: brightness(0.8);" autoplay muted loop playsinline>
-        <source src="Assets/bg.mp4" type="video/mp4" />
-      </video>
-      <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-[#161616]/40 to-black/70"></div>
-    </div>
-
-    <style>
-      .sticky-header {
-        position: sticky;
-        top: 0;
-        z-index: 50;
-        background-color: transparent;
-        backdrop-filter: blur(8px);
-        padding: 1rem 0;
-      }
-
-      .header-content {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 1.5rem;
-      }
-
-      .logo-container {
-        display: flex;
-        align-items: center;
-        gap: 0.75rem;
-      }
-
-      .logo-text {
-        font-weight: 700;
-        font-size: 1.5rem;
-        color: white;
-      }
-
-      .logo-img {
-        height: 2.5rem;
-        width: auto;
-      }
-
-      .hero-logo-wrapper {
-        width: 120px;
-        height: 120px;
-        margin-left: auto;
-        margin-right: auto;
-        display: flex;
-        padding: 1rem;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .hero-logo-img {
-        width: 100%;
-        height: auto;
-        display: block;
-      }
-
-      #menu-toggle {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        width: 2rem;
-        height: 1.5rem;
-        background: transparent;
-        border: none;
-        cursor: pointer;
-        padding: 0;
-      }
-
-      .menu-line {
-        display: block;
-        width: 100%;
-        height: 2px;
-        background-color: white;
-        transition: all 0.3s ease;
-      }
-
-      .nav-links {
-        display: none;
-        gap: 1.5rem;
-        padding: 1rem 0;
-      }
-
-      .nav-links.active {
-        display: flex !important;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background-color: rgba(0, 0, 0, 0.9);
-        padding: 1.5rem;
-        backdrop-filter: blur(8px);
-        z-index: 1000;
-      }
-
-      @media (min-width: 768px) {
-        #menu-toggle {
-          display: none;
-        }
-
-        .nav-links {
-          display: flex;
-          position: static;
-          flex-direction: row;
-          background: transparent;
-          padding: 0;
-          box-shadow: none;
-        }
-      }
-
-      .nav-link {
-        color: #e5e7eb;
-        font-size: 0.875rem;
-        font-weight: 500;
-        text-decoration: none;
-        transition: color 0.2s ease;
-      }
-
-      .nav-link:hover {
-        color: white;
-        text-decoration: underline;
-      }
-
-      .lang-toggle {
-        font-size: 0.75rem;
-        color: #d1d5db;
-        cursor: pointer;
-        text-decoration: none;
-        transition: color 0.2s ease;
-      }
-
-      .lang-toggle:hover {
-        color: white;
-        text-decoration: underline;
-      }
-    </style>
-
-    <header class="sticky-header">
-      <div class="header-content">
-        <div class="logo-container">
-          <img src="Assets/JSDG-01.svg" alt="JSDG Logo" class="logo-img">
-          <h1 class="logo-text">JSDG</h1>
-        </div>
-
-        <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-menu">
-          <span class="menu-line"></span>
-          <span class="menu-line"></span>
-          <span class="menu-line"></span>
-        </button>
-
-        <nav id="primary-menu" class="nav-links" aria-label="Main navigation">
-          <a href="#" class="nav-link" id="nav-home">Inicio</a>
-          <a href="#" class="nav-link" id="nav-portfolio">Portfolio</a>
-          <a href="#" class="nav-link" id="nav-services">Servicios</a>
-          <a href="#" class="nav-link" id="nav-about">Sobre mí</a>
-          <a href="#" class="nav-link" id="nav-contact">Contacto</a>
-        </nav>
-      </div>
-    </header>
-
-    <main class="grow flex items-end pb-32 px-6">
-      <div class="fade-in max-w-[500px] ml-auto mr-auto mt-40">
-        <div class="hero-logo-wrapper">
-          <img src="Assets/JSDG-01.svg" alt="JSDG Logo" class="hero-logo-img" id="hero-logo">
-        </div>
-        <h1 id="hero-title" class="text-3xl md:text-3xl lg:text-4xl font-bold mb-6 leading-tight text-center">
-          Transformo conceptos en identidad visual
-        </h1>
-        <p id="hero-subtitle" class="text-base md:text-sm text-gray-300 mb-8 text-center">
-          Diseño experiencias que conectan personas, ideas y tecnología.
-        </p>
-        <div class="flex flex-col items-center gap-2">
-          <a id="hero-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20quisiera%20cotizar%20un%20proyecto"
-            target="blank"
-            class="md:text-xl text-center px-6 bg-white text-black py-2 border border-white rounded-full transition-opacity duration-200 inline-block">
-            Hablemos sobre tu proyecto
-          </a>
-          <button id="lang-toggle" class="lang-toggle tracking-[0.2em]">
-            ESP / ENG
-          </button>
-        </div>
-      </div>
-    </main>
-  </div>
-
-  <section id="spline-section"
-    class="relative w-full h-[550px] md:h-[650px] lg:h-[700px] overflow-hidden bg-transparent">
-    <div class="w-full h-full">
-      <iframe src="https://my.spline.design/cubic-qDw9VirTV5Ces3766wvkblvB/" frameborder="0" width="100%"
-        height="100%"></iframe>
-    </div>
-    <div id="spline-content"
-      class="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-8 p-4">
-      <h2
-        class="text-white font-black tracking-tight text-center leading-none spline-title-text drop-shadow-2xl max-w-4xl">
-        DISEÑO QUE <br /> <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">COBRA
-          VIDA</span>
-      </h2>
-      <p class="text-neutral-300 text-lg md:text-xl max-w-2xl text-center font-light tracking-wide drop-shadow-md">
-        Fusionando creatividad y tecnología para crear experiencias digitales inolvidables.
-      </p>
-      <a href="https://www.behance.net/jaimesilva"
-        class="pointer-events-auto group relative px-8 py-3 bg-white text-black font-bold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.4)]">
-        <span class="relative z-10">Ver Portafolio</span>
-        <div
-          class="absolute inset-0 bg-gradient-to-r from-purple-100 to-pink-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-        </div>
+  <!-- ══ HEADER ══════════════════════════════════════════════════════════ -->
+  <header class="header" id="site-header">
+    <div class="nav container">
+      <a href="#hero" class="nav__logo" aria-label="Home — Jaime Silva" data-i18n-attr="aria-label:nav.home_aria">
+        <img
+          src="assets/JSDG-01.svg"
+          alt="JSDG"
+          class="nav__logo-img"
+          width="72"
+          height="32"
+        />
       </a>
-    </div>
-  </section>
-
-  <style>
-    .spline-title-text {
-      font-size: clamp(2.5rem, 8vw, 6rem);
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-    }
-
-    .service-card-laser {
-      position: relative;
-      overflow: hidden;
-      border-color: rgba(168, 85, 247, 0.45);
-      /* morado base */
-      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.7);
-      transition:
-        box-shadow 0.3s ease,
-        border-color 0.3s ease,
-        transform 0.3s ease;
-    }
-
-    .service-card-laser::before {
-      content: '';
-      position: absolute;
-      inset: -2px;
-      border-radius: inherit;
-      background:
-        conic-gradient(from 200deg at 0% 0%, rgba(168, 85, 247, 0.0), rgba(168, 85, 247, 0.8), rgba(56, 189, 248, 0.0)),
-        radial-gradient(circle at 10% 0%, rgba(216, 180, 254, 0.65), transparent 60%),
-        radial-gradient(circle at 100% 100%, rgba(147, 51, 234, 0.9), transparent 65%);
-      opacity: 0;
-      filter: blur(10px);
-      transform: scale(1.15);
-      pointer-events: none;
-      transition: opacity 0.35s ease;
-      z-index: -1;
-    }
-
-    .service-card-laser:hover {
-      border-color: rgba(233, 213, 255, 0.95);
-      box-shadow:
-        0 0 35px rgba(168, 85, 247, 0.7),
-        0 20px 60px rgba(15, 23, 42, 0.95);
-      transform: translateY(-4px);
-    }
-
-    .service-card-laser:hover::before {
-      opacity: 1;
-    }
-  </style>
-
-  <section id="services-section" class="max-w-6xl mx-auto px-6 py-16">
-    <div class="mb-10 text-center">
-      <h2 id="services-title" class="text-3xl sm:text-4xl font-extrabold tracking-tight">
-        Servicios diseñados para impulsar tu marca
-      </h2>
-      <p id="services-subtitle" class="mt-2 text-sm sm:text-base text-neutral-400 max-w-2xl mx-auto">
-        Soluciones claras, precios en CLP y diseño profesional para estudios, marcas y emprendedores.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service1-title" class="text-lg font-semibold">Starter – Landing Page</h3>
-            <p id="service1-desc" class="text-xs text-neutral-400 mt-1">
-              Landing rápida, diseño a medida y WhatsApp integrado.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service1-price" class="text-xl font-bold">$150.000</div>
-            <div id="service1-currency" class="text-[10px] text-neutral-400 uppercase">CLP</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service1-b1">• 1 página o hasta 3 secciones básicas</li>
-          <li id="service1-b2">• Diseño responsive con Tailwind</li>
-          <li id="service1-b3">• Entrega en 5 días hábiles</li>
+      <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.main_aria">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#sobre-mi"    class="nav__link" data-i18n="nav.about">About</a></li>
+          <li><a href="#estudio"     class="nav__link" data-i18n="nav.studio">Studio</a></li>
+          <li><a href="#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
+          <li><a href="#experiencia" class="nav__link" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#contacto"    class="nav__link" data-i18n="nav.contact">Contact</a></li>
+          <li class="nav__lang" data-lang-toggle>
+            <button type="button" data-lang-code="en" class="lang-toggle__btn">EN</button><span class="lang-toggle__sep" aria-hidden="true">/</span><button type="button" data-lang-code="es" class="lang-toggle__btn">ES</button>
+          </li>
         </ul>
-        <div class="mt-5">
-          <a id="service1-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Starter%20%E2%80%93%20Landing%20Page"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Contratar Landing
-          </a>
-        </div>
-      </article>
-
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service2-title" class="text-lg font-semibold">Professional – Sitio Corporativo</h3>
-            <p id="service2-desc" class="text-xs text-neutral-400 mt-1">
-              4–6 secciones, UI moderna y optimización básica.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service2-price" class="text-xl font-bold">$250.000</div>
-            <div id="service2-currency" class="text-[10px] text-neutral-400 uppercase">CLP</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service2-b1">• Inicio, Servicios, Portafolio, Sobre mí, Contacto</li>
-          <li id="service2-b2">• Animaciones suaves y optimización de carga</li>
-          <li id="service2-b3">• Capacitación básica para actualizaciones</li>
-        </ul>
-        <div class="mt-5">
-          <a id="service2-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Professional%20%E2%80%93%20Sitio%20Corporativo"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Crear mi sitio
-          </a>
-        </div>
-      </article>
-
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service3-title" class="text-lg font-semibold">Advanced – WordPress + Blog</h3>
-            <p id="service3-desc" class="text-xs text-neutral-400 mt-1">
-              Sitio administrable con blog y soporte inicial.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service3-price" class="text-xl font-bold">$420.000</div>
-            <div id="service3-currency" class="text-[10px] text-neutral-400 uppercase">CLP</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service3-b1">• Blog / Noticias</li>
-          <li id="service3-b2">• Optimización SEO básica</li>
-          <li id="service3-b3">• 2 sesiones de soporte post-lanzamiento</li>
-        </ul>
-        <div class="mt-5">
-          <a id="service3-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Advanced%20%E2%80%93%20WordPress%20%2B%20Blog"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Solicitar cotización
-          </a>
-        </div>
-      </article>
-
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service4-title" class="text-lg font-semibold">Branding – Identidad de Marca</h3>
-            <p id="service4-desc" class="text-xs text-neutral-400 mt-1">
-              Identidad visual, aplicaciones y guías básicas.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service4-price" class="text-xl font-bold">Desde $120.000</div>
-            <div id="service4-currency" class="text-[10px] text-neutral-400 uppercase">CLP</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service4-b1">• Logotipo, paleta y tipografías</li>
-          <li id="service4-b2">• Aplicaciones para redes y mockups</li>
-          <li id="service4-b3">• Plantillas editables</li>
-        </ul>
-        <div class="mt-5">
-          <a id="service4-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Branding%20%E2%80%93%20Identidad%20de%20Marca"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Hablemos de branding
-          </a>
-        </div>
-      </article>
-
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service5-title" class="text-lg font-semibold">Contenido Digital – Packs</h3>
-            <p id="service5-desc" class="text-xs text-neutral-400 mt-1">
-              Packs mensuales de piezas para redes sociales.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service5-price" class="text-xl font-bold">Desde $80.000</div>
-            <div id="service5-currency" class="text-[10px] text-neutral-400 uppercase">CLP / mes</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service5-b1">• Piezas optimizadas para IG / TikTok / FB</li>
-          <li id="service5-b2">• Entrega editable y guía visual</li>
-        </ul>
-        <div class="mt-5">
-          <a id="service5-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Contenido%20Digital%20%E2%80%93%20Packs"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Contratar contenido
-          </a>
-        </div>
-      </article>
-
-      <article
-        class="service-card-laser bg-white/5 border border-white/10 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-transform duration-300 hover:-translate-y-1">
-        <header class="flex items-start justify-between gap-4">
-          <div>
-            <h3 id="service6-title" class="text-lg font-semibold">Soporte y Mantenimiento</h3>
-            <p id="service6-desc" class="text-xs text-neutral-400 mt-1">
-              Correcciones, subida de contenido y respaldo.
-            </p>
-          </div>
-          <div class="text-right">
-            <div id="service6-price" class="text-xl font-bold">Desde $25.000</div>
-            <div id="service6-currency" class="text-[10px] text-neutral-400 uppercase">CLP / mes</div>
-          </div>
-        </header>
-        <ul class="mt-4 space-y-1 text-neutral-200 text-xs">
-          <li id="service6-b1">• Ajustes visuales rápidos</li>
-          <li id="service6-b2">• Subida de contenido y backups</li>
-        </ul>
-        <div class="mt-5">
-          <a id="service6-cta"
-            href="https://api.whatsapp.com/send?phone=56971075121&text=Hola%2C%20me%20interesa%20el%20servicio%20Soporte%20y%20Mantenimiento"
-            target="_blank"
-            class="inline-block text-xs font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 transition-colors">
-            Contratar soporte
-          </a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <footer class="mt-auto text-neutral-300 border-t border-white/10">
-    <div class="max-w-5xl mx-auto px-4 py-8">
-      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm font-medium">
-        <a href="#" id="footer-about" class="hover:text-white transition-colors">Sobre mí</a>
-        <a href="#" id="footer-projects" class="hover:text-white transition-colors">Proyectos</a>
-        <a href="#" id="footer-services" class="hover:text-white transition-colors">Servicios</a>
-        <a href="#" id="footer-blog" class="hover:text-white transition-colors">Blog</a>
-        <a href="mailto:jsdg.studio@gmail.com" id="footer-contact"
-          class="hover:text-white transition-colors">Contacto</a>
       </nav>
-      <div class="mt-6 flex justify-center gap-5">
-        <a href="https://www.linkedin.com/in/jssdg/" aria-label="LinkedIn"
-          class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
-            <path
-              d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9z" />
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        aria-label="Open menu"
+        data-i18n-attr="aria-label:nav.toggle_aria"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══ HERO ════════════════════════════════════════════════════════════ -->
+    <section id="hero" class="hero" aria-label="Introduction" data-i18n-attr="aria-label:hero.aria_label">
+      <video class="hero__video" autoplay muted loop playsinline aria-hidden="true"
+             preload="metadata" poster="assets/images/hero-poster.webp"
+             data-src="assets/images/bg.mp4"></video>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-i18n="hero.eyebrow">Graphic Designer &amp; UX/UI</p>
+          <h1 class="hero__title">
+            <span class="hero__line" data-i18n="hero.line1">I create</span>
+            <span class="hero__line" data-i18n="hero.line2">identities</span>
+            <span class="hero__line hero__line--stroke" data-i18n="hero.line3">that connect.</span>
+          </h1>
+          <p class="hero__sub" data-i18n="hero.sub">
+            Based in Concepción, Chile.
+          </p>
+          <div class="hero__actions">
+            <a href="#proyectos" class="btn btn--primary" data-i18n="hero.cta_projects">View projects</a>
+            <a href="#contacto"  class="btn btn--ghost" data-i18n="hero.cta_contact">Let's talk</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-label" data-i18n="hero.scroll">scroll</span>
+        <div class="hero__scroll-track">
+          <div class="hero__scroll-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SOBRE MÍ ═════════════════════════════════════════════════════════ -->
+    <section id="sobre-mi" class="section" aria-labelledby="sobre-mi-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 id="sobre-mi-title" class="section-title" data-i18n="about.title">About</h2>
+        </header>
+
+        <div class="sobre-mi__layout">
+          <figure class="sobre-mi__figure reveal" id="tilt-card">
+            <div class="tilt-wrap">
+              <img
+                src="assets/images/WhatsApp%20Image%202025-11-13%20at%2015.36.43.jpeg"
+                alt="Jaime Silva, graphic designer and co-founder of a creative studio in Concepción, Chile"
+                data-i18n-attr="alt:about.photo_alt"
+                loading="lazy"
+                class="sobre-mi__photo"
+              />
+              <div class="tilt-shine" aria-hidden="true"></div>
+            </div>
+            <figcaption class="sobre-mi__caption" data-i18n="about.caption">Concepción, Chile</figcaption>
+          </figure>
+
+          <div class="sobre-mi__body">
+            <div class="reveal" data-delay="0.05s">
+              <p class="text-lead" data-i18n="about.lead">
+                Designer and front-end developer. I take a product from its identity system through to the code that ships it.
+              </p>
+              <p class="text-body" data-i18n="about.body1">
+                I run TT estudio, an independent practice working with clients in the United States and Colombia. Before that: ten years inside newsrooms and research centres, where the deadline was daily and the brief was rarely finished.
+              </p>
+              <p class="text-body" data-i18n="about.body2">
+                The work joins two ends that usually sit apart — brand systems with real rules, and the front-ends that implement them. AI tooling is part of how I build: the design system I wrote for grIP is structured to be read by agents as well as by people.
+              </p>
+            </div>
+
+            <div class="skills-block reveal" data-delay="0.12s">
+              <p class="skills-block__label" data-i18n="about.skills_label">Practice</p>
+              <ul class="skills-block__list">
+                <li data-i18n="skill.design_systems">Design Systems</li>
+                <li data-i18n="skill.frontend">Front-End Development</li>
+                <li data-i18n="skill.product">Product Design</li>
+                <li data-i18n="skill.identity">Brand &amp; Visual Identity</li>
+                <li data-i18n="skill.editorial">Editorial Design</li>
+                <li data-i18n="skill.ai">AI Integration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MARQUEE ══════════════════════════════════════════════════════════ -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee__track">
+          <span class="marquee__word" data-i18n="skill.design_systems">Design Systems</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.frontend">Front-End Development</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.product">Product Design</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.identity">Brand &amp; Visual Identity</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.editorial">Editorial Design</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.ai">AI Integration</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="location.concepcion">Concepción, Chile</span><span class="marquee__dot">·</span>
+          <!-- duplicate for seamless loop -->
+          <span class="marquee__word" data-i18n="skill.design_systems">Design Systems</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.frontend">Front-End Development</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.product">Product Design</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.identity">Brand &amp; Visual Identity</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.editorial">Editorial Design</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="skill.ai">AI Integration</span><span class="marquee__dot">·</span>
+          <span class="marquee__word" data-i18n="location.concepcion">Concepción, Chile</span><span class="marquee__dot">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ ESTUDIO ══════════════════════════════════════════════════════════ -->
+    <section id="estudio" class="section section--alt" aria-labelledby="estudio-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 id="estudio-title" class="section-title" data-i18n="studio.title">The studio</h2>
+        </header>
+
+        <div class="estudio__layout">
+          <div class="estudio__intro reveal">
+            <p class="text-lead" data-i18n="studio.lead">
+              Since 2025 the work has run through TT estudio, an independent practice. Two clients, two countries, and the whole arc of each project: research, identity, interface, and the deployed front-end.
+            </p>
+            <dl class="estudio__meta">
+              <div class="estudio__meta-row">
+                <dt data-i18n="studio.role_label">Role</dt>
+                <dd data-i18n="studio.role">Founder — design and front-end</dd>
+              </div>
+              <div class="estudio__meta-row">
+                <dt data-i18n="studio.period_label">Period</dt>
+                <dd data-i18n="studio.period">2025 — present</dd>
+              </div>
+              <div class="estudio__meta-row">
+                <dt data-i18n="studio.based_label">Based in</dt>
+                <dd data-i18n="studio.based">Concepción, Chile — working remotely</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="estudio__clients reveal" data-delay="0.1s">
+            <p class="skills-block__label" data-i18n="studio.clients_label">Clients</p>
+            <ol class="client-list">
+              <li class="client">
+                <span class="client__index" aria-hidden="true">01</span>
+                <div class="client__body">
+                  <h3 class="client__name" data-i18n="client1.name">grIP Venture Collective</h3>
+                  <p class="client__place" data-i18n="client1.place">United States</p>
+                  <p class="client__role" data-i18n="client1.role">Brand system, design system and production site, handed over with a CMS the team edits on their own.</p>
+                  <p class="client__stack" data-i18n="client1.stack">Next.js · React · Sanity · Vercel</p>
+                </div>
+              </li>
+              <li class="client">
+                <span class="client__index" aria-hidden="true">02</span>
+                <div class="client__body">
+                  <h3 class="client__name" data-i18n="client2.name">Meridiana Journeys</h3>
+                  <p class="client__place" data-i18n="client2.place">Colombia</p>
+                  <p class="client__role" data-i18n="client2.role">Bilingual cultural-travel product: routed ES/EN content, design tokens, and a written product spec behind it.</p>
+                  <p class="client__stack" data-i18n="client2.stack">Next.js · React · Tailwind</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MÉTRICAS ═════════════════════════════════════════════════════════ -->
+    <section class="metrics-band" aria-label="Career figures" data-i18n-attr="aria-label:metrics.aria">
+      <div class="container">
+        <dl class="metrics">
+          <div class="metric metric--lead reveal">
+            <dt class="metric__value" data-i18n="metric1.value">10+</dt>
+            <dd class="metric__label" data-i18n="metric1.label">Years designing to a daily deadline</dd>
+          </div>
+          <div class="metric reveal" data-delay="0.06s">
+            <dt class="metric__value" data-i18n="metric2.value">1,400+</dt>
+            <dd class="metric__label" data-i18n="metric2.label">Editorial pieces produced at BioBioChile</dd>
+          </div>
+          <div class="metric reveal" data-delay="0.12s">
+            <dt class="metric__value" data-i18n="metric3.value">1.6M</dt>
+            <dd class="metric__label" data-i18n="metric3.label">Instagram audience at the outlet it ran on</dd>
+          </div>
+          <div class="metric reveal" data-delay="0.18s">
+            <dt class="metric__value" data-i18n="metric4.value">2</dt>
+            <dd class="metric__label" data-i18n="metric4.label">International clients — United States, Colombia</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ══ PROYECTOS ═════════════════════════════════════════════════════════ -->
+    <section id="proyectos" class="section" aria-labelledby="proyectos-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">03</span>
+          <div>
+            <h2 id="proyectos-title" class="section-title" data-i18n="projects.title">Work</h2>
+            <p class="section-sub" data-i18n="projects.subtitle">A selection of the work. The full portfolio is on Behance.</p>
+          </div>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- 01 · grIP Venture Collective — featured -->
+          <article class="project-card project-card--featured reveal">
+            <a
+              href="https://grip-venture-site.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-card__link"
+              aria-label="Visit the grIP Venture Collective site"
+              data-i18n-attr="aria-label:project1.aria"
+            >
+              <figure class="project-card__media project-card__media--plate">
+                <img
+                  src="assets/images/projects/project-grip.webp"
+                  width="1200"
+                  height="933"
+                  alt="grIP Venture Collective — homepage of the production site"
+                  data-i18n-attr="alt:project1.alt"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-card__body">
+                <span class="project-tag" data-i18n="project1.tag">Web Development · United States</span>
+                <h3 class="project-title" data-i18n="project1.title">grIP Venture Collective</h3>
+                <p class="project-desc" data-i18n="project1.desc">A venture platform taken end to end: brand rebuild, then a design system of 171 tokens and 12 components, then an eight-page site on Next.js 16 and React 19 with Sanity behind it, so the team edits their own copy without calling me.</p>
+                <p class="project-note" data-i18n="project1.note">The design system also ships as a skill an AI agent can read and build against — 25 guideline cards and a bundled component library, not a PDF nobody opens.</p>
+                <p class="project-stack" data-i18n="project1.stack">Next.js 16 · React 19 · Sanity · Tailwind 4 · TypeScript · Vercel</p>
+                <p class="project-status" data-i18n="project1.status">In production · 95 commits · client domain pending</p>
+                <span class="project-cta">
+                  <span data-i18n="projects.visit_site">Visit the site</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- 02 · Meridiana Journeys -->
+          <article class="project-card reveal" data-delay="0.08s">
+            <a
+              href="https://frontend-gamma-two-x51zunvwh2.vercel.app/es"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-card__link"
+              aria-label="Visit the Meridiana Journeys site"
+              data-i18n-attr="aria-label:project2.aria"
+            >
+              <figure class="project-card__media project-card__media--plate">
+                <img
+                  src="assets/images/projects/project-meridiana.webp"
+                  width="900"
+                  height="617"
+                  alt="Meridiana Journeys — homepage, cultural travel across Colombia"
+                  data-i18n-attr="alt:project2.alt"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-card__body">
+                <span class="project-tag" data-i18n="project2.tag">Product Design · Colombia</span>
+                <h3 class="project-title" data-i18n="project2.title">Meridiana Journeys</h3>
+                <p class="project-desc" data-i18n="project2.desc">Cultural travel for readers rather than bookers. A written product spec came first; the build follows it — bilingual ES/EN on real localised routes, a token-driven type and colour system, and a journal that carries editorial weight instead of decorating the page.</p>
+                <p class="project-stack" data-i18n="project2.stack">Next.js 14 · React · Tailwind · Framer Motion · TypeScript</p>
+                <span class="project-cta">
+                  <span data-i18n="projects.visit_site">Visit the site</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- 03 · Synaptech -->
+          <article class="project-card reveal" data-delay="0.16s">
+            <a
+              href="https://neurosynaptech.cl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-card__link"
+              aria-label="Visit the Synaptech site"
+              data-i18n-attr="aria-label:project3.aria"
+            >
+              <figure class="project-card__media project-card__media--plate">
+                <img
+                  src="assets/images/projects/project-synaptech.webp"
+                  width="900"
+                  height="617"
+                  alt="Synaptech — homepage of a neuromodulation clinic site"
+                  data-i18n-attr="alt:project3.alt"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-card__body">
+                <span class="project-tag" data-i18n="project3.tag">Product Design · Chile</span>
+                <h3 class="project-title" data-i18n="project3.title">Synaptech</h3>
+                <p class="project-desc" data-i18n="project3.desc">Site and visual identity for a neuromodulation clinic. Figma prototypes iterated with the stakeholders, then built on WordPress deliberately — the clinic keeps it running without a developer on retainer.</p>
+                <p class="project-stack" data-i18n="project3.stack">Figma · WordPress · Responsive design</p>
+                <span class="project-cta">
+                  <span data-i18n="projects.visit_site">Visit the site</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- 04 · BioBioChile — wide, closes the grid -->
+          <article class="project-card project-card--wide reveal" data-delay="0.24s">
+            <a
+              href="https://www.behance.net/jaimesilva"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-card__link"
+              aria-label="View the BioBioChile editorial archive on Behance"
+              data-i18n-attr="aria-label:project4.aria"
+            >
+              <figure class="project-card__media project-card__media--plate">
+                <img
+                  src="assets/images/projects/project-bbcl.webp"
+                  width="1120"
+                  height="1120"
+                  alt="Four editorial pieces from the BioBioChile archive: eclipse data map, Eloísa Díaz feature, wildfire coverage, Neptune illustration"
+                  data-i18n-attr="alt:project4.alt"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="project-card__body">
+                <span class="project-tag" data-i18n="project4.tag">Information Design · Chile</span>
+                <h3 class="project-title" data-i18n="project4.title">BioBioChile</h3>
+                <p class="project-desc" data-i18n="project4.desc">Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 220 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.</p>
+                <p class="project-stack" data-i18n="project4.stack">Editorial infographics · Motion graphics · Illustration</p>
+                <span class="project-cta">
+                  <span data-i18n="projects.view_behance">View on Behance</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+
+        <div class="projects-footer reveal" data-delay="0.1s">
+          <a
+            href="https://www.behance.net/jaimesilva"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline"
+          >
+            <span data-i18n="projects.footer_cta">Full portfolio on Behance</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ EXPERIENCIA ══════════════════════════════════════════════════════ -->
+    <section id="experiencia" class="section" aria-labelledby="experiencia-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">04</span>
+          <div>
+            <h2 id="experiencia-title" class="section-title" data-i18n="experience.title">Experience</h2>
+            <p class="section-sub" data-i18n="experience.subtitle">Ten years of visual work, moving from print deadlines to shipped interfaces.</p>
+          </div>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <p class="timeline__period" data-i18n="exp1.period">2025 — present</p>
+            <div class="timeline__body">
+              <h3 class="timeline__org" data-i18n="exp1.org">TT estudio</h3>
+              <p class="timeline__role" data-i18n="exp1.role">Founder — design and front-end</p>
+              <p class="timeline__desc" data-i18n="exp1.desc">Independent practice. Brand systems, product design and Next.js front-ends for clients in the United States and Colombia.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" data-delay="0.06s">
+            <p class="timeline__period" data-i18n="exp2.period">2024 — 2025</p>
+            <div class="timeline__body">
+              <h3 class="timeline__org" data-i18n="exp2.org">Synaptech</h3>
+              <p class="timeline__role" data-i18n="exp2.role">UX/UI, web and brand designer</p>
+              <p class="timeline__desc" data-i18n="exp2.desc">Full institutional site and visual identity for a neuromodulation clinic, built for patients with no clinical background. Figma, WordPress.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" data-delay="0.12s">
+            <p class="timeline__period" data-i18n="exp3.period">2024 — Jan 2025</p>
+            <div class="timeline__body">
+              <h3 class="timeline__org" data-i18n="exp3.org">CePIA — Universidad de Concepción</h3>
+              <p class="timeline__role" data-i18n="exp3.role">UX/UI designer and researcher</p>
+              <p class="timeline__desc" data-i18n="exp3.desc">Redesign of the research centre site: information architecture and navigation for an academic audience, and complex technical material made readable.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" data-delay="0.18s">
+            <p class="timeline__period" data-i18n="exp4.period">2023</p>
+            <div class="timeline__body">
+              <h3 class="timeline__org" data-i18n="exp4.org">MKT Street</h3>
+              <p class="timeline__role" data-i18n="exp4.role">Content manager and digital designer</p>
+              <p class="timeline__desc" data-i18n="exp4.desc">Led a creative team of three to four people across digital campaigns.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal" data-delay="0.24s">
+            <p class="timeline__period" data-i18n="exp5.period">2015 — 2022</p>
+            <div class="timeline__body">
+              <h3 class="timeline__org" data-i18n="exp5.org">BioBioChile</h3>
+              <p class="timeline__role" data-i18n="exp5.role">Editorial designer and illustrator</p>
+              <p class="timeline__desc" data-i18n="exp5.desc">Seven years of information design under breaking-news pressure: 1,400+ pieces, at least four a week, from static graphics to motion.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ CONTACTO ══════════════════════════════════════════════════════════ -->
+    <section id="contacto" class="section section--alt" aria-labelledby="contacto-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">05</span>
+          <h2 id="contacto-title" class="section-title" data-i18n="contact.title">Got a project?</h2>
+        </header>
+
+        <div class="contacto__layout">
+
+          <div class="contacto__info reveal">
+            <p class="text-lead" data-i18n-html="contact.lead">Tell me what you are working on.<br>I reply within 24 hours.</p>
+            <a href="mailto:jsdg.studio@gmail.com" class="contacto__email">jsdg.studio@gmail.com</a>
+            <nav class="contacto__social" aria-label="Social links" data-i18n-attr="aria-label:contact.social_aria">
+              <a href="https://www.linkedin.com/in/jssdg/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                  <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001A2.5 2.5 0 0 1 4.98 3.5zM3 9h4v12H3V9zm6 0h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9V9z"/>
+                </svg>
+                LinkedIn
+              </a>
+              <a href="https://www.behance.net/jaimesilva" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Behance">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" width="18" height="18" aria-hidden="true">
+                  <path d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z"/>
+                  <path d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z"/>
+                  <path d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z"/>
+                  <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
+                </svg>
+                Behance
+              </a>
+            </nav>
+          </div>
+
+          <form class="contacto__form reveal" id="contacto-form" novalidate data-delay="0.12s">
+            <!-- Web3Forms. The access key is public by design (their docs say so):
+                 it identifies the destination inbox, it is not a secret. -->
+            <input type="hidden" name="access_key" value="740dfe26-991e-4a25-9c20-de3037363ebb" />
+            <input type="hidden" name="subject" value="Portfolio enquiry — jsdg-portfolio" />
+            <input type="hidden" name="from_name" value="JSDG Portfolio" />
+            <!-- Honeypot: real people never see it, bots fill it and get rejected. -->
+            <input
+              type="checkbox"
+              name="botcheck"
+              style="display: none"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
+            <div class="form-group">
+              <label for="nombre" class="form-label" data-i18n="form.name_label">Name</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="form-input"
+                placeholder="Your full name"
+                data-i18n-attr="placeholder:form.name_placeholder"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label" data-i18n="form.email_label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@email.com"
+                data-i18n-attr="placeholder:form.email_placeholder"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="mensaje" class="form-label" data-i18n="form.message_label">Message</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                class="form-input form-input--textarea"
+                rows="5"
+                placeholder="Tell me about your project…"
+                data-i18n-attr="placeholder:form.message_placeholder"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block" id="form-btn" data-i18n="form.submit">
+              Send message
+            </button>
+            <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#hero" class="footer__brand" aria-label="Back to top" data-i18n-attr="aria-label:footer.home_aria">
+        <img
+          src="assets/JSDG-01.svg"
+          alt="JSDG"
+          width="52"
+          height="24"
+          class="footer__logo"
+        />
+      </a>
+      <p class="footer__copy">&copy; 2026 Jaime Silva &mdash; Concepción, Chile.</p>
+      <nav class="footer__social" aria-label="Social links" data-i18n-attr="aria-label:contact.social_aria">
+        <a href="https://www.linkedin.com/in/jssdg/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001A2.5 2.5 0 0 1 4.98 3.5zM3 9h4v12H3V9zm6 0h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9V9z"/>
           </svg>
         </a>
-        <a href="https://www.behance.net/jaimesilva" aria-label="Behance"
-          class="text-white/80 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" class="h-5 w-5"
-            aria-hidden="true" focusable="false">
-            <path
-              d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04v0c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z" />
-            <path
-              d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z" />
-            <path
-              d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z" />
-            <path
-              d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z" />
+        <a href="https://www.behance.net/jaimesilva" target="_blank" rel="noopener noreferrer" aria-label="Behance" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z"/>
+            <path d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z"/>
+            <path d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z"/>
+            <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
           </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
 
-          <script>
-            document.addEventListener('DOMContentLoaded', function () {
-              const menuToggle = document.getElementById('menu-toggle');
-              const primaryMenu = document.getElementById('primary-menu');
+  <script>
+    // ── Hero video ────────────────────────────────────────────
+    // The clip is 7.7 MB. Attach it only on wider viewports and when motion is
+    // welcome; elsewhere the poster frame stands in and nothing is downloaded.
+    (() => {
+      const heroVideo = document.querySelector('.hero__video');
+      if (!heroVideo) return;
+      const wide     = window.matchMedia('(min-width: 768px)');
+      const stillOk  = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const saveData = navigator.connection && navigator.connection.saveData;
+      if (!wide.matches || stillOk.matches || saveData) return;
+      heroVideo.src = heroVideo.dataset.src;
+      heroVideo.play().catch(() => {});
+    })();
 
-              if (menuToggle && primaryMenu) {
-                menuToggle.addEventListener('click', function () {
-                  const isExpanded = this.getAttribute('aria-expanded') === 'true' || false;
-                  this.setAttribute('aria-expanded', !isExpanded);
-                  primaryMenu.classList.toggle('active');
-                });
+    // ── Scroll reveals ──────────────────────────────────────────────────────
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const delay = entry.target.dataset.delay || '0s';
+        entry.target.style.transitionDelay = delay;
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.07, rootMargin: '0px 0px -32px 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
 
-                const navLinks = primaryMenu.querySelectorAll('.nav-link');
-                navLinks.forEach(link => {
-                  link.addEventListener('click', () => {
-                    if (window.innerWidth < 768) {
-                      menuToggle.setAttribute('aria-expanded', 'false');
-                      primaryMenu.classList.remove('active');
-                    }
-                  });
-                });
+    // ── Header scroll glass ─────────────────────────────────────────────────
+    const siteHeader = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      siteHeader.classList.toggle('header--scrolled', window.scrollY > 48);
+    }, { passive: true });
+
+    // ── Mobile nav toggle ───────────────────────────────────────────────────
+    const navToggle  = document.getElementById('nav-toggle');
+    const navLinks   = document.getElementById('nav-links');
+    navToggle.addEventListener('click', () => {
+      const open = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!open));
+      navToggle.classList.toggle('is-open');
+      navLinks.classList.toggle('is-open');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.classList.remove('is-open');
+        navLinks.classList.remove('is-open');
+      });
+    });
+
+    // ── Active nav link (scroll spy) ────────────────────────────────────────
+    const spySections = document.querySelectorAll('section[id]');
+    const spyLinks    = document.querySelectorAll('.nav__link');
+    const spyObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          spyLinks.forEach(a =>
+            a.classList.toggle('is-active', a.getAttribute('href') === `#${entry.target.id}`)
+          );
+        }
+      });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    spySections.forEach(s => spyObs.observe(s));
+
+    // ── Spotlight card effect (mouse-tracking radial gradient) ─────────────
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width)  * 100;
+        const y = ((e.clientY - rect.top)  / rect.height) * 100;
+        card.style.setProperty('--mouse-x', `${x}%`);
+        card.style.setProperty('--mouse-y', `${y}%`);
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.setProperty('--mouse-x', '50%');
+        card.style.setProperty('--mouse-y', '0%');
+      });
+    });
+
+    // ── Contact form ────────────────────────────────────────────────────────
+    const contactForm = document.getElementById('contacto-form');
+    const formBtn     = document.getElementById('form-btn');
+    const formMsg     = document.getElementById('form-msg');
+
+    // Web3Forms delivers straight to CONTACT_EMAIL — free tier, no backend.
+    // The access_key travels in the form's own hidden field, so this POST needs
+    // no extra wiring. If the request ever fails, the handler below falls back
+    // to a prefilled mail draft, so a message is never silently discarded.
+    const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+    const CONTACT_EMAIL = 'jsdg.studio@gmail.com';
+
+    const tf = (key) => (window.JSDG_I18N ? window.JSDG_I18N.t(document.documentElement.lang, key) : key);
+
+    const setFormMsg = (text, variant) => {
+      formMsg.textContent = text;
+      formMsg.className = variant ? 'form-msg form-msg--' + variant : 'form-msg';
+    };
+
+    const resetFormBtn = () => {
+      formBtn.textContent = tf('form.submit');
+      formBtn.disabled = false;
+      formBtn.classList.remove('btn--success');
+    };
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const nombre  = contactForm.nombre.value.trim();
+      const email   = contactForm.email.value.trim();
+      const mensaje = contactForm.mensaje.value.trim();
+
+      if (!nombre || !email || !mensaje) {
+        setFormMsg(tf('form.error_empty'), 'error');
+        return;
+      }
+
+      formBtn.textContent = tf('form.sending');
+      formBtn.disabled = true;
+      setFormMsg('', null);
+
+      const succeed = (text) => {
+        formBtn.textContent = tf('form.submit');
+        formBtn.classList.add('btn--success');
+        setFormMsg(text, 'success');
+        contactForm.reset();
+        setTimeout(() => { resetFormBtn(); setFormMsg('', null); }, 6000);
+      };
+
+      // Hands the message to the visitor's own mail client, fully prefilled.
+      const openMailDraft = () => {
+        const subject = encodeURIComponent('Portfolio enquiry — ' + nombre);
+        const body    = encodeURIComponent(mensaje + '\n\n—\n' + nombre + '\n' + email);
+        window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + subject + '&body=' + body;
+      };
+
+      if (!FORM_ENDPOINT) {
+        // No endpoint configured — hand the message to the mail client.
+        openMailDraft();
+        succeed(tf('form.success_mailto'));
+        return;
+      }
+
+      try {
+        const res = await fetch(FORM_ENDPOINT, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(contactForm)
+        });
+        // Web3Forms answers 200 with `{ success: false }` on a rejected send,
+        // so the status code alone is not proof of delivery.
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data || data.success !== true) {
+          throw new Error((data && data.message) || ('HTTP ' + res.status));
+        }
+        succeed(tf('form.success_direct'));
+      } catch (err) {
+        // Delivery failed. Fall back to the mail draft rather than making the
+        // visitor retype everything — losing the message is the worse outcome.
+        openMailDraft();
+        succeed(tf('form.success_mailto'));
+      }
+    });
+
+    // ── Photo tilt — mouse / gyroscope + scroll parallax ──────────────────
+    (function () {
+      const card    = document.getElementById('tilt-card');
+      if (!card) return;
+
+      const wrap    = card.querySelector('.tilt-wrap');
+      const shine   = card.querySelector('.tilt-shine');
+      const MAX_ROT = 7;
+      const MAX_PAR = 18;
+      let   raf     = null;
+      let   entered = false;
+      let   targetX = 0, targetY = 0, currentX = 0, currentY = 0;
+      let   gyroActive = false;
+      // Neutral orientation captured on first gyro read
+      let   baseGamma = null, baseBeta = null;
+
+      const isTouchOnly = () => window.matchMedia('(hover: none)').matches;
+
+      function lerp(a, b, t) { return a + (b - a) * t; }
+
+      function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+
+      function tick() {
+        currentX = lerp(currentX, targetX, 0.072);
+        currentY = lerp(currentY, targetY, 0.072);
+        wrap.style.transform =
+          `perspective(700px) rotateX(${currentX}deg) rotateY(${currentY}deg) scale3d(1.015,1.015,1)`;
+        shine.style.background =
+          `radial-gradient(circle at ${50 - targetY * 3}% ${50 - targetX * 3}%, rgba(255,255,255,0.09) 0%, transparent 65%)`;
+        shine.style.opacity = (entered || gyroActive) ? '1' : '0';
+        if (Math.abs(currentX - targetX) > 0.01 || Math.abs(currentY - targetY) > 0.01) {
+          raf = requestAnimationFrame(tick);
+        } else {
+          raf = null;
+        }
+      }
+
+      function schedule() {
+        if (!raf) raf = requestAnimationFrame(tick);
+      }
+
+      // ── Mouse (desktop) ────────────────────────────────────────────────────
+      card.addEventListener('mouseenter', () => {
+        if (isTouchOnly()) return;
+        entered = true; schedule();
+      });
+      card.addEventListener('mousemove', (e) => {
+        if (isTouchOnly()) return;
+        const rect = card.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width  - 0.5;
+        const ny = (e.clientY - rect.top)  / rect.height - 0.5;
+        targetY =  nx * MAX_ROT * 2;
+        targetX = -ny * MAX_ROT;
+        schedule();
+      });
+      card.addEventListener('mouseleave', () => {
+        entered = false; targetX = 0; targetY = 0; schedule();
+      });
+
+      // ── Gyroscope (mobile) ─────────────────────────────────────────────────
+      function startGyro() {
+        window.addEventListener('deviceorientation', (e) => {
+          // Capture neutral baseline on first event
+          if (baseGamma === null) {
+            baseGamma = e.gamma || 0;
+            baseBeta  = e.beta  || 0;
+          }
+          const dGamma = (e.gamma || 0) - baseGamma; // left/right tilt
+          const dBeta  = (e.beta  || 0) - baseBeta;  // forward/back tilt
+          targetY =  clamp(dGamma * 0.28, -MAX_ROT, MAX_ROT);
+          targetX = -clamp(dBeta  * 0.18, -MAX_ROT, MAX_ROT);
+          gyroActive = true;
+          schedule();
+        }, { passive: true });
+      }
+
+      // iOS 13+ requires explicit permission request on user gesture
+      if (typeof DeviceOrientationEvent !== 'undefined') {
+        if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+          // iOS 13+ — show a subtle tap-to-enable button
+          const btn = document.createElement('button');
+          btn.className  = 'tilt-gyro-btn';
+          btn.textContent = window.JSDG_I18N ? window.JSDG_I18N.t(document.documentElement.lang, 'gyro.activate') : 'Enable tilt';
+          btn.setAttribute('aria-label', window.JSDG_I18N ? window.JSDG_I18N.t(document.documentElement.lang, 'gyro.activate_aria') : 'Enable gyroscope tilt effect');
+          card.appendChild(btn);
+          btn.addEventListener('click', () => {
+            DeviceOrientationEvent.requestPermission().then(state => {
+              if (state === 'granted') {
+                startGyro();
+                btn.remove();
               }
+            }).catch(() => {});
+          }, { once: true });
+        } else {
+          // Android & older iOS — no permission needed, start always
+          startGyro();
+        }
+      }
 
-              const heroLogo = document.getElementById('hero-logo');
-              if (heroLogo) {
-                window.addEventListener('scroll', () => {
-                  const rotation = window.scrollY * 0.3;
-                  heroLogo.style.transform = `rotate(${rotation}deg)`;
-                  heroLogo.style.transformOrigin = '50% 50%';
-                });
-              }
-
-              const langToggle = document.getElementById('lang-toggle');
-              const heroTitle = document.getElementById('hero-title');
-              const heroSubtitle = document.getElementById('hero-subtitle');
-              const heroCta = document.getElementById('hero-cta');
-              const navHome = document.getElementById('nav-home');
-              const navPortfolio = document.getElementById('nav-portfolio');
-              const navServices = document.getElementById('nav-services');
-              const navAbout = document.getElementById('nav-about');
-              const navContact = document.getElementById('nav-contact');
-              const footerAbout = document.getElementById('footer-about');
-              const footerProjects = document.getElementById('footer-projects');
-              const footerServices = document.getElementById('footer-services');
-              const footerBlog = document.getElementById('footer-blog');
-              const footerContact = document.getElementById('footer-contact');
-
-              let currentLang = 'es';
-
-              const translations = {
-                es: {
-                  heroTitle: 'Transformo conceptos en identidad visual',
-                  heroSubtitle: 'Diseño experiencias que conectan personas, ideas y tecnología.',
-                  heroCta: 'Hablemos sobre tu proyecto',
-                  navHome: 'Inicio',
-                  navPortfolio: 'Portfolio',
-                  navServices: 'Servicios',
-                  navAbout: 'Sobre mí',
-                  navContact: 'Contacto',
-                  footerAbout: 'Sobre mí',
-                  footerProjects: 'Proyectos',
-                  footerServices: 'Servicios',
-                  footerBlog: 'Blog',
-                  footerContact: 'Contacto',
-                  whatsappText: 'Hola, quisiera cotizar un proyecto'
-                },
-                en: {
-                  heroTitle: 'I transform concepts into visual identity',
-                  heroSubtitle: 'I design experiences that connect people, ideas and technology.',
-                  heroCta: "Let's talk about your project",
-                  navHome: 'Home',
-                  navPortfolio: 'Portfolio',
-                  navServices: 'Services',
-                  navAbout: 'About me',
-                  navContact: 'Contact',
-                  footerAbout: 'About me',
-                  footerProjects: 'Projects',
-                  footerServices: 'Services',
-                  footerBlog: 'Blog',
-                  footerContact: 'Contact',
-                  whatsappText: "Hi, I'd like to get a quote for a project"
-                }
-              };
-
-              function setLanguage(lang) {
-                const t = translations[lang];
-                if (!t) return;
-
-                if (heroTitle) heroTitle.textContent = t.heroTitle;
-                if (heroSubtitle) heroSubtitle.textContent = t.heroSubtitle;
-                if (heroCta) heroCta.textContent = t.heroCta;
-                if (navHome) navHome.textContent = t.navHome;
-                if (navPortfolio) navPortfolio.textContent = t.navPortfolio;
-                if (navServices) navServices.textContent = t.navServices;
-                if (navAbout) navAbout.textContent = t.navAbout;
-                if (navContact) navContact.textContent = t.navContact;
-                if (footerAbout) footerAbout.textContent = t.footerAbout;
-                if (footerProjects) footerProjects.textContent = t.footerProjects;
-                if (footerServices) footerServices.textContent = t.footerServices;
-                if (footerBlog) footerBlog.textContent = t.footerBlog;
-                if (footerContact) footerContact.textContent = t.footerContact;
-
-                if (heroCta) {
-                  const baseUrl = 'https://api.whatsapp.com/send?phone=56971075121&text=';
-                  const encodedText = encodeURIComponent(t.whatsappText);
-                  heroCta.href = baseUrl + encodedText;
-                }
-
-                const htmlEl = document.documentElement;
-                if (htmlEl) {
-                  htmlEl.setAttribute('lang', lang === 'es' ? 'es' : 'en');
-                }
-              }
-
-              if (langToggle) {
-                langToggle.addEventListener('click', () => {
-                  currentLang = currentLang === 'es' ? 'en' : 'es';
-                  setLanguage(currentLang);
-                });
-              }
-
-              const splineSection = document.getElementById('spline-section');
-              const splineContent = document.getElementById('spline-content');
-
-              if (splineSection && splineContent) {
-                // Initial state
-                splineContent.style.opacity = '0';
-
-                window.addEventListener('scroll', () => {
-                  const rect = splineSection.getBoundingClientRect();
-                  const windowHeight = window.innerHeight;
-
-                  // Calculate how far the center of the section is from the center of the viewport
-                  const sectionCenter = rect.top + rect.height / 2;
-                  const viewportCenter = windowHeight / 2;
-                  const distance = Math.abs(viewportCenter - sectionCenter);
-
-                  // Define the range where it should be visible
-                  // Visible when within 40% of viewport height from center
-                  const maxDistance = windowHeight * 0.5;
-
-                  let opacity = 1 - (distance / maxDistance);
-
-                  // Clamp and ease
-                  opacity = Math.max(0, Math.min(1, opacity));
-                  opacity = Math.pow(opacity, 1.5); // Easing for smoother fade
-
-                  splineContent.style.opacity = opacity;
-
-                  // Add subtle parallax/scale effect
-                  const scale = 0.9 + (opacity * 0.1);
-                  const translateY = (viewportCenter - sectionCenter) * 0.1;
-                  splineContent.style.transform = `scale(${scale}) translateY(${translateY}px)`;
-                });
-              }
-            });
-          </script>
+      // ── Scroll parallax ────────────────────────────────────────────────────
+      window.addEventListener('scroll', () => {
+        const rect   = card.getBoundingClientRect();
+        const center = rect.top + rect.height / 2 - window.innerHeight / 2;
+        const par    = clamp(center * 0.04, -MAX_PAR, MAX_PAR);
+        card.querySelector('.sobre-mi__photo').style.transform =
+          `translateY(${par}px)`;
+      }, { passive: true });
+    })();
+  </script>
 
 </body>
-
 </html>
