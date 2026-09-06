@@ -1435,3 +1435,340 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
     flex: none;
   }
 }
+
+/* ════════════════════════════════════════════════════════════
+   BLOCK 12 — Archive page (archive.html)
+
+   A wall, not a gallery. The home page claims volume; this page is
+   the evidence, so every kept piece is on screen at once and none
+   of them opens. Desaturated at rest keeps the page monochrome as
+   DESIGN.md §2 requires — the work itself is full-colour news
+   graphics — and colour comes back only on the piece under the
+   cursor, one at a time.
+   ════════════════════════════════════════════════════════════ */
+
+/* The wall breaks wider than the 1140px reading measure. The masthead
+   keeps the normal container; the grid does not. */
+.container--wide { max-width: 1440px; }
+
+/* ── Masthead — catalogue front matter, not a second hero ──── */
+.archive-hero {
+  /* clears the 72px fixed header on top of the usual section rhythm */
+  padding: calc(72px + var(--section-py)) 0 0;
+}
+
+.archive-hero__layout {
+  display: grid;
+  gap: 3rem;
+  align-items: start;
+}
+
+.archive-hero__eyebrow {
+  font-size: 0.62rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--text-muted);
+  margin-bottom: 1.35rem;
+}
+
+.archive-hero__title {
+  font-size: clamp(2.3rem, 5.2vw, 4.1rem);
+  max-width: 16ch;
+  margin-bottom: 1.6rem;
+}
+
+.archive-hero__lead {
+  font-size: clamp(1rem, 1.6vw, 1.12rem);
+  line-height: 1.65;
+  color: var(--text-mid);
+  max-width: 58ch;
+}
+
+/* Figures use the hairline-row idiom already in the system
+   (.estudio__meta, .timeline) rather than the metric band — this is
+   front matter for a catalogue, not a stats strip. */
+.archive-figures { border-top: 1px solid var(--border); }
+
+.archive-figure {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: border-color var(--dur) var(--ease-out);
+}
+.archive-figure:hover { border-bottom-color: var(--border-hover); }
+
+.archive-figure__label {
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.archive-figure__value {
+  font-size: 1.45rem;
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* The archive's own count outranks the borrowed CV figures */
+.archive-figure--lead .archive-figure__value { font-size: 2.1rem; }
+
+/* ── The wall ─────────────────────────────────────────────── */
+.archive-wall {
+  padding: var(--section-py) 0 calc(var(--section-py) * 0.65);
+}
+
+.archive-wall__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.archive-wall__label,
+.archive-wall__count {
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.archive-wall__label { color: var(--text-muted); }
+.archive-wall__count {
+  color: var(--text-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Masonry via CSS columns — the technique the old build proved out.
+   Roughly 88% of the pieces are square, so this reads as a dense grid
+   rather than a ragged masonry. That is the intent. */
+.archive-grid {
+  --archive-gap: 0.6rem;
+  column-count: 2;
+  column-gap: var(--archive-gap);
+}
+
+.archive-tile {
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+  margin: 0 0 var(--archive-gap);
+  position: relative;
+}
+
+/* Reveal and hover sit on different elements on purpose: both want to
+   write `transform`, and `.reveal.is-visible` would fight a hover lift
+   declared on the same node. */
+.archive-tile.reveal:not(.is-visible) { transform: translateY(16px); }
+.archive-tile:hover { z-index: 3; }
+
+.archive-tile__frame {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--glass-border);
+  background: var(--bg-surface);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition:
+    border-color 0.42s var(--ease-out),
+    box-shadow   0.42s var(--ease-out),
+    transform    0.42s var(--ease-out);
+}
+
+.archive-tile:hover .archive-tile__frame {
+  transform: translateY(-3px);
+  border-color: var(--border-hover);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 24px 44px -18px rgba(0, 0, 0, 0.85);
+}
+
+.archive-tile__img {
+  width: 100%;
+  height: auto;      /* the width/height attributes hold the ratio — CLS 0 */
+  display: block;
+  filter: grayscale(1) brightness(0.74) contrast(1.06);
+  transition:
+    filter    0.55s var(--ease-out),
+    transform 0.65s var(--ease-out);
+}
+
+.archive-tile:hover .archive-tile__img {
+  filter: grayscale(0) brightness(1) contrast(1);
+  transform: scale(1.045);
+}
+
+/* No pointer, no hover: desaturation would be a permanent downgrade
+   rather than an interaction, so touch devices get the work in colour. */
+@media (hover: none) {
+  .archive-tile__img { filter: none; }
+}
+
+/* ── Outro — Behance demoted to a complement ──────────────── */
+.archive-outro { padding-bottom: var(--section-py); }
+
+.archive-outro__inner {
+  border-top: 1px solid var(--border);
+  padding-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.35rem;
+}
+
+.archive-outro__text {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  max-width: 48ch;
+}
+
+.archive-outro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.archive-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  transition: color var(--dur), gap 0.25s var(--ease-out);
+}
+.archive-back:hover { color: var(--text); gap: 0.62rem; }
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (min-width: 640px) {
+  .archive-grid { column-count: 3; }
+}
+
+@media (min-width: 1024px) {
+  /* Deliberately uneven, matching .estudio__layout */
+  .archive-hero__layout {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 4.5rem;
+  }
+  .archive-grid {
+    column-count: 4;
+    --archive-gap: 0.85rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .archive-grid { column-count: 5; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   BLOCK 14 — Services (Spanish only)
+
+   Rescued from the old production site's pricing cards, rebuilt as
+   hairline rows — the idiom .client and .timeline__item already use.
+   DESIGN.md bans equal-width card grids; five price cards side by side
+   is exactly that cliché, so the layout is a list instead. No badge,
+   no highlighted tier, no accent colour — same restraint as the rest
+   of the site.
+   ════════════════════════════════════════════════════════════ */
+.services-list {
+  list-style: none;
+  margin-top: 1.1rem;
+  border-top: 1px solid var(--border);
+}
+
+.service-row {
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--border);
+  transition: border-color var(--dur) var(--ease-out);
+}
+.service-row:hover { border-bottom-color: var(--border-hover); }
+
+.service-row__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.service-row__name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.service-row__price {
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.service-row__amount {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.service-row__unit {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.service-row__desc {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  margin-top: 0.7rem;
+  max-width: 52ch;
+}
+
+.service-row__includes {
+  list-style: none;
+  margin-top: 0.85rem;
+}
+
+.service-row__includes li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.service-row__includes li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--text-subtle);
+}
+
+.services-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+@media (min-width: 640px) {
+  .service-row__head { align-items: center; }
+}

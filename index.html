@@ -87,6 +87,7 @@
           <li><a href="#estudio"     class="nav__link" data-i18n="nav.studio">Studio</a></li>
           <li><a href="#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
           <li><a href="#experiencia" class="nav__link" data-i18n="nav.experience">Experience</a></li>
+          <li data-lang-only="es"><a href="#servicios" class="nav__link" data-i18n="nav.services">Servicios</a></li>
           <li><a href="#contacto"    class="nav__link" data-i18n="nav.contact">Contact</a></li>
           <li class="nav__lang" data-lang-toggle>
             <button type="button" data-lang-code="en" class="lang-toggle__btn">EN</button><span class="lang-toggle__sep" aria-hidden="true">/</span><button type="button" data-lang-code="es" class="lang-toggle__btn">ES</button>
@@ -411,14 +412,13 @@
             </a>
           </article>
 
-          <!-- 04 · BioBioChile — wide, closes the grid -->
+          <!-- 04 · BioBioChile — wide, closes the grid. Internal link: the
+               archive now lives on this site, not on Behance. -->
           <article class="project-card project-card--wide reveal" data-delay="0.24s">
             <a
-              href="https://www.behance.net/jaimesilva"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="archive.html"
               class="project-card__link"
-              aria-label="View the BioBioChile editorial archive on Behance"
+              aria-label="View the BioBioChile editorial archive"
               data-i18n-attr="aria-label:project4.aria"
             >
               <figure class="project-card__media project-card__media--plate">
@@ -434,10 +434,10 @@
               <div class="project-card__body">
                 <span class="project-tag" data-i18n="project4.tag">Information Design · Chile</span>
                 <h3 class="project-title" data-i18n="project4.title">BioBioChile</h3>
-                <p class="project-desc" data-i18n="project4.desc">Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 220 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.</p>
+                <p class="project-desc" data-i18n="project4.desc">Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 356 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.</p>
                 <p class="project-stack" data-i18n="project4.stack">Editorial infographics · Motion graphics · Illustration</p>
                 <span class="project-cta">
-                  <span data-i18n="projects.view_behance">View on Behance</span>
+                  <span data-i18n="projects.view_archive">View the archive</span>
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
                 </span>
               </div>
@@ -515,11 +515,112 @@
       </div>
     </section>
 
+    <!-- ══ SERVICIOS ═══════════════════════════════════════════════════════
+         Solo en español — mercado freelance chileno. data-lang-only oculta
+         la sección entera (y su link de nav) bajo inglés vía `hidden`. -->
+    <section id="servicios" class="section" aria-labelledby="servicios-title" data-lang-only="es">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">05</span>
+          <div>
+            <h2 id="servicios-title" class="section-title" data-i18n="services.title">Servicios diseñados para impulsar tu marca</h2>
+            <p class="section-sub" data-i18n="services.subtitle">Soluciones claras, precios en CLP y diseño profesional para estudios, marcas y emprendedores.</p>
+          </div>
+        </header>
+
+        <ol class="services-list">
+          <li class="service-row reveal">
+            <div class="service-row__head">
+              <h3 class="service-row__name" data-i18n="services.svc1.name">Professional — Sitio Corporativo</h3>
+              <p class="service-row__price">
+                <span class="service-row__amount" data-i18n="services.svc1.price">$625.000</span>
+                <span class="service-row__unit" data-i18n="services.svc1.unit">CLP</span>
+              </p>
+            </div>
+            <p class="service-row__desc" data-i18n="services.svc1.desc">4–6 secciones, interfaz moderna y optimización básica.</p>
+            <ul class="service-row__includes">
+              <li data-i18n="services.svc1.b1">Inicio, Servicios, Portafolio, Sobre mí, Contacto</li>
+              <li data-i18n="services.svc1.b2">Animaciones suaves y optimización de carga</li>
+              <li data-i18n="services.svc1.b3">Capacitación básica para actualizaciones</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal" data-delay="0.06s">
+            <div class="service-row__head">
+              <h3 class="service-row__name" data-i18n="services.svc2.name">Advanced — WordPress + Blog</h3>
+              <p class="service-row__price">
+                <span class="service-row__amount" data-i18n="services.svc2.price">$1.050.000</span>
+                <span class="service-row__unit" data-i18n="services.svc2.unit">CLP</span>
+              </p>
+            </div>
+            <p class="service-row__desc" data-i18n="services.svc2.desc">Sitio administrable con blog y soporte inicial.</p>
+            <ul class="service-row__includes">
+              <li data-i18n="services.svc2.b1">Blog / noticias</li>
+              <li data-i18n="services.svc2.b2">Optimización SEO básica</li>
+              <li data-i18n="services.svc2.b3">Dos sesiones de soporte post-lanzamiento</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal" data-delay="0.12s">
+            <div class="service-row__head">
+              <h3 class="service-row__name" data-i18n="services.svc3.name">Branding — Identidad de Marca</h3>
+              <p class="service-row__price">
+                <span class="service-row__amount" data-i18n="services.svc3.price">Desde $300.000</span>
+                <span class="service-row__unit" data-i18n="services.svc3.unit">CLP</span>
+              </p>
+            </div>
+            <p class="service-row__desc" data-i18n="services.svc3.desc">Identidad visual, aplicaciones y guías básicas.</p>
+            <ul class="service-row__includes">
+              <li data-i18n="services.svc3.b1">Logotipo, paleta y tipografías</li>
+              <li data-i18n="services.svc3.b2">Aplicaciones para redes y mockups</li>
+              <li data-i18n="services.svc3.b3">Plantillas editables</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal" data-delay="0.18s">
+            <div class="service-row__head">
+              <h3 class="service-row__name" data-i18n="services.svc4.name">Contenido Digital — Packs</h3>
+              <p class="service-row__price">
+                <span class="service-row__amount" data-i18n="services.svc4.price">Desde $200.000</span>
+                <span class="service-row__unit" data-i18n="services.svc4.unit">CLP / mes</span>
+              </p>
+            </div>
+            <p class="service-row__desc" data-i18n="services.svc4.desc">Packs mensuales de piezas para redes sociales.</p>
+            <ul class="service-row__includes">
+              <li data-i18n="services.svc4.b1">Piezas optimizadas para Instagram, TikTok y Facebook</li>
+              <li data-i18n="services.svc4.b2">Entrega editable y guía visual</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal" data-delay="0.24s">
+            <div class="service-row__head">
+              <h3 class="service-row__name" data-i18n="services.svc5.name">Soporte y Mantenimiento</h3>
+              <p class="service-row__price">
+                <span class="service-row__amount" data-i18n="services.svc5.price">Desde $60.000</span>
+                <span class="service-row__unit" data-i18n="services.svc5.unit">CLP / mes</span>
+              </p>
+            </div>
+            <p class="service-row__desc" data-i18n="services.svc5.desc">Correcciones, subida de contenido y respaldo.</p>
+            <ul class="service-row__includes">
+              <li data-i18n="services.svc5.b1">Ajustes visuales rápidos</li>
+              <li data-i18n="services.svc5.b2">Subida de contenido y copias de respaldo</li>
+            </ul>
+          </li>
+        </ol>
+
+        <div class="services-footer reveal" data-delay="0.1s">
+          <a href="#contacto" class="btn btn--outline">
+            <span data-i18n="services.cta">Conversemos sobre tu proyecto</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- ══ CONTACTO ══════════════════════════════════════════════════════════ -->
     <section id="contacto" class="section section--alt" aria-labelledby="contacto-title">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-num" aria-hidden="true">05</span>
+          <span class="section-num" aria-hidden="true" data-i18n="contact.section_num">05</span>
           <h2 id="contacto-title" class="section-title" data-i18n="contact.title">Got a project?</h2>
         </header>
 

@@ -20,6 +20,7 @@
       'nav.studio': 'Studio',
       'nav.projects': 'Work',
       'nav.experience': 'Experience',
+      'nav.services': '',
       'nav.contact': 'Contact',
       'nav.toggle_aria': 'Open menu',
       'nav.lang_toggle_aria': 'Switch language',
@@ -104,7 +105,7 @@
 
       'projects.title': 'Work',
       'projects.subtitle': 'Four projects. Two current studio clients, two from the years before — brand system, product spec, shipped front-end, daily editorial.',
-      'projects.view_behance': 'View on Behance',
+      'projects.view_archive': 'View the archive',
       'projects.visit_site': 'Visit the site',
       'projects.footer_cta': 'Full portfolio on Behance',
 
@@ -131,13 +132,14 @@
       'project3.desc': 'Site and visual identity for a neuromodulation clinic. Figma prototypes iterated with the stakeholders, then built on WordPress deliberately — the clinic keeps it running without a developer on retainer.',
       'project3.stack': 'Figma · WordPress · Responsive design',
 
-      'project4.aria': 'View the BioBioChile editorial archive on Behance',
+      'project4.aria': 'View the BioBioChile editorial archive',
       'project4.alt': 'Four editorial pieces from the BioBioChile archive: eclipse data map, Eloísa Díaz feature, wildfire coverage, Neptune illustration',
       'project4.tag': 'Information Design · Chile',
       'project4.title': 'BioBioChile',
-      'project4.desc': 'Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 220 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.',
+      'project4.desc': 'Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 356 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.',
       'project4.stack': 'Editorial infographics · Motion graphics · Illustration',
 
+      'contact.section_num': '05',
       'contact.title': 'Got a project?',
       'contact.lead': "Tell me what you're working on.<br>I reply within 24 hours.",
       'contact.social_aria': 'Social links',
@@ -157,8 +159,72 @@
 
       'footer.home_aria': 'Back to top',
 
+      // ── archive.html ──────────────────────────────────────────────────
+      // The piece count is written by archive.html from the data file, so it
+      // is deliberately absent from the prose here — the figures carry the
+      // numbers, the lead carries the qualitative claim.
+      'archive.meta_title': 'BioBioChile — editorial archive | Jaime Silva',
+      'archive.meta_description': 'Seven years of daily news graphics for BioBioChile: the full kept archive of infographics, illustration and editorial pieces by Jaime Silva.',
+      'archive.eyebrow': 'BioBioChile · Information design',
+      'archive.title': 'Seven years of daily news graphics.',
+      'archive.lead': 'Everything kept from seven years at one of Chile’s largest digital outlets — infographics, illustration and animated explainers, produced against a breaking-news clock and published the same day.',
+      'archive.fig1_label': 'Pieces in this archive',
+      'archive.fig2_label': 'Produced in total',
+      'archive.fig2_value': '1,400+',
+      'archive.fig3_label': 'Years in the newsroom',
+      'archive.fig3_value': '7',
+      'archive.fig4_label': 'Weekly output, minimum',
+      'archive.fig4_value': '4',
+      'archive.wall_label': 'The archive',
+      'archive.wall_count_label': 'pieces',
+      'archive.wall_aria': 'Editorial pieces from the BioBioChile archive',
+      'archive.outro': 'A curated selection, with the case-study write-ups, is on Behance.',
+      'archive.cta_behance': 'View the selection on Behance',
+      'archive.back': 'Back to the work',
+
       'gyro.activate': 'Enable tilt',
-      'gyro.activate_aria': 'Enable gyroscope tilt effect'
+      'gyro.activate_aria': 'Enable gyroscope tilt effect',
+
+      // ── Services section — Spanish-only (data-lang-only="es") ──────────
+      // Kept empty rather than omitted so the EN/ES key-parity check (same
+      // key set on both sides) still passes; the section is never visible
+      // in English regardless of what these resolve to.
+      'services.title': '',
+      'services.subtitle': '',
+      'services.svc1.name': '',
+      'services.svc1.desc': '',
+      'services.svc1.price': '',
+      'services.svc1.unit': '',
+      'services.svc1.b1': '',
+      'services.svc1.b2': '',
+      'services.svc1.b3': '',
+      'services.svc2.name': '',
+      'services.svc2.desc': '',
+      'services.svc2.price': '',
+      'services.svc2.unit': '',
+      'services.svc2.b1': '',
+      'services.svc2.b2': '',
+      'services.svc2.b3': '',
+      'services.svc3.name': '',
+      'services.svc3.desc': '',
+      'services.svc3.price': '',
+      'services.svc3.unit': '',
+      'services.svc3.b1': '',
+      'services.svc3.b2': '',
+      'services.svc3.b3': '',
+      'services.svc4.name': '',
+      'services.svc4.desc': '',
+      'services.svc4.price': '',
+      'services.svc4.unit': '',
+      'services.svc4.b1': '',
+      'services.svc4.b2': '',
+      'services.svc5.name': '',
+      'services.svc5.desc': '',
+      'services.svc5.price': '',
+      'services.svc5.unit': '',
+      'services.svc5.b1': '',
+      'services.svc5.b2': '',
+      'services.cta': ''
     },
 
     es: {
@@ -171,6 +237,7 @@
       'nav.studio': 'Estudio',
       'nav.projects': 'Trabajo',
       'nav.experience': 'Experiencia',
+      'nav.services': 'Servicios',
       'nav.contact': 'Contacto',
       'nav.toggle_aria': 'Abrir menú',
       'nav.lang_toggle_aria': 'Cambiar idioma',
@@ -255,7 +322,7 @@
 
       'projects.title': 'Trabajo',
       'projects.subtitle': 'Cuatro proyectos. Dos clientes actuales del estudio y dos de los años anteriores — sistema de marca, especificación de producto, front-end en producción y editorial diario.',
-      'projects.view_behance': 'Ver en Behance',
+      'projects.view_archive': 'Ver el archivo',
       'projects.visit_site': 'Ver el sitio',
       'projects.footer_cta': 'Portafolio completo en Behance',
 
@@ -282,13 +349,14 @@
       'project3.desc': 'Sitio e identidad visual para un centro de neuromodulación. Prototipos en Figma iterados con los stakeholders y construcción en WordPress por decisión: el centro lo mantiene sin depender de un desarrollador.',
       'project3.stack': 'Figma · WordPress · Diseño responsivo',
 
-      'project4.aria': 'Ver el archivo editorial de BioBioChile en Behance',
+      'project4.aria': 'Ver el archivo editorial de BioBioChile',
       'project4.alt': 'Cuatro piezas del archivo BioBioChile: mapa de datos del eclipse, reportaje sobre Eloísa Díaz, cobertura de incendios forestales, ilustración de Neptuno',
       'project4.tag': 'Diseño de Información · Chile',
       'project4.title': 'BioBioChile',
-      'project4.desc': 'Siete años de gráfica diaria para uno de los medios digitales más grandes de Chile: 1.400+ piezas producidas, 220 conservadas en el archivo. Infografía estática, motion graphics y explicativos animados, contra reloj de última hora.',
+      'project4.desc': 'Siete años de gráfica diaria para uno de los medios digitales más grandes de Chile: 1.400+ piezas producidas, 356 conservadas en el archivo. Infografía estática, motion graphics y explicativos animados, contra reloj de última hora.',
       'project4.stack': 'Infografía editorial · Motion graphics · Ilustración',
 
+      'contact.section_num': '06',
       'contact.title': '¿Tienes un proyecto?',
       'contact.lead': 'Cuéntame en qué estás trabajando.<br>Respondo en menos de 24 horas.',
       'contact.social_aria': 'Redes sociales',
@@ -308,8 +376,76 @@
 
       'footer.home_aria': 'Volver al inicio',
 
+      // ── archive.html ──────────────────────────────────────────────────
+      'archive.meta_title': 'BioBioChile — archivo editorial | Jaime Silva',
+      'archive.meta_description': 'Siete años de gráfica de prensa diaria para BioBioChile: el archivo completo de infografías, ilustración y piezas editoriales de Jaime Silva.',
+      'archive.eyebrow': 'BioBioChile · Diseño de información',
+      'archive.title': 'Siete años de gráfica de prensa diaria.',
+      'archive.lead': 'Todo lo que se conservó de siete años en uno de los medios digitales más grandes de Chile: infografías, ilustración y explicadores animados, hechos contra el reloj de la última hora y publicados el mismo día.',
+      'archive.fig1_label': 'Piezas en este archivo',
+      'archive.fig2_label': 'Producidas en total',
+      'archive.fig2_value': '1.400+',
+      'archive.fig3_label': 'Años en la redacción',
+      'archive.fig3_value': '7',
+      'archive.fig4_label': 'Producción semanal, mínimo',
+      'archive.fig4_value': '4',
+      'archive.wall_label': 'El archivo',
+      'archive.wall_count_label': 'piezas',
+      'archive.wall_aria': 'Piezas editoriales del archivo de BioBioChile',
+      'archive.outro': 'Una selección curada, con los textos de cada caso, está en Behance.',
+      'archive.cta_behance': 'Ver la selección en Behance',
+      'archive.back': 'Volver al trabajo',
+
       'gyro.activate': 'Activar giro',
-      'gyro.activate_aria': 'Activar efecto giroscopio'
+      'gyro.activate_aria': 'Activar efecto giroscopio',
+
+      // ── Servicios — solo en español (data-lang-only="es") ───────────────
+      // Copy rescatado verbatim del sitio de producción anterior
+      // (jsdg-portfolio.vercel.app), ajustado al tono editorial de este
+      // sitio. Montos ×2,5 sobre los originales, tier Starter eliminado —
+      // decisión de Jaime.
+      'services.title': 'Servicios diseñados para impulsar tu marca',
+      'services.subtitle': 'Soluciones claras, precios en CLP y diseño profesional para estudios, marcas y emprendedores.',
+
+      'services.svc1.name': 'Professional — Sitio Corporativo',
+      'services.svc1.desc': '4–6 secciones, interfaz moderna y optimización básica.',
+      'services.svc1.price': '$625.000',
+      'services.svc1.unit': 'CLP',
+      'services.svc1.b1': 'Inicio, Servicios, Portafolio, Sobre mí, Contacto',
+      'services.svc1.b2': 'Animaciones suaves y optimización de carga',
+      'services.svc1.b3': 'Capacitación básica para actualizaciones',
+
+      'services.svc2.name': 'Advanced — WordPress + Blog',
+      'services.svc2.desc': 'Sitio administrable con blog y soporte inicial.',
+      'services.svc2.price': '$1.050.000',
+      'services.svc2.unit': 'CLP',
+      'services.svc2.b1': 'Blog / noticias',
+      'services.svc2.b2': 'Optimización SEO básica',
+      'services.svc2.b3': 'Dos sesiones de soporte post-lanzamiento',
+
+      'services.svc3.name': 'Branding — Identidad de Marca',
+      'services.svc3.desc': 'Identidad visual, aplicaciones y guías básicas.',
+      'services.svc3.price': 'Desde $300.000',
+      'services.svc3.unit': 'CLP',
+      'services.svc3.b1': 'Logotipo, paleta y tipografías',
+      'services.svc3.b2': 'Aplicaciones para redes y mockups',
+      'services.svc3.b3': 'Plantillas editables',
+
+      'services.svc4.name': 'Contenido Digital — Packs',
+      'services.svc4.desc': 'Packs mensuales de piezas para redes sociales.',
+      'services.svc4.price': 'Desde $200.000',
+      'services.svc4.unit': 'CLP / mes',
+      'services.svc4.b1': 'Piezas optimizadas para Instagram, TikTok y Facebook',
+      'services.svc4.b2': 'Entrega editable y guía visual',
+
+      'services.svc5.name': 'Soporte y Mantenimiento',
+      'services.svc5.desc': 'Correcciones, subida de contenido y respaldo.',
+      'services.svc5.price': 'Desde $60.000',
+      'services.svc5.unit': 'CLP / mes',
+      'services.svc5.b1': 'Ajustes visuales rápidos',
+      'services.svc5.b2': 'Subida de contenido y copias de respaldo',
+
+      'services.cta': 'Conversemos sobre tu proyecto'
     }
   };
 
@@ -348,9 +484,20 @@
       });
     });
 
-    document.title = t(lang, 'meta.title');
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute('content', t(lang, 'meta.description'));
+    // General-purpose language gate: any node (section, nav item, etc.) can
+    // declare data-lang-only="es" (or "en") to exist in only one language.
+    // `hidden` is used rather than a style so it also drops the node from the
+    // accessibility tree and out of tab order — not just off-screen.
+    document.querySelectorAll('[data-lang-only]').forEach((el) => {
+      el.hidden = el.getAttribute('data-lang-only') !== lang;
+    });
+
+    // The title and meta description are NOT forced here. Each page declares
+    // its own key in the markup — <title data-i18n> and
+    // <meta name="description" data-i18n-attr> — and the generic loops above
+    // already resolve them. Writing 'meta.title' unconditionally would give
+    // every page the home page's title, which is wrong the moment a second
+    // page exists (archive.html).
     const ogLocale = document.querySelector('meta[property="og:locale"]');
     if (ogLocale) ogLocale.setAttribute('content', lang === 'es' ? 'es_CL' : 'en_US');
     const ogLocaleAlt = document.querySelector('meta[property="og:locale:alternate"]');
