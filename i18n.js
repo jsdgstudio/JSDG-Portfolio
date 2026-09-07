@@ -133,7 +133,7 @@
       'project3.stack': 'Figma · WordPress · Responsive design',
 
       'project4.aria': 'View the BioBioChile editorial archive',
-      'project4.alt': 'Four editorial pieces from the BioBioChile archive: eclipse data map, Eloísa Díaz feature, wildfire coverage, Neptune illustration',
+      'project4.alt': 'Twenty-four pieces from the BioBioChile archive laid out as a contact sheet: illustration, editorial graphics and covers',
       'project4.tag': 'Information Design · Chile',
       'project4.title': 'BioBioChile',
       'project4.desc': 'Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 356 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.',
@@ -350,7 +350,7 @@
       'project3.stack': 'Figma · WordPress · Diseño responsivo',
 
       'project4.aria': 'Ver el archivo editorial de BioBioChile',
-      'project4.alt': 'Cuatro piezas del archivo BioBioChile: mapa de datos del eclipse, reportaje sobre Eloísa Díaz, cobertura de incendios forestales, ilustración de Neptuno',
+      'project4.alt': 'Veinticuatro piezas del archivo de BioBioChile dispuestas como hoja de contactos: ilustración, gráfica editorial y portadas',
       'project4.tag': 'Diseño de Información · Chile',
       'project4.title': 'BioBioChile',
       'project4.desc': 'Siete años de gráfica diaria para uno de los medios digitales más grandes de Chile: 1.400+ piezas producidas, 356 conservadas en el archivo. Infografía estática, motion graphics y explicativos animados, contra reloj de última hora.',

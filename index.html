@@ -421,15 +421,25 @@
               aria-label="View the BioBioChile editorial archive"
               data-i18n-attr="aria-label:project4.aria"
             >
-              <figure class="project-card__media project-card__media--plate">
+              <!-- The cover is a contact sheet of real archive pieces, not a
+                   single screenshot: the other three cards each lead to one
+                   site, this one leads to a wall of 356, and the media should
+                   say so before the copy does. The count is hardcoded because
+                   index.html does not load archive-data.js — it is stated in
+                   project4.desc too, so both move together. -->
+              <figure class="project-card__media project-card__media--plate project-card__media--mosaic">
                 <img
-                  src="assets/images/projects/project-bbcl.webp"
-                  width="1120"
-                  height="1120"
-                  alt="Four editorial pieces from the BioBioChile archive: eclipse data map, Eloísa Díaz feature, wildfire coverage, Neptune illustration"
+                  src="assets/images/projects/project-bbcl-mosaic.webp"
+                  width="840"
+                  height="558"
+                  alt="Twenty-four pieces from the BioBioChile archive laid out as a contact sheet: illustration, editorial graphics and covers"
                   data-i18n-attr="alt:project4.alt"
                   loading="lazy"
                 />
+                <span class="archive-count" aria-hidden="true">
+                  <span class="archive-count__num">356</span>
+                  <span class="archive-count__label" data-i18n="archive.wall_count_label">pieces</span>
+                </span>
               </figure>
               <div class="project-card__body">
                 <span class="project-tag" data-i18n="project4.tag">Information Design · Chile</span>

@@ -1441,10 +1441,13 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
 
    A wall, not a gallery. The home page claims volume; this page is
    the evidence, so every kept piece is on screen at once and none
-   of them opens. Desaturated at rest keeps the page monochrome as
-   DESIGN.md §2 requires — the work itself is full-colour news
-   graphics — and colour comes back only on the piece under the
-   cursor, one at a time.
+   of them opens.
+
+   The tiles were originally desaturated at rest, to hold DESIGN.md §2's
+   monochrome rule, with colour returning on hover. Jaime vetoed that:
+   the work IS full-colour news graphics, and greying it out sells it
+   short. The wall now shows the pieces as they were published, and the
+   surrounding chrome carries the monochrome discipline instead.
    ════════════════════════════════════════════════════════════ */
 
 /* The wall breaks wider than the 1140px reading measure. The masthead
@@ -1598,21 +1601,11 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
   width: 100%;
   height: auto;      /* the width/height attributes hold the ratio — CLS 0 */
   display: block;
-  filter: grayscale(1) brightness(0.74) contrast(1.06);
-  transition:
-    filter    0.55s var(--ease-out),
-    transform 0.65s var(--ease-out);
+  transition: transform 0.65s var(--ease-out);
 }
 
 .archive-tile:hover .archive-tile__img {
-  filter: grayscale(0) brightness(1) contrast(1);
   transform: scale(1.045);
-}
-
-/* No pointer, no hover: desaturation would be a permanent downgrade
-   rather than an interaction, so touch devices get the work in colour. */
-@media (hover: none) {
-  .archive-tile__img { filter: none; }
 }
 
 /* ── Outro — Behance demoted to a complement ──────────────── */
@@ -1767,6 +1760,59 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
   display: flex;
   justify-content: center;
   margin-top: 3rem;
+}
+
+/* ════════════════════════════════════════════════════════════
+   Archive card cover — the contact sheet on the home page
+
+   The other three project cards each lead to a single site, so one
+   screenshot describes them honestly. This one leads to 356 pieces,
+   and a single screenshot undersold that: it looked like the other
+   three. The media is a mosaic of real pieces, with the count set in
+   the same big-number/small-label idiom the metrics band already uses,
+   so it reads as native rather than as a badge stuck on top.
+   ════════════════════════════════════════════════════════════ */
+.project-card__media--mosaic { position: relative; }
+
+/* A deeper scrim than the standard 64px frosted edge: the count sits
+   over live artwork, so it needs its own ground to stay legible. */
+.project-card__media--mosaic::after {
+  height: 72%;
+  background: linear-gradient(
+    to top,
+    rgba(8, 8, 8, 0.97) 0%,
+    rgba(8, 8, 8, 0.88) 22%,
+    rgba(8, 8, 8, 0.5) 55%,
+    transparent 100%
+  );
+}
+
+.archive-count {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.05rem;
+  z-index: 2;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.archive-count__num {
+  font-size: 2.4rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.archive-count__label {
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-mid);
 }
 
 @media (min-width: 640px) {
