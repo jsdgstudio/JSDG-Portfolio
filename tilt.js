@@ -65,13 +65,13 @@
     const onTurn = (e) => {
       if (e.gamma == null || e.beta == null) return;
       if (b0 === null) { b0 = e.beta; g0 = e.gamma; }
-      b0 += (e.beta - b0) * 0.015;                         // slow re-centre
-      g0 += (e.gamma - g0) * 0.015;
+      b0 += (e.beta - b0) * 0.01;                         // slow re-centre
+      g0 += (e.gamma - g0) * 0.01;
       const dg = e.gamma - g0, db = e.beta - b0;
       gyroEls.forEach(({ el, s, max, go }) => {
         if (s.on || (io && !seen.has(el))) return;
-        s.ty = Math.max(-max, Math.min(max, dg * 0.45));
-        s.tx = Math.max(-max, Math.min(max, -db * 0.3));
+        s.ty = Math.max(-max, Math.min(max, dg * 0.7));
+        s.tx = Math.max(-max, Math.min(max, -db * 0.45));
         el.classList.toggle('is-tilting', Math.abs(dg) + Math.abs(db) > 1.5);
         go();
       });
