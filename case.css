@@ -1,0 +1,583 @@
+/* ════════════════════════════════════════════════════════════
+   Case pages (grip.html, later meridiana.html / synaptech.html)
+
+   Loaded after styles.css, only on case pages, so the home page
+   does not carry these rules. Reuses the archive masthead idiom
+   (.archive-hero, .archive-figures) and adds what a case needs:
+   brand plates, a design-system file tree, a process ledger.
+
+   Client imagery is full colour (it is the work, same call as the
+   archive wall); the chrome around it stays monochrome per DESIGN.md.
+   ════════════════════════════════════════════════════════════ */
+
+/* ── Masthead extras ──────────────────────────────────────── */
+.case-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  margin-top: 2rem;
+}
+
+.case-hero__note {
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  max-width: 34ch;
+}
+
+/* Text values in the figure rows: smaller than the numeric ones and
+   allowed to wrap, so "Brand · Design system · Site" never overflows */
+.case-figure__text {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: right;
+  line-height: 1.35;
+}
+
+/* ── Media plates ─────────────────────────────────────────── */
+.case-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+}
+
+.case-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-caption {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0.85rem 0 0;
+  background: var(--bg);
+}
+
+/* The logo sits on the house surface with room around it, so the
+   lockup reads as a mark rather than as a screenshot */
+.case-media--logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-surface);
+  border: 1px solid var(--glass-border);
+}
+
+.case-media--logo img {
+  width: 78%;
+  margin: auto;
+  padding: 3.5rem 0;
+}
+
+.case-media--logo .case-caption {
+  padding: 0 1.25rem 1rem;
+  background: transparent;
+}
+
+.case-media--full { margin-top: 1rem; }
+
+/* ── Opening plate ────────────────────────────────────────── */
+.case-open { padding: 4rem 0 0; }
+
+.case-open__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+/* ── Sections ─────────────────────────────────────────────── */
+.case-section { padding: var(--section-py) 0; }
+
+.case-section--alt {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.case-section__head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.case-section__head .section-num { grid-row: 1 / 3; }
+
+.case-section__title {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--text);
+  margin-bottom: 1.1rem;
+}
+
+.case-section__text {
+  font-size: clamp(1rem, 1.5vw, 1.08rem);
+  line-height: 1.7;
+  color: var(--text-mid);
+  max-width: 62ch;
+}
+
+/* ── 01 Brand ─────────────────────────────────────────────── */
+/* Studio mockups of the final mark: the object leads full width, the
+   applications follow. Small screens: lead, a pair, then the last full width. */
+.case-brand__applications {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.case-brand__applications > :first-child,
+.case-brand__applications > :last-child { grid-column: 1 / -1; }
+
+/* The site on devices, under the screenshots */
+.case-devices {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.case-routes {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.case-routes__label {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+
+.case-routes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+/* ── 02 Design system ─────────────────────────────────────── */
+.case-ds {
+  display: grid;
+  gap: 3rem;
+}
+
+.case-ds__figures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1.5rem 2.75rem;
+}
+
+.case-ds__figure {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+}
+
+.case-ds__value {
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.case-ds__figure--lead .case-ds__value { font-size: clamp(3.6rem, 10vw, 6rem); }
+
+.case-ds__label {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.case-tree { list-style: none; border-top: 1px solid var(--border); }
+
+.case-tree__row {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-tree__file {
+  font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  font-size: 0.82rem;
+  color: var(--text);
+}
+
+.case-tree__desc {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+/* ── 03 Site ──────────────────────────────────────────────── */
+.case-site {
+  display: grid;
+  gap: 1rem;
+}
+
+.case-site__art {
+  display: grid;
+  gap: 1rem;
+}
+
+/* ── 04 Method ────────────────────────────────────────────── */
+.case-flow__label {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.case-flow__list { list-style: none; border-top: 1px solid var(--border); }
+
+.case-flow__row {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-flow__step {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.case-flow__text {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--text-mid);
+  max-width: 64ch;
+}
+
+/* The gate is the one row that is a decision, not a step: a heavier
+   rule marks it, no colour */
+.case-flow__row--gate {
+  border-left: 2px solid var(--text);
+  padding-left: 1rem;
+}
+
+.case-quote {
+  margin: 4.5rem 0 3.5rem;
+  max-width: 30ch;
+}
+
+.case-quote p {
+  font-size: clamp(1.5rem, 3.4vw, 2.3rem);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.case-tally {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+}
+
+.case-tally__item {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.45rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-tally__value {
+  font-size: 1.9rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.case-tally__label {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.case-outro { padding-top: var(--section-py); }
+
+/* ── Tablet 640px ─────────────────────────────────────────── */
+@media (min-width: 640px) {
+  .case-brand__applications { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+  .case-brand__applications > :last-child { grid-column: auto; }
+  .case-devices { grid-template-columns: 1fr 1fr; }
+
+  .case-routes__grid { gap: 1rem; }
+
+  .case-tree__row { grid-template-columns: 13rem 1fr; gap: 1.5rem; align-items: baseline; }
+  .case-flow__row { grid-template-columns: 10rem 1fr; gap: 1.5rem; align-items: baseline; }
+
+  .case-tally { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+/* ── Desktop 1024px — uneven splits, never equal bands ────── */
+@media (min-width: 1024px) {
+  .case-open__grid { grid-template-columns: 1fr 1.65fr; align-items: stretch; }
+  .case-open__grid .case-media--logo { height: 100%; }
+
+  .case-ds { grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start; }
+  .case-ds__figures { flex-direction: column; align-items: flex-start; }
+
+  .case-site { grid-template-columns: 1.65fr 1fr; align-items: start; }
+
+  /* Exploration steps down in size: it is the road, not the mark */
+  .case-routes__grid { max-width: 62%; }
+
+  /* Lead mockup: a wide letterbox so it does not take a whole screen */
+  .case-brand__applications > :first-child img { aspect-ratio: 2 / 1; object-fit: cover; }
+}
+
+/* ── Case 02 · Meridiana — brand ground, palette, type ─────── */
+/* The brand's own forest black: the ivory wordmark only reads on it. */
+.case-media--forest {
+  background: #0f130e;
+  border: 1px solid var(--glass-border);
+}
+
+.case-media--forest img { width: 62%; }
+
+.case-palette {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.case-palette__chip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.case-palette__swatch {
+  display: block;
+  aspect-ratio: 5 / 3;
+  border-radius: var(--r-md);
+  background: var(--chip);
+  border: 1px solid var(--glass-border);
+}
+
+.case-palette__name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.case-palette__hex {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: -0.35rem;
+}
+
+.case-type {
+  display: grid;
+  gap: 0;
+  margin-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.case-type__row {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-type__role {
+  font-size: .72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.case-type__val { font-size: 1rem; color: var(--text); }
+
+.case-tally--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.case-meridiana__brand { display: grid; gap: 1rem; }
+
+@media (min-width: 640px) {
+  .case-palette { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .case-type__row { grid-template-columns: 13rem 1fr; gap: 1.5rem; align-items: baseline; }
+  .case-tally--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  /* Uneven split, palette and type under the lockup plate */
+  .case-meridiana__brand { grid-template-columns: 1fr 1.65fr; align-items: stretch; }
+  .case-meridiana__brand .case-media--logo { height: 100%; }
+}
+
+/* Longer quote (Meridiana): wider measure, smaller size so it stays a sentence, not a column */
+.case-quote--long { max-width: 46ch; }
+.case-quote--long p { font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.3; }
+
+/* ── Case 03 · Synaptech — light ground for the grey/blue logo, brochure panel ── */
+/* The logo is mid-grey and light blue: it needs the paper tone the live site uses, not the dark surface. */
+.case-media--paper {
+  background: #faf9f6;
+  border: 1px solid var(--glass-border);
+}
+
+.case-media--paper img { width: 74%; }
+.case-media--paper .case-caption { color: #5b6062; }
+
+/* Tall brochure panel: cropped to a calm portrait so it sits beside the palette */
+.case-synaptech__panel img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 55%; }
+
+@media (min-width: 1024px) {
+  .case-synaptech__brand { grid-template-columns: 1fr 1.65fr; align-items: start; }
+  /* Single art image beside the treatments page: crop to the main image's height so the pair ends level */
+  .case-synaptech__site .case-site__art img { aspect-ratio: 8 / 9; object-fit: cover; object-position: left top; }
+}
+
+/* ── CePIA (cepia.html) — brand night ground, diagram pair, mockup note ── */
+/* The site's own night blue (theme #060D14): the phone capture and the header diagrams are made for it. */
+.case-media--night {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #060d14;
+  border: 1px solid var(--glass-border);
+}
+
+.case-media--night .case-caption { padding: 0 1.25rem 1rem; background: transparent; }
+
+/* Phone capture: sized by width, centred on the plate */
+.case-open__grid .case-media--night img { width: min(54%, 230px); margin: auto; padding: 2rem 0; }
+
+.case-cepia__diaglabel { margin: 2.5rem 0 0.75rem; }
+.case-cepia__diagrams { display: grid; gap: 1rem; }
+.case-cepia__diagrams .case-media--night img { width: 100%; }
+
+.case-hero__note { margin-top: 1rem; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); max-width: 46ch; }
+
+@media (min-width: 1024px) {
+  /* The desktop capture sets the row height; the phone takes whatever height is left in its plate
+     (flex-basis 0), so the pair ends level and neither capture is cropped */
+  .case-open__grid .case-media--night img { flex: 1 1 0; min-height: 0; width: 100%; padding: 1.5rem 0 1rem; object-fit: contain; }
+}
+
+@media (min-width: 640px) {
+  /* Dish 660×480 and band 680×340: these widths give both the same height */
+  .case-cepia__diagrams { grid-template-columns: 1fr 1.4545fr; align-items: start; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   MOTION (2026-12-12) — case pages. Same gate and same motion.js as the
+   home page: everything below only applies under `html.has-motion`, and each
+   hidden state is scoped to a `.reveal` ancestor so nothing can stay hidden
+   without an observer that will show it. Clips sit on children, never on the
+   observed element itself.
+   ════════════════════════════════════════════════════════════ */
+
+/* Masthead: the title is wiped in, then the lead, actions and figures follow */
+html.has-motion .archive-hero { --hp: 0; }
+html.has-motion .archive-hero__layout {
+  opacity: calc(1 - var(--hp) * .7);
+  translate: 0 calc(var(--hp) * -5vh);
+}
+html.has-motion .reveal .archive-hero__title {
+  clip-path: inset(0 0 100% 0); translate: 0 55%;
+  transition: clip-path 1.1s var(--ease-out) .1s, translate 1.1s var(--ease-out) .1s;
+}
+html.has-motion .reveal.is-visible .archive-hero__title { clip-path: inset(-10% -2% -10% -2%); translate: 0 0; }
+html.has-motion .reveal .archive-hero__eyebrow {
+  opacity: 0; translate: -.8rem 0;
+  transition: opacity .8s var(--ease-out) .3s, translate .8s var(--ease-out) .3s;
+}
+html.has-motion .reveal.is-visible .archive-hero__eyebrow { opacity: 1; translate: 0 0; }
+html.has-motion .reveal .archive-hero__lead,
+html.has-motion .reveal .case-hero__actions,
+html.has-motion .reveal .case-hero__note {
+  opacity: 0; translate: 0 1.2rem;
+  transition: opacity .9s var(--ease-out) .45s, translate .9s var(--ease-out) .45s;
+}
+html.has-motion .reveal .case-hero__actions { transition-delay: .6s; }
+html.has-motion .reveal .case-hero__note { transition-delay: .7s; }
+html.has-motion .reveal.is-visible .archive-hero__lead,
+html.has-motion .reveal.is-visible .case-hero__actions,
+html.has-motion .reveal.is-visible .case-hero__note { opacity: 1; translate: 0 0; }
+
+html.has-motion .reveal .archive-figure {
+  opacity: 0; translate: 0 1rem;
+  transition: opacity .8s var(--ease-out), translate .8s var(--ease-out), border-color var(--dur) var(--ease-out);
+}
+html.has-motion .reveal.is-visible .archive-figure { opacity: 1; translate: 0 0; }
+html.has-motion .reveal.is-visible .archive-figure:nth-child(1) { transition-delay: .35s, .35s, 0s; }
+html.has-motion .reveal.is-visible .archive-figure:nth-child(2) { transition-delay: .45s, .45s, 0s; }
+html.has-motion .reveal.is-visible .archive-figure:nth-child(3) { transition-delay: .55s, .55s, 0s; }
+html.has-motion .reveal.is-visible .archive-figure:nth-child(4) { transition-delay: .65s, .65s, 0s; }
+
+/* Section heads: number slides in, title wipes up, a hairline draws underneath */
+.case-section__head { position: relative; }
+.case-section__head::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -1.5rem; height: 1px;
+  background: var(--border-hover); transform-origin: left;
+}
+html.has-motion .case-section__head.reveal::after { transform: scaleX(0); transition: transform 1.4s var(--ease-out) .25s; }
+html.has-motion .case-section__head.reveal.is-visible::after { transform: scaleX(1); }
+html.has-motion .case-section__head.reveal .case-section__title {
+  clip-path: inset(0 0 100% 0); translate: 0 55%;
+  transition: clip-path 1s var(--ease-out) .1s, translate 1s var(--ease-out) .1s;
+}
+html.has-motion .case-section__head.reveal.is-visible .case-section__title { clip-path: inset(-10% -2% -10% -2%); translate: 0 0; }
+html.has-motion .case-section__head.reveal .section-num {
+  opacity: 0; translate: -.8rem 0;
+  transition: opacity .8s var(--ease-out) .35s, translate .8s var(--ease-out) .35s;
+}
+html.has-motion .case-section__head.reveal.is-visible .section-num { opacity: 1; translate: 0 0; }
+html.has-motion .case-section__head.reveal .case-section__text {
+  opacity: 0; translate: 0 1rem;
+  transition: opacity .9s var(--ease-out) .4s, translate .9s var(--ease-out) .4s;
+}
+html.has-motion .case-section__head.reveal.is-visible .case-section__text { opacity: 1; translate: 0 0; }
+
+/* Plates: the picture is wiped open from the top while it settles from a zoom */
+html.has-motion .reveal .case-media img {
+  clip-path: inset(0 0 100% 0); scale: 1.12;
+  transition: clip-path 1.2s var(--ease-out) .2s, scale 1.8s var(--ease-out) .2s;
+}
+html.has-motion .reveal.is-visible .case-media img { clip-path: inset(0); scale: 1; }
+
+/* Tally rows: cells arrive one after another (the numbers count up in motion.js) */
+html.has-motion .reveal .case-tally__item {
+  opacity: 0; translate: 0 1rem;
+  transition: opacity .8s var(--ease-out), translate .8s var(--ease-out);
+}
+html.has-motion .reveal.is-visible .case-tally__item { opacity: 1; translate: 0 0; }
+html.has-motion .reveal.is-visible .case-tally__item:nth-child(2) { transition-delay: .1s; }
+html.has-motion .reveal.is-visible .case-tally__item:nth-child(3) { transition-delay: .2s; }
+html.has-motion .reveal.is-visible .case-tally__item:nth-child(4) { transition-delay: .3s; }
+html.has-motion .reveal.is-visible .case-tally__item:nth-child(5) { transition-delay: .4s; }
+html.has-motion .reveal.is-visible .case-tally__item:nth-child(6) { transition-delay: .5s; }
+.case-tally__value { font-variant-numeric: tabular-nums; }

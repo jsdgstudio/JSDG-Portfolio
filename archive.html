@@ -29,11 +29,16 @@
 
   <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261213g" />
+  <link rel="stylesheet" href="cards.css?v=20261213g" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <script src="loading.js?v=20261213a"></script>
   <script src="i18n.js" defer></script>
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-motion')</script>
+  <script src="motion.js" defer></script>
+  <script src="tilt.js?v=20261212j" defer></script>
 </head>
 <body>
 
@@ -53,9 +58,9 @@
       </a>
       <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.main_aria">
         <ul class="nav__links" id="nav-links">
+          <li><a href="index.html#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
           <li><a href="index.html#sobre-mi"    class="nav__link" data-i18n="nav.about">About</a></li>
           <li><a href="index.html#estudio"     class="nav__link" data-i18n="nav.studio">Studio</a></li>
-          <li><a href="index.html#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
           <li><a href="index.html#experiencia" class="nav__link" data-i18n="nav.experience">Experience</a></li>
           <li><a href="index.html#contacto"    class="nav__link" data-i18n="nav.contact">Contact</a></li>
           <li class="nav__lang" data-lang-toggle>
@@ -236,6 +241,18 @@
       </div>
     </section>
 
+    <!-- ══ NEXT CASE ══════════════════════════════════════════════════════ -->
+    <section class="case-next" aria-labelledby="next-title">
+      <div class="container case-next__inner reveal">
+        <div class="case-next__text">
+          <p class="case-next__eyebrow" data-i18n="case.next">Next case</p>
+          <h2 class="case-next__title" id="next-title" data-i18n="project1.title">grIP Venture Collective</h2>
+          <a href="grip.html" class="case-next__link"><span data-i18n="case.open">Open the case</span> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M19 12l-6-6M19 12l-6 6"/></svg></a>
+        </div>
+        <a class="pcard pcard--next" href="grip.html" data-tilt="8"> <span class="pcard__edge" aria-hidden="true"><span data-i18n="card1.edge"></span><span class="pcard__edge-num">01 / 05</span></span> <figure class="pcard__plate"><img src="assets/images/cards/grip.webp" width="640" height="719" alt="" decoding="async" /></figure> <div class="pcard__foot"> <h3 class="pcard__title" data-i18n="project1.title">grIP Venture Collective</h3> <p class="pcard__line" data-i18n="card1.line"></p> <p class="pcard__state" data-i18n="card1.state"></p> </div> <span class="pcard__stack" data-i18n="project1.stack" hidden></span><span class="pcard__status" data-i18n="project1.status" hidden></span> <span class="tilt-shine" aria-hidden="true"></span> </a>
+      </div>
+    </section>
+
   </main>
 
   <!-- ══ FOOTER ════════════════════════════════════════════════════════ -->
@@ -265,6 +282,11 @@
             <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
           </svg>
         </a>
+        <a href="https://www.instagram.com/jsdg.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
       </nav>
     </div>
   </footer>
@@ -274,7 +296,7 @@
     const siteHeader = document.getElementById('site-header');
     if (siteHeader) {
       window.addEventListener('scroll', () => {
-        siteHeader.classList.toggle('header--scrolled', window.scrollY > 48);
+        siteHeader.classList.toggle('header--scrolled', window.scrollY > 8);
       }, { passive: true });
     }
 

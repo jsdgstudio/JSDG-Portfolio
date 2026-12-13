@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
-  <title data-i18n="meta.title">Jaime Silva — Designer &amp; Front-End Developer</title>
+  <meta name="description" content="Design engineer in Concepción, Chile. I build design systems that AI agents can work from — brand, tokens and components to a Next.js product in production — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <title data-i18n="meta.title">Jaime Silva — Design Engineer · AI-Ready Design Systems</title>
 
   <link rel="canonical" href="https://jsdg-portfolio.vercel.app/" />
   <link rel="alternate" hreflang="en" href="https://jsdg-portfolio.vercel.app/" />
@@ -16,24 +16,30 @@
   <meta property="og:site_name" content="Jaime Silva" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="es_CL" />
-  <meta property="og:title" content="Jaime Silva — Designer &amp; Front-End Developer" data-i18n-attr="content:meta.title" />
-  <meta property="og:description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <meta property="og:title" content="Jaime Silva — Design Engineer · AI-Ready Design Systems" data-i18n-attr="content:meta.title" />
+  <meta property="og:description" content="Design engineer in Concepción, Chile. I build design systems that AI agents can work from — brand, tokens and components to a Next.js product in production — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
   <meta property="og:image" content="https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="1280" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jaime Silva — Designer &amp; Front-End Developer" data-i18n-attr="content:meta.title" />
-  <meta name="twitter:description" content="Designer and front-end developer in Concepción, Chile. I take products from identity systems to shipped code — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
+  <meta name="twitter:title" content="Jaime Silva — Design Engineer · AI-Ready Design Systems" data-i18n-attr="content:meta.title" />
+  <meta name="twitter:description" content="Design engineer in Concepción, Chile. I build design systems that AI agents can work from — brand, tokens and components to a Next.js product in production — for clients in the US and Colombia." data-i18n-attr="content:meta.description" />
   <meta name="twitter:image" content="https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp" />
 
   <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261213g" />
+  <link rel="stylesheet" href="cards.css?v=20261213g" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <script src="loading.js?v=20261213a"></script>
   <script src="i18n.js" defer></script>
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-motion')</script>
+  <script src="motion.js" defer></script>
+  <script src="tilt.js?v=20261212j" defer></script>
+  <script src="deck.js?v=20261213b" defer></script>
 
   <script type="application/ld+json">
   {
@@ -42,7 +48,7 @@
     "name": "Jaime Silva",
     "url": "https://jsdg-portfolio.vercel.app/",
     "image": "https://jsdg-portfolio.vercel.app/assets/images/hero-poster.webp",
-    "jobTitle": "Designer & Front-End Developer",
+    "jobTitle": "Design Engineer",
     "worksFor": {
       "@type": "Organization",
       "name": "TT estudio"
@@ -53,12 +59,13 @@
       "addressCountry": "CL"
     },
     "knowsAbout": [
-      "Design Systems",
-      "Front-End Development",
+      "Agent Workflows",
+      "Context Architecture",
+      "Tool Calling",
+      "Model Context Protocol",
+      "Agent-Readable Design Systems",
       "Product Design",
-      "Brand & Visual Identity",
-      "Editorial Design",
-      "AI Integration"
+      "Front-End Delivery"
     ],
     "sameAs": [
       "https://linkedin.com/in/jssdg",
@@ -68,6 +75,7 @@
   </script>
 </head>
 <body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
 
   <!-- ══ HEADER ══════════════════════════════════════════════════════════ -->
   <header class="header" id="site-header">
@@ -83,11 +91,10 @@
       </a>
       <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.main_aria">
         <ul class="nav__links" id="nav-links">
+          <li><a href="#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
           <li><a href="#sobre-mi"    class="nav__link" data-i18n="nav.about">About</a></li>
           <li><a href="#estudio"     class="nav__link" data-i18n="nav.studio">Studio</a></li>
-          <li><a href="#proyectos"   class="nav__link" data-i18n="nav.projects">Work</a></li>
           <li><a href="#experiencia" class="nav__link" data-i18n="nav.experience">Experience</a></li>
-          <li data-lang-only="es"><a href="#servicios" class="nav__link" data-i18n="nav.services">Servicios</a></li>
           <li><a href="#contacto"    class="nav__link" data-i18n="nav.contact">Contact</a></li>
           <li class="nav__lang" data-lang-toggle>
             <button type="button" data-lang-code="en" class="lang-toggle__btn">EN</button><span class="lang-toggle__sep" aria-hidden="true">/</span><button type="button" data-lang-code="es" class="lang-toggle__btn">ES</button>
@@ -114,23 +121,28 @@
     <section id="hero" class="hero" aria-label="Introduction" data-i18n-attr="aria-label:hero.aria_label">
       <video class="hero__video" autoplay muted loop playsinline aria-hidden="true"
              preload="metadata" poster="assets/images/hero-poster.webp"
-             data-src="assets/images/bg.mp4"></video>
+             data-src="assets/images/bg-loop.mp4"></video>
       <div class="hero__overlay" aria-hidden="true"></div>
 
       <div class="hero__inner container">
         <div class="hero__content">
-          <p class="hero__eyebrow" data-i18n="hero.eyebrow">Graphic Designer &amp; UX/UI</p>
+          <p class="hero__eyebrow" data-i18n="hero.eyebrow">Design Engineer · AI-Ready Design Systems</p>
           <h1 class="hero__title">
-            <span class="hero__line" data-i18n="hero.line1">I create</span>
-            <span class="hero__line" data-i18n="hero.line2">identities</span>
-            <span class="hero__line hero__line--stroke" data-i18n="hero.line3">that connect.</span>
+            <span class="hero__line" data-i18n="hero.line1">Context in.</span>
+            <span class="hero__line" data-i18n="hero.line2">Agents at work.</span>
+            <span class="hero__line hero__line--stroke" data-i18n="hero.line3">Product out.</span>
           </h1>
-          <p class="hero__sub" data-i18n="hero.sub">
-            Based in Concepción, Chile.
-          </p>
-          <div class="hero__actions">
-            <a href="#proyectos" class="btn btn--primary" data-i18n="hero.cta_projects">View projects</a>
-            <a href="#contacto"  class="btn btn--ghost" data-i18n="hero.cta_contact">Let's talk</a>
+          <!-- Sub-copy and actions share one hairline-topped row under the
+               headline (two columns from 1024px): the H1 carries the scale,
+               this row carries the reading. -->
+          <div class="hero__foot">
+            <p class="hero__sub" data-i18n="hero.sub">
+              Brand, design system and context, so an AI agent can build your product without guessing. Concepción, Chile · remote.
+            </p>
+            <div class="hero__actions">
+              <a href="#proyectos" class="btn btn--primary" data-i18n="hero.cta_projects">See the work</a>
+              <a href="#contacto"  class="btn btn--ghost" data-i18n="hero.cta_contact">Let's talk</a>
+            </div>
           </div>
         </div>
       </div>
@@ -143,51 +155,176 @@
       </div>
     </section>
 
+    <!-- ══ PROYECTOS ═════════════════════════════════════════════════════════ -->
+    <section id="proyectos" class="section" aria-labelledby="proyectos-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-num" aria-hidden="true">01</span>
+          <div>
+            <h2 id="proyectos-title" class="section-title" data-i18n="projects.title">Work</h2>
+            <p class="section-sub" data-i18n="projects.subtitle">A selection of the work. The full portfolio is on Behance.</p>
+          </div>
+        </header>
+
+      </div>
+
+      <!-- Project deck: a grid of cards by default; deck.js turns it into a
+           scroll-driven 3D carousel on wide pointer screens (see PLAN_CARDS.md). -->
+      <div class="deck" id="deck">
+        <div class="deck__ambient" aria-hidden="true"><i style="background-image:url(assets/images/ambient/grip.webp)"></i><i style="background-image:url(assets/images/ambient/meridiana.webp)"></i><i style="background-image:url(assets/images/ambient/synaptech.webp)"></i><i style="background-image:url(assets/images/ambient/cepia.webp)"></i><i style="background-image:url(assets/images/ambient/bbcl.webp)"></i></div>
+        <div class="deck__stage">
+          <ul class="pcards" id="deck-cards">
+            <li class="deck__item">
+              <a class="pcard" href="grip.html" data-tilt="8">
+                <span class="pcard__edge" aria-hidden="true"><span data-i18n="card1.edge"></span><span class="pcard__edge-num">01 / 05</span></span>
+                <figure class="pcard__plate"><img src="assets/images/cards/grip.webp" width="640" height="719" alt="" decoding="async" /></figure>
+                <div class="pcard__foot">
+                  <h3 class="pcard__title" data-i18n="project1.title">grIP Venture Collective</h3>
+                  <p class="pcard__line" data-i18n="card1.line"></p>
+                  <p class="pcard__state" data-i18n="card1.state"></p>
+                </div>
+                <span class="pcard__stack" data-i18n="project1.stack" hidden></span><span class="pcard__status" data-i18n="project1.status" hidden></span>
+                <span class="tilt-shine" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li class="deck__item">
+              <a class="pcard" href="meridiana.html" data-tilt="8">
+                <span class="pcard__edge" aria-hidden="true"><span data-i18n="card2.edge"></span><span class="pcard__edge-num">02 / 05</span></span>
+                <figure class="pcard__plate"><img src="assets/images/cards/meridiana.webp" width="640" height="719" alt="" decoding="async" /></figure>
+                <div class="pcard__foot">
+                  <h3 class="pcard__title" data-i18n="project2.title">Meridiana Journeys</h3>
+                  <p class="pcard__line" data-i18n="card2.line"></p>
+                  <p class="pcard__state" data-i18n="card2.state"></p>
+                </div>
+                <span class="pcard__stack" data-i18n="project2.stack" hidden></span><span class="pcard__status" data-i18n="project2.status" hidden></span>
+                <span class="tilt-shine" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li class="deck__item">
+              <a class="pcard" href="synaptech.html" data-tilt="8">
+                <span class="pcard__edge" aria-hidden="true"><span data-i18n="card3.edge"></span><span class="pcard__edge-num">03 / 05</span></span>
+                <figure class="pcard__plate"><img src="assets/images/cards/synaptech.webp" width="640" height="719" alt="" decoding="async" /></figure>
+                <div class="pcard__foot">
+                  <h3 class="pcard__title" data-i18n="project3.title">Synaptech</h3>
+                  <p class="pcard__line" data-i18n="card3.line"></p>
+                  <p class="pcard__state" data-i18n="card3.state"></p>
+                </div>
+                <span class="pcard__stack" data-i18n="project3.stack" hidden></span><span class="pcard__status" data-i18n="project3.status" hidden></span>
+                <span class="tilt-shine" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li class="deck__item">
+              <a class="pcard" href="cepia.html" data-tilt="8">
+                <span class="pcard__edge" aria-hidden="true"><span data-i18n="card7.edge"></span><span class="pcard__edge-num">04 / 05</span></span>
+                <figure class="pcard__plate"><img src="assets/images/cards/cepia.webp" width="640" height="719" alt="" decoding="async" /></figure>
+                <div class="pcard__foot">
+                  <h3 class="pcard__title" data-i18n="card_cepia.title">CePIA</h3>
+                  <p class="pcard__line" data-i18n="card7.line"></p>
+                  <p class="pcard__state" data-i18n="card7.state"></p>
+                </div>
+                <span class="pcard__stack" data-i18n="card_cepia.stack" hidden></span><span class="pcard__status" data-i18n="card_cepia.status" hidden></span>
+                <span class="tilt-shine" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li class="deck__item">
+              <a class="pcard" href="archive.html" data-tilt="8">
+                <span class="pcard__edge" aria-hidden="true"><span data-i18n="card4.edge"></span><span class="pcard__edge-num">05 / 05</span></span>
+                <figure class="pcard__plate"><img src="assets/images/cards/bbcl.webp" width="640" height="719" alt="" decoding="async" /></figure>
+                <div class="pcard__foot">
+                  <h3 class="pcard__title" data-i18n="project4.title">BioBioChile</h3>
+                  <p class="pcard__line" data-i18n="card4.line"></p>
+                  <p class="pcard__state" data-i18n="card4.state"></p>
+                </div>
+                <span class="pcard__stack" data-i18n="project4.stack" hidden></span>
+                <span class="tilt-shine" aria-hidden="true"></span>
+              </a>
+            </li>
+          </ul>
+          <div class="deck__hud" aria-hidden="true">
+            <p class="deck__count"><span id="deck-n">01</span> / 05</p>
+            <p class="deck__name" id="deck-name"></p>
+          </div>
+          <div class="deck__handle" id="deck-handle" role="slider" tabindex="0" aria-label="Project cards" data-i18n-attr="aria-label:cards.slider" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+            <p class="deck__hint" data-i18n="cards.hint">Drag to travel · click a card to open</p>
+            <span class="deck__ticks" aria-hidden="true"></span>
+            <span class="deck__thumb" aria-hidden="true"></span>
+            <button class="deck__arrow deck__arrow--prev" type="button" id="deck-prev" aria-label="Previous project" data-i18n-attr="aria-label:cards.prev"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M6.5 1.5 3 5l3.5 3.5"/></svg></button>
+            <button class="deck__arrow deck__arrow--next" type="button" id="deck-next" aria-label="Next project" data-i18n-attr="aria-label:cards.next"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1.5 7 5 3.5 8.5"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="projects-footer reveal" data-delay="0.1s">
+          <a
+            href="https://www.behance.net/jaimesilva"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline"
+          >
+            <span data-i18n="projects.footer_cta">Full portfolio on Behance</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- ══ SOBRE MÍ ═════════════════════════════════════════════════════════ -->
     <section id="sobre-mi" class="section" aria-labelledby="sobre-mi-title">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-num" aria-hidden="true">01</span>
+          <span class="section-num" aria-hidden="true">02</span>
           <h2 id="sobre-mi-title" class="section-title" data-i18n="about.title">About</h2>
         </header>
 
         <div class="sobre-mi__layout">
-          <figure class="sobre-mi__figure reveal" id="tilt-card">
-            <div class="tilt-wrap">
-              <img
-                src="assets/images/WhatsApp%20Image%202025-11-13%20at%2015.36.43.jpeg"
-                alt="Jaime Silva, graphic designer and co-founder of a creative studio in Concepción, Chile"
-                data-i18n-attr="alt:about.photo_alt"
-                loading="lazy"
-                class="sobre-mi__photo"
-              />
-              <div class="tilt-shine" aria-hidden="true"></div>
+          <figure class="sobre-mi__figure reveal">
+            <div class="pcard pcard--one" data-tilt="7" data-tilt-gyro>
+              <span class="pcard__edge" aria-hidden="true"><span data-i18n="about.card_edge">Design Engineer · Concepción, Chile</span></span>
+              <div class="pcard__plate">
+                <img
+                  src="assets/images/WhatsApp%20Image%202025-11-13%20at%2015.36.43.jpeg"
+                  alt="Jaime Silva, design engineer and founder of TT estudio in Concepción, Chile"
+                  data-i18n-attr="alt:about.photo_alt"
+                  loading="lazy"
+                  decoding="async"
+                  class="sobre-mi__photo"
+                />
+              </div>
+              <div class="pcard__foot">
+                <p class="pcard__title">Jaime Silva</p>
+                <p class="pcard__line" data-i18n="about.card_line">Context. Agents. Product.</p>
+              </div>
+              <span class="pcard__seal" aria-hidden="true"><img src="assets/JSDG-01.svg" alt="" width="36" height="16" /><b>1/1</b></span>
+              <span class="tilt-shine" aria-hidden="true"></span>
             </div>
-            <figcaption class="sobre-mi__caption" data-i18n="about.caption">Concepción, Chile</figcaption>
+            <figcaption class="sobre-mi__caption visually-hidden" data-i18n="about.caption">Concepción, Chile</figcaption>
           </figure>
 
           <div class="sobre-mi__body">
             <div class="reveal" data-delay="0.05s">
               <p class="text-lead" data-i18n="about.lead">
-                Designer and front-end developer. I take a product from its identity system through to the code that ships it.
+                I design how AI agents work inside a product: what they read, which tools they can call, what they are not allowed to do, and the interface where a person checks the result.
               </p>
               <p class="text-body" data-i18n="about.body1">
-                I run TT estudio, an independent practice working with clients in the United States and Colombia. Before that: ten years inside newsrooms and research centres, where the deadline was daily and the brief was rarely finished.
+                For ten years I designed information against a daily deadline — 1,400+ pieces at BioBioChile, then research and clinical sites at CePIA and Synaptech. That work is mostly structure: what goes first, what gets cut, what a reader needs in order to act. Agent context is the same problem with a stricter reader.
               </p>
               <p class="text-body" data-i18n="about.body2">
-                The work joins two ends that usually sit apart — brand systems with real rules, and the front-ends that implement them. AI tooling is part of how I build: the design system I wrote for grIP is structured to be read by agents as well as by people.
+                Today I run TT estudio. I work with Claude Code, MCP tool servers and skill files, and write design systems as specs a model can load before it generates anything. Next.js, Sanity and Vercel sit at the delivery end. I don't sell backend engineering: I architect the workflow, write the context layer, and build the interface that puts it in front of people.
+              </p>
+              <p class="text-body" data-i18n="about.body3">
+                I start with the image: brand, then design system, then the product built around it. The model writes code against decisions already made — grIP's design system ships as a skill it reads first.
               </p>
             </div>
 
             <div class="skills-block reveal" data-delay="0.12s">
               <p class="skills-block__label" data-i18n="about.skills_label">Practice</p>
               <ul class="skills-block__list">
-                <li data-i18n="skill.design_systems">Design Systems</li>
-                <li data-i18n="skill.frontend">Front-End Development</li>
+                <li data-i18n="skill.agents">Agent Workflows</li>
+                <li data-i18n="skill.context">Context Architecture</li>
+                <li data-i18n="skill.tools">Tool Calling · MCP</li>
+                <li data-i18n="skill.agent_ds">Agent-Readable Design Systems</li>
                 <li data-i18n="skill.product">Product Design</li>
-                <li data-i18n="skill.identity">Brand &amp; Visual Identity</li>
-                <li data-i18n="skill.editorial">Editorial Design</li>
-                <li data-i18n="skill.ai">AI Integration</li>
+                <li data-i18n="skill.frontend">Front-End Delivery</li>
               </ul>
             </div>
           </div>
@@ -195,34 +332,11 @@
       </div>
     </section>
 
-    <!-- ══ MARQUEE ══════════════════════════════════════════════════════════ -->
-    <div class="marquee-strip" aria-hidden="true">
-      <div class="marquee">
-        <div class="marquee__track">
-          <span class="marquee__word" data-i18n="skill.design_systems">Design Systems</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.frontend">Front-End Development</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.product">Product Design</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.identity">Brand &amp; Visual Identity</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.editorial">Editorial Design</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.ai">AI Integration</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="location.concepcion">Concepción, Chile</span><span class="marquee__dot">·</span>
-          <!-- duplicate for seamless loop -->
-          <span class="marquee__word" data-i18n="skill.design_systems">Design Systems</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.frontend">Front-End Development</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.product">Product Design</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.identity">Brand &amp; Visual Identity</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.editorial">Editorial Design</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="skill.ai">AI Integration</span><span class="marquee__dot">·</span>
-          <span class="marquee__word" data-i18n="location.concepcion">Concepción, Chile</span><span class="marquee__dot">·</span>
-        </div>
-      </div>
-    </div>
-
     <!-- ══ ESTUDIO ══════════════════════════════════════════════════════════ -->
     <section id="estudio" class="section section--alt" aria-labelledby="estudio-title">
       <div class="container">
         <header class="section-header reveal">
-          <span class="section-num" aria-hidden="true">02</span>
+          <span class="section-num" aria-hidden="true">03</span>
           <h2 id="estudio-title" class="section-title" data-i18n="studio.title">The studio</h2>
         </header>
 
@@ -287,185 +401,10 @@
             <dd class="metric__label" data-i18n="metric2.label">Editorial pieces produced at BioBioChile</dd>
           </div>
           <div class="metric reveal" data-delay="0.12s">
-            <dt class="metric__value" data-i18n="metric3.value">1.6M</dt>
-            <dd class="metric__label" data-i18n="metric3.label">Instagram audience at the outlet it ran on</dd>
-          </div>
-          <div class="metric reveal" data-delay="0.18s">
             <dt class="metric__value" data-i18n="metric4.value">2</dt>
             <dd class="metric__label" data-i18n="metric4.label">International clients — United States, Colombia</dd>
           </div>
         </dl>
-      </div>
-    </section>
-
-    <!-- ══ PROYECTOS ═════════════════════════════════════════════════════════ -->
-    <section id="proyectos" class="section" aria-labelledby="proyectos-title">
-      <div class="container">
-        <header class="section-header reveal">
-          <span class="section-num" aria-hidden="true">03</span>
-          <div>
-            <h2 id="proyectos-title" class="section-title" data-i18n="projects.title">Work</h2>
-            <p class="section-sub" data-i18n="projects.subtitle">A selection of the work. The full portfolio is on Behance.</p>
-          </div>
-        </header>
-
-        <div class="projects-grid">
-
-          <!-- 01 · grIP Venture Collective — featured -->
-          <article class="project-card project-card--featured reveal">
-            <a
-              href="https://grip-venture-site.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-card__link"
-              aria-label="Visit the grIP Venture Collective site"
-              data-i18n-attr="aria-label:project1.aria"
-            >
-              <figure class="project-card__media project-card__media--plate">
-                <img
-                  src="assets/images/projects/project-grip.webp"
-                  width="1200"
-                  height="933"
-                  alt="grIP Venture Collective — homepage of the production site"
-                  data-i18n-attr="alt:project1.alt"
-                  loading="lazy"
-                />
-              </figure>
-              <div class="project-card__body">
-                <span class="project-tag" data-i18n="project1.tag">Web Development · United States</span>
-                <h3 class="project-title" data-i18n="project1.title">grIP Venture Collective</h3>
-                <p class="project-desc" data-i18n="project1.desc">A venture platform taken end to end: brand rebuild, then a design system of 171 tokens and 12 components, then an eight-page site on Next.js 16 and React 19 with Sanity behind it, so the team edits their own copy without calling me.</p>
-                <p class="project-note" data-i18n="project1.note">The design system also ships as a skill an AI agent can read and build against — 25 guideline cards and a bundled component library, not a PDF nobody opens.</p>
-                <p class="project-stack" data-i18n="project1.stack">Next.js 16 · React 19 · Sanity · Tailwind 4 · TypeScript · Vercel</p>
-                <p class="project-status" data-i18n="project1.status">In production · 95 commits · client domain pending</p>
-                <span class="project-cta">
-                  <span data-i18n="projects.visit_site">Visit the site</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </span>
-              </div>
-            </a>
-          </article>
-
-          <!-- 02 · Meridiana Journeys -->
-          <article class="project-card reveal" data-delay="0.08s">
-            <a
-              href="https://frontend-gamma-two-x51zunvwh2.vercel.app/es"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-card__link"
-              aria-label="Visit the Meridiana Journeys site"
-              data-i18n-attr="aria-label:project2.aria"
-            >
-              <figure class="project-card__media project-card__media--plate">
-                <img
-                  src="assets/images/projects/project-meridiana.webp"
-                  width="900"
-                  height="617"
-                  alt="Meridiana Journeys — homepage, cultural travel across Colombia"
-                  data-i18n-attr="alt:project2.alt"
-                  loading="lazy"
-                />
-              </figure>
-              <div class="project-card__body">
-                <span class="project-tag" data-i18n="project2.tag">Product Design · Colombia</span>
-                <h3 class="project-title" data-i18n="project2.title">Meridiana Journeys</h3>
-                <p class="project-desc" data-i18n="project2.desc">Cultural travel for readers rather than bookers. A written product spec came first; the build follows it — bilingual ES/EN on real localised routes, a token-driven type and colour system, and a journal that carries editorial weight instead of decorating the page.</p>
-                <p class="project-stack" data-i18n="project2.stack">Next.js 14 · React · Tailwind · Framer Motion · TypeScript</p>
-                <span class="project-cta">
-                  <span data-i18n="projects.visit_site">Visit the site</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </span>
-              </div>
-            </a>
-          </article>
-
-          <!-- 03 · Synaptech -->
-          <article class="project-card reveal" data-delay="0.16s">
-            <a
-              href="https://neurosynaptech.cl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-card__link"
-              aria-label="Visit the Synaptech site"
-              data-i18n-attr="aria-label:project3.aria"
-            >
-              <figure class="project-card__media project-card__media--plate">
-                <img
-                  src="assets/images/projects/project-synaptech.webp"
-                  width="900"
-                  height="617"
-                  alt="Synaptech — homepage of a neuromodulation clinic site"
-                  data-i18n-attr="alt:project3.alt"
-                  loading="lazy"
-                />
-              </figure>
-              <div class="project-card__body">
-                <span class="project-tag" data-i18n="project3.tag">Product Design · Chile</span>
-                <h3 class="project-title" data-i18n="project3.title">Synaptech</h3>
-                <p class="project-desc" data-i18n="project3.desc">Site and visual identity for a neuromodulation clinic. Figma prototypes iterated with the stakeholders, then built on WordPress deliberately — the clinic keeps it running without a developer on retainer.</p>
-                <p class="project-stack" data-i18n="project3.stack">Figma · WordPress · Responsive design</p>
-                <span class="project-cta">
-                  <span data-i18n="projects.visit_site">Visit the site</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </span>
-              </div>
-            </a>
-          </article>
-
-          <!-- 04 · BioBioChile — wide, closes the grid. Internal link: the
-               archive now lives on this site, not on Behance. -->
-          <article class="project-card project-card--wide reveal" data-delay="0.24s">
-            <a
-              href="archive.html"
-              class="project-card__link"
-              aria-label="View the BioBioChile editorial archive"
-              data-i18n-attr="aria-label:project4.aria"
-            >
-              <!-- The cover is a contact sheet of real archive pieces, not a
-                   single screenshot: the other three cards each lead to one
-                   site, this one leads to a wall of 356, and the media should
-                   say so before the copy does. The count is hardcoded because
-                   index.html does not load archive-data.js — it is stated in
-                   project4.desc too, so both move together. -->
-              <figure class="project-card__media project-card__media--plate project-card__media--mosaic">
-                <img
-                  src="assets/images/projects/project-bbcl-mosaic.webp"
-                  width="840"
-                  height="558"
-                  alt="Twenty-four pieces from the BioBioChile archive laid out as a contact sheet: illustration, editorial graphics and covers"
-                  data-i18n-attr="alt:project4.alt"
-                  loading="lazy"
-                />
-                <span class="archive-count" aria-hidden="true">
-                  <span class="archive-count__num">356</span>
-                  <span class="archive-count__label" data-i18n="archive.wall_count_label">pieces</span>
-                </span>
-              </figure>
-              <div class="project-card__body">
-                <span class="project-tag" data-i18n="project4.tag">Information Design · Chile</span>
-                <h3 class="project-title" data-i18n="project4.title">BioBioChile</h3>
-                <p class="project-desc" data-i18n="project4.desc">Seven years of daily news graphics for one of Chile’s largest digital outlets: 1,400+ pieces produced, 356 kept for the archive. Static infographics, motion graphics and animated explainers, made against a breaking-news clock.</p>
-                <p class="project-stack" data-i18n="project4.stack">Editorial infographics · Motion graphics · Illustration</p>
-                <span class="project-cta">
-                  <span data-i18n="projects.view_archive">View the archive</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-                </span>
-              </div>
-            </a>
-          </article>
-
-        </div>
-
-        <div class="projects-footer reveal" data-delay="0.1s">
-          <a
-            href="https://www.behance.net/jaimesilva"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--outline"
-          >
-            <span data-i18n="projects.footer_cta">Full portfolio on Behance</span>
-          </a>
-        </div>
       </div>
     </section>
 
@@ -476,7 +415,7 @@
           <span class="section-num" aria-hidden="true">04</span>
           <div>
             <h2 id="experiencia-title" class="section-title" data-i18n="experience.title">Experience</h2>
-            <p class="section-sub" data-i18n="experience.subtitle">Ten years of visual work, moving from print deadlines to shipped interfaces.</p>
+            <p class="section-sub" data-i18n="experience.subtitle">Ten years, from print deadlines to shipped interfaces.</p>
           </div>
         </header>
 
@@ -486,7 +425,7 @@
             <div class="timeline__body">
               <h3 class="timeline__org" data-i18n="exp1.org">TT estudio</h3>
               <p class="timeline__role" data-i18n="exp1.role">Founder — design and front-end</p>
-              <p class="timeline__desc" data-i18n="exp1.desc">Independent practice. Brand systems, product design and Next.js front-ends for clients in the United States and Colombia.</p>
+              <p class="timeline__desc" data-i18n="exp1.desc">Brand, product design and Next.js front-ends for clients in the US and Colombia.</p>
             </div>
           </li>
           <li class="timeline__item reveal" data-delay="0.06s">
@@ -494,7 +433,7 @@
             <div class="timeline__body">
               <h3 class="timeline__org" data-i18n="exp2.org">Synaptech</h3>
               <p class="timeline__role" data-i18n="exp2.role">UX/UI, web and brand designer</p>
-              <p class="timeline__desc" data-i18n="exp2.desc">Full institutional site and visual identity for a neuromodulation clinic, built for patients with no clinical background. Figma, WordPress.</p>
+              <p class="timeline__desc" data-i18n="exp2.desc">Site and identity for a neuromodulation clinic. The case is above.</p>
             </div>
           </li>
           <li class="timeline__item reveal" data-delay="0.12s">
@@ -502,7 +441,7 @@
             <div class="timeline__body">
               <h3 class="timeline__org" data-i18n="exp3.org">CePIA — Universidad de Concepción</h3>
               <p class="timeline__role" data-i18n="exp3.role">UX/UI designer and researcher</p>
-              <p class="timeline__desc" data-i18n="exp3.desc">Redesign of the research centre site: information architecture and navigation for an academic audience, and complex technical material made readable.</p>
+              <p class="timeline__desc" data-i18n="exp3.desc">Research centre site: information architecture for an academic audience.</p>
             </div>
           </li>
           <li class="timeline__item reveal" data-delay="0.18s">
@@ -510,7 +449,7 @@
             <div class="timeline__body">
               <h3 class="timeline__org" data-i18n="exp4.org">MKT Street</h3>
               <p class="timeline__role" data-i18n="exp4.role">Content manager and digital designer</p>
-              <p class="timeline__desc" data-i18n="exp4.desc">Led a creative team of three to four people across digital campaigns.</p>
+              <p class="timeline__desc" data-i18n="exp4.desc">Led a creative team of three to four on digital campaigns.</p>
             </div>
           </li>
           <li class="timeline__item reveal" data-delay="0.24s">
@@ -518,111 +457,10 @@
             <div class="timeline__body">
               <h3 class="timeline__org" data-i18n="exp5.org">BioBioChile</h3>
               <p class="timeline__role" data-i18n="exp5.role">Editorial designer and illustrator</p>
-              <p class="timeline__desc" data-i18n="exp5.desc">Seven years of information design under breaking-news pressure: 1,400+ pieces, at least four a week, from static graphics to motion.</p>
+              <p class="timeline__desc" data-i18n="exp5.desc">1,400+ news graphics, from static to motion, for an outlet with 1.6M followers on Instagram.</p>
             </div>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ══ SERVICIOS ═══════════════════════════════════════════════════════
-         Solo en español — mercado freelance chileno. data-lang-only oculta
-         la sección entera (y su link de nav) bajo inglés vía `hidden`. -->
-    <section id="servicios" class="section" aria-labelledby="servicios-title" data-lang-only="es">
-      <div class="container">
-        <header class="section-header reveal">
-          <span class="section-num" aria-hidden="true">05</span>
-          <div>
-            <h2 id="servicios-title" class="section-title" data-i18n="services.title">Servicios diseñados para impulsar tu marca</h2>
-            <p class="section-sub" data-i18n="services.subtitle">Soluciones claras, precios en CLP y diseño profesional para estudios, marcas y emprendedores.</p>
-          </div>
-        </header>
-
-        <ol class="services-list">
-          <li class="service-row reveal">
-            <div class="service-row__head">
-              <h3 class="service-row__name" data-i18n="services.svc1.name">Professional — Sitio Corporativo</h3>
-              <p class="service-row__price">
-                <span class="service-row__amount" data-i18n="services.svc1.price">$625.000</span>
-                <span class="service-row__unit" data-i18n="services.svc1.unit">CLP</span>
-              </p>
-            </div>
-            <p class="service-row__desc" data-i18n="services.svc1.desc">4–6 secciones, interfaz moderna y optimización básica.</p>
-            <ul class="service-row__includes">
-              <li data-i18n="services.svc1.b1">Inicio, Servicios, Portafolio, Sobre mí, Contacto</li>
-              <li data-i18n="services.svc1.b2">Animaciones suaves y optimización de carga</li>
-              <li data-i18n="services.svc1.b3">Capacitación básica para actualizaciones</li>
-            </ul>
-          </li>
-
-          <li class="service-row reveal" data-delay="0.06s">
-            <div class="service-row__head">
-              <h3 class="service-row__name" data-i18n="services.svc2.name">Advanced — WordPress + Blog</h3>
-              <p class="service-row__price">
-                <span class="service-row__amount" data-i18n="services.svc2.price">$1.050.000</span>
-                <span class="service-row__unit" data-i18n="services.svc2.unit">CLP</span>
-              </p>
-            </div>
-            <p class="service-row__desc" data-i18n="services.svc2.desc">Sitio administrable con blog y soporte inicial.</p>
-            <ul class="service-row__includes">
-              <li data-i18n="services.svc2.b1">Blog / noticias</li>
-              <li data-i18n="services.svc2.b2">Optimización SEO básica</li>
-              <li data-i18n="services.svc2.b3">Dos sesiones de soporte post-lanzamiento</li>
-            </ul>
-          </li>
-
-          <li class="service-row reveal" data-delay="0.12s">
-            <div class="service-row__head">
-              <h3 class="service-row__name" data-i18n="services.svc3.name">Branding — Identidad de Marca</h3>
-              <p class="service-row__price">
-                <span class="service-row__amount" data-i18n="services.svc3.price">Desde $300.000</span>
-                <span class="service-row__unit" data-i18n="services.svc3.unit">CLP</span>
-              </p>
-            </div>
-            <p class="service-row__desc" data-i18n="services.svc3.desc">Identidad visual, aplicaciones y guías básicas.</p>
-            <ul class="service-row__includes">
-              <li data-i18n="services.svc3.b1">Logotipo, paleta y tipografías</li>
-              <li data-i18n="services.svc3.b2">Aplicaciones para redes y mockups</li>
-              <li data-i18n="services.svc3.b3">Plantillas editables</li>
-            </ul>
-          </li>
-
-          <li class="service-row reveal" data-delay="0.18s">
-            <div class="service-row__head">
-              <h3 class="service-row__name" data-i18n="services.svc4.name">Contenido Digital — Packs</h3>
-              <p class="service-row__price">
-                <span class="service-row__amount" data-i18n="services.svc4.price">Desde $200.000</span>
-                <span class="service-row__unit" data-i18n="services.svc4.unit">CLP / mes</span>
-              </p>
-            </div>
-            <p class="service-row__desc" data-i18n="services.svc4.desc">Packs mensuales de piezas para redes sociales.</p>
-            <ul class="service-row__includes">
-              <li data-i18n="services.svc4.b1">Piezas optimizadas para Instagram, TikTok y Facebook</li>
-              <li data-i18n="services.svc4.b2">Entrega editable y guía visual</li>
-            </ul>
-          </li>
-
-          <li class="service-row reveal" data-delay="0.24s">
-            <div class="service-row__head">
-              <h3 class="service-row__name" data-i18n="services.svc5.name">Soporte y Mantenimiento</h3>
-              <p class="service-row__price">
-                <span class="service-row__amount" data-i18n="services.svc5.price">Desde $60.000</span>
-                <span class="service-row__unit" data-i18n="services.svc5.unit">CLP / mes</span>
-              </p>
-            </div>
-            <p class="service-row__desc" data-i18n="services.svc5.desc">Correcciones, subida de contenido y respaldo.</p>
-            <ul class="service-row__includes">
-              <li data-i18n="services.svc5.b1">Ajustes visuales rápidos</li>
-              <li data-i18n="services.svc5.b2">Subida de contenido y copias de respaldo</li>
-            </ul>
-          </li>
-        </ol>
-
-        <div class="services-footer reveal" data-delay="0.1s">
-          <a href="#contacto" class="btn btn--outline">
-            <span data-i18n="services.cta">Conversemos sobre tu proyecto</span>
-          </a>
-        </div>
       </div>
     </section>
 
@@ -631,13 +469,13 @@
       <div class="container">
         <header class="section-header reveal">
           <span class="section-num" aria-hidden="true" data-i18n="contact.section_num">05</span>
-          <h2 id="contacto-title" class="section-title" data-i18n="contact.title">Got a project?</h2>
+          <h2 id="contacto-title" class="section-title" data-i18n="contact.title">Hiring, or building something?</h2>
         </header>
 
         <div class="contacto__layout">
 
           <div class="contacto__info reveal">
-            <p class="text-lead" data-i18n-html="contact.lead">Tell me what you are working on.<br>I reply within 24 hours.</p>
+            <p class="text-lead" data-i18n-html="contact.lead">Open to full-time remote roles and to contract work in product design and design systems.<br>Studio projects go through TT estudio. I reply within 24 hours.</p>
             <a href="mailto:jsdg.studio@gmail.com" class="contacto__email">jsdg.studio@gmail.com</a>
             <nav class="contacto__social" aria-label="Social links" data-i18n-attr="aria-label:contact.social_aria">
               <a href="https://www.linkedin.com/in/jssdg/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
@@ -654,6 +492,12 @@
                   <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
                 </svg>
                 Behance
+              </a>
+              <a href="https://www.instagram.com/jsdg.studio/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+                Instagram
               </a>
             </nav>
           </div>
@@ -673,6 +517,11 @@
               autocomplete="off"
               aria-hidden="true"
             />
+            <fieldset class="form-route">
+              <legend class="form-label" data-i18n="form.route_label">What is it about?</legend>
+              <label class="form-route__opt"><input type="radio" name="tipo" value="hire" checked /><span data-i18n="form.route_hire">Hiring me</span></label>
+              <label class="form-route__opt"><input type="radio" name="tipo" value="studio" /><span data-i18n="form.route_studio">A project with TT estudio</span></label>
+            </fieldset>
             <div class="form-group">
               <label for="nombre" class="form-label" data-i18n="form.name_label">Name</label>
               <input
@@ -750,10 +599,16 @@
             <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
           </svg>
         </a>
+        <a href="https://www.instagram.com/jsdg.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
       </nav>
     </div>
   </footer>
 
+    <!-- Project sheet: opened from the active card (deck.js) -->
   <script>
     // ── Hero video ────────────────────────────────────────────
     // The clip is 7.7 MB. Attach it only on wider viewports and when motion is
@@ -785,7 +640,7 @@
     // ── Header scroll glass ─────────────────────────────────────────────────
     const siteHeader = document.getElementById('site-header');
     window.addEventListener('scroll', () => {
-      siteHeader.classList.toggle('header--scrolled', window.scrollY > 48);
+      siteHeader.classList.toggle('header--scrolled', window.scrollY > 8);
     }, { passive: true });
 
     // ── Mobile nav toggle ───────────────────────────────────────────────────
@@ -864,6 +719,9 @@
       const nombre  = contactForm.nombre.value.trim();
       const email   = contactForm.email.value.trim();
       const mensaje = contactForm.mensaje.value.trim();
+      // The chosen route goes first in the subject, so the inbox tells the two apart.
+      const route   = contactForm.tipo.value === 'studio' ? 'Studio project' : 'Hiring';
+      contactForm.subject.value = route + ' — jsdg-portfolio';
 
       if (!nombre || !email || !mensaje) {
         setFormMsg(tf('form.error_empty'), 'error');
@@ -884,7 +742,7 @@
 
       // Hands the message to the visitor's own mail client, fully prefilled.
       const openMailDraft = () => {
-        const subject = encodeURIComponent('Portfolio enquiry — ' + nombre);
+        const subject = encodeURIComponent(route + ' — ' + nombre);
         const body    = encodeURIComponent(mensaje + '\n\n—\n' + nombre + '\n' + email);
         window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + subject + '&body=' + body;
       };
@@ -917,114 +775,6 @@
       }
     });
 
-    // ── Photo tilt — mouse / gyroscope + scroll parallax ──────────────────
-    (function () {
-      const card    = document.getElementById('tilt-card');
-      if (!card) return;
-
-      const wrap    = card.querySelector('.tilt-wrap');
-      const shine   = card.querySelector('.tilt-shine');
-      const MAX_ROT = 7;
-      const MAX_PAR = 18;
-      let   raf     = null;
-      let   entered = false;
-      let   targetX = 0, targetY = 0, currentX = 0, currentY = 0;
-      let   gyroActive = false;
-      // Neutral orientation captured on first gyro read
-      let   baseGamma = null, baseBeta = null;
-
-      const isTouchOnly = () => window.matchMedia('(hover: none)').matches;
-
-      function lerp(a, b, t) { return a + (b - a) * t; }
-
-      function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
-
-      function tick() {
-        currentX = lerp(currentX, targetX, 0.072);
-        currentY = lerp(currentY, targetY, 0.072);
-        wrap.style.transform =
-          `perspective(700px) rotateX(${currentX}deg) rotateY(${currentY}deg) scale3d(1.015,1.015,1)`;
-        shine.style.background =
-          `radial-gradient(circle at ${50 - targetY * 3}% ${50 - targetX * 3}%, rgba(255,255,255,0.09) 0%, transparent 65%)`;
-        shine.style.opacity = (entered || gyroActive) ? '1' : '0';
-        if (Math.abs(currentX - targetX) > 0.01 || Math.abs(currentY - targetY) > 0.01) {
-          raf = requestAnimationFrame(tick);
-        } else {
-          raf = null;
-        }
-      }
-
-      function schedule() {
-        if (!raf) raf = requestAnimationFrame(tick);
-      }
-
-      // ── Mouse (desktop) ────────────────────────────────────────────────────
-      card.addEventListener('mouseenter', () => {
-        if (isTouchOnly()) return;
-        entered = true; schedule();
-      });
-      card.addEventListener('mousemove', (e) => {
-        if (isTouchOnly()) return;
-        const rect = card.getBoundingClientRect();
-        const nx = (e.clientX - rect.left) / rect.width  - 0.5;
-        const ny = (e.clientY - rect.top)  / rect.height - 0.5;
-        targetY =  nx * MAX_ROT * 2;
-        targetX = -ny * MAX_ROT;
-        schedule();
-      });
-      card.addEventListener('mouseleave', () => {
-        entered = false; targetX = 0; targetY = 0; schedule();
-      });
-
-      // ── Gyroscope (mobile) ─────────────────────────────────────────────────
-      function startGyro() {
-        window.addEventListener('deviceorientation', (e) => {
-          // Capture neutral baseline on first event
-          if (baseGamma === null) {
-            baseGamma = e.gamma || 0;
-            baseBeta  = e.beta  || 0;
-          }
-          const dGamma = (e.gamma || 0) - baseGamma; // left/right tilt
-          const dBeta  = (e.beta  || 0) - baseBeta;  // forward/back tilt
-          targetY =  clamp(dGamma * 0.28, -MAX_ROT, MAX_ROT);
-          targetX = -clamp(dBeta  * 0.18, -MAX_ROT, MAX_ROT);
-          gyroActive = true;
-          schedule();
-        }, { passive: true });
-      }
-
-      // iOS 13+ requires explicit permission request on user gesture
-      if (typeof DeviceOrientationEvent !== 'undefined') {
-        if (typeof DeviceOrientationEvent.requestPermission === 'function') {
-          // iOS 13+ — show a subtle tap-to-enable button
-          const btn = document.createElement('button');
-          btn.className  = 'tilt-gyro-btn';
-          btn.textContent = window.JSDG_I18N ? window.JSDG_I18N.t(document.documentElement.lang, 'gyro.activate') : 'Enable tilt';
-          btn.setAttribute('aria-label', window.JSDG_I18N ? window.JSDG_I18N.t(document.documentElement.lang, 'gyro.activate_aria') : 'Enable gyroscope tilt effect');
-          card.appendChild(btn);
-          btn.addEventListener('click', () => {
-            DeviceOrientationEvent.requestPermission().then(state => {
-              if (state === 'granted') {
-                startGyro();
-                btn.remove();
-              }
-            }).catch(() => {});
-          }, { once: true });
-        } else {
-          // Android & older iOS — no permission needed, start always
-          startGyro();
-        }
-      }
-
-      // ── Scroll parallax ────────────────────────────────────────────────────
-      window.addEventListener('scroll', () => {
-        const rect   = card.getBoundingClientRect();
-        const center = rect.top + rect.height / 2 - window.innerHeight / 2;
-        const par    = clamp(center * 0.04, -MAX_PAR, MAX_PAR);
-        card.querySelector('.sobre-mi__photo').style.transform =
-          `translateY(${par}px)`;
-      }, { passive: true });
-    })();
   </script>
 
 </body>

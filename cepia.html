@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Work in progress: the renewed site of CePIA, the Centre for Astronomical Instrumentation at the Universidad de Concepción. A design system first, then a site with a rotatable 3D telescope and instrument diagrams." data-i18n-attr="content:case_cepia.meta_description" />
+  <title data-i18n="case_cepia.meta_title">CePIA — design system and site renewal for an astronomical instrumentation centre | Jaime Silva</title>
+
+  <link rel="canonical" href="https://jsdg-portfolio.vercel.app/cepia.html" />
+  <link rel="alternate" hreflang="en" href="https://jsdg-portfolio.vercel.app/cepia.html" />
+  <link rel="alternate" hreflang="es" href="https://jsdg-portfolio.vercel.app/cepia.html?lang=es" />
+  <link rel="alternate" hreflang="x-default" href="https://jsdg-portfolio.vercel.app/cepia.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://jsdg-portfolio.vercel.app/cepia.html" />
+  <meta property="og:site_name" content="Jaime Silva" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_CL" />
+  <meta property="og:title" content="CePIA — design system and site renewal for an astronomical instrumentation centre | Jaime Silva" data-i18n-attr="content:case_cepia.meta_title" />
+  <meta property="og:description" content="Work in progress: the renewed site of CePIA, the Centre for Astronomical Instrumentation at the Universidad de Concepción. A design system first, then a site with a rotatable 3D telescope and instrument diagrams." data-i18n-attr="content:case_cepia.meta_description" />
+  <meta property="og:image" content="https://jsdg-portfolio.vercel.app/assets/images/cases/cepia/site-home.webp" />
+  <meta property="og:image:width" content="1440" />
+  <meta property="og:image:height" content="900" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CePIA — design system and site renewal for an astronomical instrumentation centre | Jaime Silva" data-i18n-attr="content:case_cepia.meta_title" />
+  <meta name="twitter:description" content="Work in progress: the renewed site of CePIA, the Centre for Astronomical Instrumentation at the Universidad de Concepción. A design system first, then a site with a rotatable 3D telescope and instrument diagrams." data-i18n-attr="content:case_cepia.meta_description" />
+  <meta name="twitter:image" content="https://jsdg-portfolio.vercel.app/assets/images/cases/cepia/site-home.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
+
+  <link rel="stylesheet" href="styles.css?v=20261213g" />
+  <link rel="stylesheet" href="case.css?v=20261213a" />
+  <link rel="stylesheet" href="cards.css?v=20261213g" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <script src="loading.js?v=20261213a"></script>
+  <script src="i18n.js" defer></script>
+  <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-motion')</script>
+  <script src="motion.js" defer></script>
+  <script src="tilt.js?v=20261212j" defer></script>
+</head>
+<body>
+
+  <!-- ══ HEADER — same shell as archive.html; nav targets live on the home page -->
+  <header class="header" id="site-header">
+    <div class="nav container">
+      <a href="index.html" class="nav__logo" aria-label="Home — Jaime Silva" data-i18n-attr="aria-label:nav.home_aria">
+        <img src="assets/JSDG-01.svg" alt="JSDG" class="nav__logo-img" width="72" height="32" />
+      </a>
+      <nav aria-label="Main navigation" data-i18n-attr="aria-label:nav.main_aria">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html#proyectos"   class="nav__link is-active" data-i18n="nav.projects">Work</a></li>
+          <li><a href="index.html#sobre-mi"    class="nav__link" data-i18n="nav.about">About</a></li>
+          <li><a href="index.html#estudio"     class="nav__link" data-i18n="nav.studio">Studio</a></li>
+          <li><a href="index.html#experiencia" class="nav__link" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="index.html#contacto"    class="nav__link" data-i18n="nav.contact">Contact</a></li>
+          <li class="nav__lang" data-lang-toggle>
+            <button type="button" data-lang-code="en" class="lang-toggle__btn">EN</button><span class="lang-toggle__sep" aria-hidden="true">/</span><button type="button" data-lang-code="es" class="lang-toggle__btn">ES</button>
+          </li>
+        </ul>
+      </nav>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" data-i18n-attr="aria-label:nav.toggle_aria" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav__bar"></span>
+        <span class="nav__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══ MASTHEAD — same catalogue front matter as the other case pages.
+         No case number: this one is still in development. -->
+    <section class="archive-hero" aria-labelledby="case-title">
+      <div class="container">
+        <div class="archive-hero__layout">
+
+          <div class="reveal">
+            <p class="archive-hero__eyebrow" data-i18n="case_cepia.eyebrow">In development · Chile</p>
+            <h1 class="archive-hero__title" id="case-title" data-i18n="case_cepia.title">CePIA</h1>
+            <p class="archive-hero__lead" data-i18n="case_cepia.lead">The renewed site of the Centre for Astronomical Instrumentation at the Universidad de Concepción, which designs and develops instrumentation for millimetre and submillimetre astronomy. I started with the design system and drew every page from it. This is work in progress: the mockup is functional, the site is not final.</p>
+            <div class="case-hero__actions">
+              <a href="https://cepia.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                <span data-i18n="case_cepia.visit">Open the mockup</span>
+              </a>
+            </div>
+            <p class="case-hero__note" data-i18n="case_cepia.mockup_note">The mockup is not indexed by search engines while the site is in development.</p>
+          </div>
+
+          <dl class="archive-figures reveal" data-delay="0.1s">
+            <div class="archive-figure">
+              <dt class="archive-figure__label" data-i18n="case_cepia.fig_scope_label">Scope</dt>
+              <dd class="case-figure__text" data-i18n="case_cepia.fig_scope">Design system · Site</dd>
+            </div>
+            <div class="archive-figure">
+              <dt class="archive-figure__label" data-i18n="case_cepia.fig_built_label">Built with</dt>
+              <dd class="case-figure__text" data-i18n="case_cepia.fig_built">Design system · Next.js · Vercel</dd>
+            </div>
+            <div class="archive-figure">
+              <dt class="archive-figure__label" data-i18n="case_cepia.fig_status_label">Status</dt>
+              <dd class="case-figure__text" data-i18n="case_cepia.fig_status">In development</dd>
+            </div>
+            <div class="archive-figure">
+              <dt class="archive-figure__label" data-i18n="case_cepia.fig_year_label">Year</dt>
+              <dd class="archive-figure__value">2026</dd>
+            </div>
+          </dl>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ OPENING PLATE — the phone on the brand's night ground, next to the desktop home -->
+    <section class="case-open" aria-label="CePIA">
+      <div class="container container--wide">
+        <div class="case-open__grid reveal">
+          <figure class="case-media case-media--night">
+            <img src="assets/images/cases/cepia/site-home-mobile.webp" width="390" height="844" alt="CePIA home on a phone: the headline Instruments to observe the universe over a night-blue field" data-i18n-attr="alt:case_cepia.alt_mobile" />
+            <figcaption class="case-caption" data-i18n="case_cepia.cap_mobile">Home on a phone</figcaption>
+          </figure>
+          <figure class="case-media">
+            <img src="assets/images/cases/cepia/site-home.webp" width="1440" height="900" alt="CePIA home page: the headline Instruments to observe the universe beside a rotatable 3D model of the Leighton Chajnantor Telescope, with azimuth and elevation readouts" data-i18n-attr="alt:case_cepia.alt_home" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 01 DESIGN SYSTEM ═══════════════════════════════════════════════ -->
+    <section class="case-section" aria-labelledby="case-ds">
+      <div class="container">
+        <header class="case-section__head reveal">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2 class="case-section__title" id="case-ds" data-i18n="case_cepia.ds_title">Design system</h2>
+          <p class="case-section__text" data-i18n="case_cepia.ds_text">The system was drawn before the first page: 156 tokens and a palette of six brand colours, each with its own tonal ramp. Its visual language is the instrument diagram — the dish, the frequency band, the cryogenic stages — so the site looks like the work the centre does, and an elevation gauge runs down the edge of every page.</p>
+        </header>
+
+        <div class="reveal">
+          <p class="case-routes__label" data-i18n="case_cepia.palette_label">Brand palette — read from the live mockup</p>
+          <ul class="case-palette">
+            <li class="case-palette__chip" style="--chip:#f1f364"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_sun">Sun</span><span class="case-palette__hex">#f1f364</span></li>
+            <li class="case-palette__chip" style="--chip:#f58e34"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_orange">Orange</span><span class="case-palette__hex">#f58e34</span></li>
+            <li class="case-palette__chip" style="--chip:#00679d"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_blue">Blue</span><span class="case-palette__hex">#00679d</span></li>
+            <li class="case-palette__chip" style="--chip:#c2f1f0"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_aqua">Aqua</span><span class="case-palette__hex">#c2f1f0</span></li>
+            <li class="case-palette__chip" style="--chip:#f6395e"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_coral">Coral</span><span class="case-palette__hex">#f6395e</span></li>
+            <li class="case-palette__chip" style="--chip:#591db6"><span class="case-palette__swatch"></span><span class="case-palette__name" data-i18n="case_cepia.pal_violet">Violet</span><span class="case-palette__hex">#591db6</span></li>
+          </ul>
+          <div class="case-type">
+            <p class="case-routes__label" data-i18n="case_cepia.type_label" style="margin:1.25rem 0 0.75rem">Type and diagrams</p>
+            <div class="case-type__row"><span class="case-type__role" data-i18n="case_cepia.type_display">Display</span><span class="case-type__val" data-i18n="case_cepia.type_display_val">Barlow Condensed, medium weight, for headings and readouts.</span></div>
+            <div class="case-type__row"><span class="case-type__role" data-i18n="case_cepia.type_text">Text</span><span class="case-type__val" data-i18n="case_cepia.type_text_val">Barlow Semi Condensed, regular and medium, for reading.</span></div>
+            <div class="case-type__row"><span class="case-type__role" data-i18n="case_cepia.type_diagram">Diagrams</span><span class="case-type__val" data-i18n="case_cepia.type_diagram_val">Each section opens with an instrument diagram instead of a stock image.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container container--wide">
+        <p class="case-routes__label case-cepia__diaglabel reveal" data-i18n="case_cepia.diag_label">Header diagrams — labels in Spanish, as on the site</p>
+        <div class="case-cepia__diagrams reveal">
+          <figure class="case-media case-media--night">
+            <img src="assets/images/cases/cepia/diagram-dish.webp" width="660" height="480" alt="Diagram of the telescope dish: a curved profile, a 10.4 metre scale and the secondary mirror marked" data-i18n-attr="alt:case_cepia.alt_dish" loading="lazy" />
+            <figcaption class="case-caption" data-i18n="case_cepia.cap_dish">Telescope — dish geometry, 10.4 m</figcaption>
+          </figure>
+          <figure class="case-media case-media--night">
+            <img src="assets/images/cases/cepia/diagram-bands.webp" width="680" height="340" alt="Diagram of a frequency band from 30 GHz to 1 THz with the 3 mm, 1.3 mm and 0.87 mm windows marked" data-i18n-attr="alt:case_cepia.alt_bands" loading="lazy" />
+            <figcaption class="case-caption" data-i18n="case_cepia.cap_bands">Projects — frequency band, 30 GHz to 1 THz</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 02 SITE ════════════════════════════════════════════════════════ -->
+    <section class="case-section case-section--alt" aria-labelledby="case-site">
+      <div class="container">
+        <header class="case-section__head reveal">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2 class="case-section__title" id="case-site" data-i18n="case_cepia.site_title">Site</h2>
+          <p class="case-section__text" data-i18n="case_cepia.site_text">The home puts the instrument first: a 3D model of the Leighton Chajnantor Telescope that visitors drag to rotate, with azimuth and elevation read out as it moves. Below it, featured projects as a carousel and five lines of work — millimetre and submillimetre, atmosphere, collaborations, technology transfer and academics — so a researcher, a student or a partner each finds a way in.</p>
+        </header>
+      </div>
+
+      <div class="container container--wide">
+        <div class="case-site">
+          <figure class="case-media case-site__main reveal">
+            <img src="assets/images/cases/cepia/site-featured.webp" width="1440" height="900" alt="CePIA featured projects: a carousel of cards for MMICs, water vapour radiometers and an Antarctic site test, with the site facts above" data-i18n-attr="alt:case_cepia.alt_featured" loading="lazy" />
+            <figcaption class="case-caption" data-i18n="case_cepia.cap_featured">Featured projects</figcaption>
+          </figure>
+          <div class="case-site__art">
+            <figure class="case-media reveal" data-delay="0.06s">
+              <img src="assets/images/cases/cepia/site-lines.webp" width="1440" height="900" alt="CePIA lines of work: one large panel for millimetre and submillimetre receivers and four narrow panels for atmosphere, collaborations, technology transfer and academics" data-i18n-attr="alt:case_cepia.alt_lines" loading="lazy" />
+              <figcaption class="case-caption" data-i18n="case_cepia.cap_lines">Lines of work</figcaption>
+            </figure>
+            <figure class="case-media reveal" data-delay="0.12s">
+              <img src="assets/images/cases/cepia/site-lct.webp" width="1440" height="900" alt="CePIA project page for the Leighton Chajnantor Telescope, with a diagram of the 10.4 metre dish beside the title" data-i18n-attr="alt:case_cepia.alt_lct" loading="lazy" />
+              <figcaption class="case-caption" data-i18n="case_cepia.cap_lct">Project page, LCT</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ 03 METHOD ══════════════════════════════════════════════════════ -->
+    <section class="case-section" aria-labelledby="case-method">
+      <div class="container">
+        <header class="case-section__head reveal">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2 class="case-section__title" id="case-method" data-i18n="case_cepia.method_title">Method</h2>
+          <p class="case-section__text" data-i18n="case_cepia.method_text">The project runs in the order I work on every project: content, then system, then language, then pages. The design system sits second, so each page that follows is an application of it rather than a new decision.</p>
+        </header>
+
+        <div class="case-flow reveal">
+          <p class="case-flow__label" data-i18n="case_cepia.flow_label">How the project is running</p>
+          <ol class="case-flow__list">
+            <li class="case-flow__row"><span class="case-flow__step" data-i18n="case_cepia.flow_content_label">Content</span><p class="case-flow__text" data-i18n="case_cepia.flow_content">A content map first: who the centre is, its areas of knowledge, technical capabilities, publications, outreach and contact.</p></li>
+            <li class="case-flow__row"><span class="case-flow__step" data-i18n="case_cepia.flow_system_label">System</span><p class="case-flow__text" data-i18n="case_cepia.flow_system">Tokens, brand colours, type and spacing, fixed before any layout.</p></li>
+            <li class="case-flow__row"><span class="case-flow__step" data-i18n="case_cepia.flow_language_label">Language</span><p class="case-flow__text" data-i18n="case_cepia.flow_language">Instrument diagrams as the graphic language: dish, frequency band, cryostat.</p></li>
+            <li class="case-flow__row"><span class="case-flow__step" data-i18n="case_cepia.flow_pages_label">Pages</span><p class="case-flow__text" data-i18n="case_cepia.flow_pages">Home, projects, infrastructure, outreach, blog and contact, built on Next.js.</p></li>
+            <li class="case-flow__row"><span class="case-flow__step" data-i18n="case_cepia.flow_status_label">Status</span><p class="case-flow__text" data-i18n="case_cepia.flow_status">A functional mockup on Vercel, still in development and open to revision.</p></li>
+          </ol>
+        </div>
+
+        <blockquote class="case-quote case-quote--long reveal">
+          <p data-i18n="case_cepia.quote">The system came before the first page. Every screen is an application of it, not a new decision.</p>
+        </blockquote>
+
+        <dl class="case-tally case-tally--4 reveal">
+          <div class="case-tally__item"><dd class="case-tally__value">156</dd><dt class="case-tally__label" data-i18n="case_cepia.fig_tokens">Design tokens</dt></div>
+          <div class="case-tally__item"><dd class="case-tally__value">6</dd><dt class="case-tally__label" data-i18n="case_cepia.fig_colours">Brand colours</dt></div>
+          <div class="case-tally__item"><dd class="case-tally__value">5</dd><dt class="case-tally__label" data-i18n="case_cepia.fig_lines">Lines of work</dt></div>
+          <div class="case-tally__item"><dd class="case-tally__value">3</dd><dt class="case-tally__label" data-i18n="case_cepia.fig_diagrams">Header diagrams</dt></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ══ OUTRO ══════════════════════════════════════════════════════════ -->
+    <section class="archive-outro case-outro">
+      <div class="container">
+        <div class="archive-outro__inner reveal">
+          <div class="archive-outro__actions">
+            <a href="https://cepia.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+              <span data-i18n="case_cepia.visit">Open the mockup</span>
+            </a>
+            <a href="index.html#proyectos" class="archive-back">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6"/></svg>
+              <span data-i18n="archive.back">Back to the work</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ NEXT CASE ══════════════════════════════════════════════════════ -->
+    <section class="case-next" aria-labelledby="next-title">
+      <div class="container case-next__inner reveal">
+        <div class="case-next__text">
+          <p class="case-next__eyebrow" data-i18n="case.next">Next case</p>
+          <h2 class="case-next__title" id="next-title" data-i18n="project4.title">BioBioChile</h2>
+          <a href="archive.html" class="case-next__link"><span data-i18n="case.open">Open the case</span> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M19 12l-6-6M19 12l-6 6"/></svg></a>
+        </div>
+        <a class="pcard pcard--next" href="archive.html" data-tilt="8"> <span class="pcard__edge" aria-hidden="true"><span data-i18n="card4.edge"></span><span class="pcard__edge-num">05 / 05</span></span> <figure class="pcard__plate"><img src="assets/images/cards/bbcl.webp" width="640" height="719" alt="" decoding="async" /></figure> <div class="pcard__foot"> <h3 class="pcard__title" data-i18n="project4.title">BioBioChile</h3> <p class="pcard__line" data-i18n="card4.line"></p> <p class="pcard__state" data-i18n="card4.state"></p> </div> <span class="pcard__stack" data-i18n="project4.stack" hidden></span> <span class="tilt-shine" aria-hidden="true"></span> </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="footer__brand" aria-label="Back to top" data-i18n-attr="aria-label:footer.home_aria">
+        <img src="assets/JSDG-01.svg" alt="JSDG" width="52" height="24" class="footer__logo" />
+      </a>
+      <p class="footer__copy">&copy; 2026 Jaime Silva &mdash; Concepción, Chile.</p>
+      <nav class="footer__social" aria-label="Social links" data-i18n-attr="aria-label:contact.social_aria">
+        <a href="https://www.linkedin.com/in/jssdg/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001A2.5 2.5 0 0 1 4.98 3.5zM3 9h4v12H3V9zm6 0h3.8v1.64h.05c.53-.95 1.82-1.95 3.75-1.95 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.33c0-1.27-.02-2.9-1.77-2.9-1.78 0-2.05 1.39-2.05 2.81V21H9V9z"/>
+          </svg>
+        </a>
+        <a href="https://www.behance.net/jaimesilva" target="_blank" rel="noopener noreferrer" aria-label="Behance" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M58.938 41.512c-1.498 0-2.655.431-3.476 1.278-.827.845-1.342 1.995-1.553 3.45h10.04c-.109-1.549-.626-2.721-1.557-3.522-.924-.803-2.078-1.206-3.454-1.206z"/>
+            <path d="M37.047 40.939c.842-.513 1.262-1.425 1.262-2.735 0-1.447-.556-2.408-1.671-2.87-.958-.321-2.185-.487-3.672-.487h-5.79v6.863h6.583c1.352 0 2.446-.257 3.288-.771z"/>
+            <path d="M36.964 47.388c-.737-.341-1.777-.515-3.111-.527h-6.678v8.291h6.574c1.351 0 2.396-.177 3.151-.546 1.361-.678 2.043-1.969 2.043-3.885 0-1.616-.661-2.733-1.979-3.333z"/>
+            <path d="M45 0C20.147 0 0 20.147 0 45c0 24.853 20.147 45 45 45s45-20.147 45-45C90 20.147 69.853 0 45 0zm7.625 30.735h12.529v3.112H52.625v-3.112zM44.115 56.129c-.589.968-1.321 1.785-2.201 2.444-.99.761-2.163 1.283-3.511 1.562-1.352.279-2.816.42-4.393.42H20V29.445h15.025c3.787.062 6.472 1.159 8.058 3.314.951 1.322 1.423 2.907 1.423 4.751 0 1.902-.477 3.424-1.438 4.58-.534.648-1.324 1.238-2.369 1.77 1.583.579 2.784 1.492 3.587 2.748.808 1.252 1.212 2.772 1.212 4.557 0 1.846-.455 3.502-1.382 4.964zM69.994 50.084H53.769c.089 2.24.863 3.806 2.329 4.702.884.562 1.956.837 3.212.837 1.324 0 2.403-.335 3.233-1.023.453-.365.852-.879 1.197-1.529h5.947c-.156 1.323-.872 2.664-2.159 4.028-1.994 2.167-4.79 3.253-8.381 3.253-2.967 0-5.581-.916-7.85-2.742-2.262-1.832-3.398-4.804-3.398-8.927 0-3.866 1.02-6.825 3.066-8.885 2.054-2.064 4.705-3.091 7.972-3.091 1.937 0 3.683.346 5.24 1.042 1.553.697 2.836 1.793 3.847 3.3.915 1.327 1.503 2.862 1.777 4.609.195 1.984.264 3.461.236 5.391z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/jsdg.studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer__social-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // ── Header scroll glass ─────────────────────────────────────────────
+    const siteHeader = document.getElementById('site-header');
+    if (siteHeader) {
+      window.addEventListener('scroll', () => {
+        siteHeader.classList.toggle('header--scrolled', window.scrollY > 8);
+      }, { passive: true });
+    }
+
+    // ── Mobile nav toggle ───────────────────────────────────────────────
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks  = document.getElementById('nav-links');
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        const open = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!open));
+        navToggle.classList.toggle('is-open');
+        navLinks.classList.toggle('is-open');
+      });
+      navLinks.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          navToggle.setAttribute('aria-expanded', 'false');
+          navToggle.classList.remove('is-open');
+          navLinks.classList.remove('is-open');
+        });
+      });
+    }
+
+    // ── Scroll reveals ──────────────────────────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.style.transitionDelay = entry.target.dataset.delay || '0s';
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.07, rootMargin: '0px 0px -32px 0px' });
+
+    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+  </script>
+
+</body>
+</html>
