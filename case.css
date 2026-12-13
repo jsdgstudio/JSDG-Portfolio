@@ -581,3 +581,11 @@ html.has-motion .reveal.is-visible .case-tally__item:nth-child(4) { transition-d
 html.has-motion .reveal.is-visible .case-tally__item:nth-child(5) { transition-delay: .4s; }
 html.has-motion .reveal.is-visible .case-tally__item:nth-child(6) { transition-delay: .5s; }
 .case-tally__value { font-variant-numeric: tabular-nums; }
+
+/* Synaptech applications: the window leads full width, then two */
+@media (min-width: 640px) {
+  .case-synaptech__apps { grid-template-columns: 1fr 1fr; }
+  .case-synaptech__apps > :first-child { grid-column: 1 / -1; }
+}
+.case-synaptech__apps { margin-top: 1rem; }
+.case-synaptech__panel img { object-position: 30% center; }
