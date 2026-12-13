@@ -4,13 +4,14 @@
    The value is the maximum rotation in degrees (default 7). The element itself
    rotates through --rx/--ry (with unitless --tx/--ty for effects), and a
    `.tilt-shine` child gets a light at --mx/--my that follows the pointer. Pointer only (mouse and pen): touch keeps the page scrolling.
-   [data-tilt-gyro] adds the phone's orientation on Android. Off under
+   On phones every card also follows the gyroscope. Off under
    prefers-reduced-motion.
    ────────────────────────────────────────────────────────────────────────── */
 (() => {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const lerp = (a, b, t) => a + (b - a) * t;
 
+  const gyroEls = [];
   const attach = (el) => {
     if (el.__tilt) return;
     const max = parseFloat(el.dataset.tilt) || 7;
@@ -45,22 +46,55 @@
     });
     el.addEventListener('pointerleave', () => { s.on = false; s.tx = 0; s.ty = 0; el.classList.remove('is-tilting'); go(); });
 
-    // [data-tilt-gyro]: on phones that give orientation without a permission
-    // prompt (Android), the element also follows how the phone is held.
-    if ('tiltGyro' in el.dataset && typeof DeviceOrientationEvent !== 'undefined' &&
-        typeof DeviceOrientationEvent.requestPermission !== 'function') {
-      let b0 = null, g0 = null;
-      window.addEventListener('deviceorientation', (e) => {
-        if (s.on || e.gamma == null) return;
-        if (b0 === null) { b0 = e.beta; g0 = e.gamma; }
-        s.ty = Math.max(-max, Math.min(max, (e.gamma - g0) * 0.28));
-        s.tx = Math.max(-max, Math.min(max, -(e.beta - b0) * 0.18));
-        go();
-      }, { passive: true });
-    }
+    gyroEls.push({ el, s, max, go });
   };
 
-  const scan = () => document.querySelectorAll('[data-tilt]').forEach(attach);
+  // Phones: every card follows how the phone is held. One listener for all
+  // cards; only cards on screen are updated. The neutral angle drifts toward
+  // however the phone is being held, so the cards settle flat after a moment
+  // and only react to movement, like a real foil card in the hand.
+  // iOS asks for permission, which needs a tap: the first tap anywhere asks.
+  const touch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+  let watch = () => {};
+  if (touch && typeof DeviceOrientationEvent !== 'undefined') {
+    const seen = new Set();
+    const io = 'IntersectionObserver' in window
+      ? new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)))
+      : null;
+    let b0 = null, g0 = null;
+    const onTurn = (e) => {
+      if (e.gamma == null || e.beta == null) return;
+      if (b0 === null) { b0 = e.beta; g0 = e.gamma; }
+      b0 += (e.beta - b0) * 0.015;                         // slow re-centre
+      g0 += (e.gamma - g0) * 0.015;
+      const dg = e.gamma - g0, db = e.beta - b0;
+      gyroEls.forEach(({ el, s, max, go }) => {
+        if (s.on || (io && !seen.has(el))) return;
+        s.ty = Math.max(-max, Math.min(max, dg * 0.45));
+        s.tx = Math.max(-max, Math.min(max, -db * 0.3));
+        el.classList.toggle('is-tilting', Math.abs(dg) + Math.abs(db) > 1.5);
+        go();
+      });
+    };
+    // Listen right away (Android sends events with no prompt). Where the
+    // browser has requestPermission (iOS, some newer Chromium), the first tap
+    // asks too; adding the same listener twice is a no-op.
+    const listen = () => window.addEventListener('deviceorientation', onTurn, { passive: true });
+    listen();
+    if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+      window.addEventListener('touchend', () => {
+        DeviceOrientationEvent.requestPermission()
+          .then((r) => { if (r === 'granted') listen(); })
+          .catch(() => {});
+      }, { once: true, passive: true });
+    }
+    if (io) watch = () => gyroEls.forEach(({ el }) => io.observe(el));
+  }
+
+  const scan = () => {
+    document.querySelectorAll('[data-tilt]').forEach(attach);
+    watch();
+  };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
   window.JSDGTilt = { scan };
 })();
