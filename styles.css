@@ -2213,3 +2213,9 @@ html.has-motion .hero__ascii { scale: calc(1 + var(--hp) * .16); }
 /* The eyebrow breaks only between its two halves */
 .hero__eyebrow span { white-space: nowrap; }
 .hero__eyebrow { flex-wrap: wrap; column-gap: .5em; row-gap: .15rem; }
+/* The footage stays hidden until the characters start melting into it, so
+   the real frame never flashes before the transition. Safety: shown anyway
+   after 7 s if the script never runs. */
+html.has-motion .hero__video { opacity: 0; animation: heroShow 0s linear 7s forwards; }
+html.has-motion .hero.is-revealed .hero__video { opacity: 1; animation: none; }
+@keyframes heroShow { to { opacity: 1; } }

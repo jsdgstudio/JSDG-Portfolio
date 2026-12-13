@@ -14,7 +14,9 @@
   if (!video) return;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
                 (navigator.connection && navigator.connection.saveData);
-  if (still) return;
+  const hero = video.closest('.hero');
+  const reveal = () => hero && hero.classList.add('is-revealed');   // CSS keeps the footage hidden until then
+  if (still) { reveal(); return; }
 
   // Phones get the 1080 encode (0.9 MB); wider screens the full 1440 one.
   const small = window.matchMedia('(max-width: 767px)').matches && video.dataset.srcM;
@@ -138,6 +140,7 @@
     }
     // The whole layer dissolves into the footage while the glyphs step down.
     const fade = Math.min(1, Math.max(0, (age - meltStart) / MELT));
+    if (fade > 0) reveal();
     canvas.style.opacity = (1 - fade * fade * (3 - 2 * fade)).toFixed(3);
     if (fade >= 1) {                                           // done: the footage alone
       cancelAnimationFrame(raf);
