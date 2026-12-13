@@ -29,7 +29,7 @@
 
   <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
 
-  <link rel="stylesheet" href="styles.css?v=20261213g" />
+  <link rel="stylesheet" href="styles.css?v=20261213m" />
   <link rel="stylesheet" href="cards.css?v=20261213h" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,6 +39,7 @@
   <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-motion')</script>
   <script src="motion.js" defer></script>
   <script src="tilt.js?v=20261213m" defer></script>
+  <script src="hero-ascii.js?v=20261213d" defer></script>
   <script src="deck.js?v=20261213b" defer></script>
 
   <script type="application/ld+json">
@@ -121,12 +122,12 @@
     <section id="hero" class="hero" aria-label="Introduction" data-i18n-attr="aria-label:hero.aria_label">
       <video class="hero__video" autoplay muted loop playsinline aria-hidden="true"
              preload="metadata" poster="assets/images/hero-poster.webp"
-             data-src="assets/images/bg-loop.mp4"></video>
+             data-src="assets/images/bg-loop.mp4?v=2" data-src-m="assets/images/bg-loop-m.mp4"></video>
       <div class="hero__overlay" aria-hidden="true"></div>
 
       <div class="hero__inner container">
         <div class="hero__content">
-          <p class="hero__eyebrow" data-i18n="hero.eyebrow">Design Engineer · AI-Ready Design Systems</p>
+          <p class="hero__eyebrow" data-i18n-html="hero.eyebrow"><span>Design Engineer ·</span> <span>AI&#8209;Ready Design Systems</span></p>
           <h1 class="hero__title">
             <span class="hero__line" data-i18n="hero.line1">Context in.</span>
             <span class="hero__line" data-i18n="hero.line2">Agents at work.</span>
@@ -610,20 +611,6 @@
 
     <!-- Project sheet: opened from the active card (deck.js) -->
   <script>
-    // ── Hero video ────────────────────────────────────────────
-    // The clip is 7.7 MB. Attach it only on wider viewports and when motion is
-    // welcome; elsewhere the poster frame stands in and nothing is downloaded.
-    (() => {
-      const heroVideo = document.querySelector('.hero__video');
-      if (!heroVideo) return;
-      const wide     = window.matchMedia('(min-width: 768px)');
-      const stillOk  = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const saveData = navigator.connection && navigator.connection.saveData;
-      if (!wide.matches || stillOk.matches || saveData) return;
-      heroVideo.src = heroVideo.dataset.src;
-      heroVideo.play().catch(() => {});
-    })();
-
     // ── Scroll reveals ──────────────────────────────────────────────────────
     const revealEls = document.querySelectorAll('.reveal');
     const revealObserver = new IntersectionObserver((entries) => {

@@ -25,7 +25,7 @@
       'nav.lang_toggle_aria': 'Switch language',
 
       'hero.aria_label': 'Introduction',
-      'hero.eyebrow': 'Design Engineer · AI-Ready Design Systems',
+      'hero.eyebrow': '<span>Design Engineer ·</span> <span>AI&#8209;Ready Design Systems</span>',
       'hero.line1': 'Context in.',
       'hero.line2': 'Agents at work.',
       'hero.line3': 'Product out.',
@@ -539,7 +539,7 @@
       'nav.lang_toggle_aria': 'Cambiar idioma',
 
       'hero.aria_label': 'Presentación',
-      'hero.eyebrow': 'Design Engineer · Sistemas de diseño listos para IA',
+      'hero.eyebrow': '<span>Design Engineer ·</span> <span>Sistemas de diseño listos para IA</span>',
       'hero.line1': 'Contexto.',
       'hero.line2': 'Agentes.',
       'hero.line3': 'Producto.',
