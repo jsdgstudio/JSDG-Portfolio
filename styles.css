@@ -2219,3 +2219,14 @@ html.has-motion .hero__ascii { scale: calc(1 + var(--hp) * .16); }
 html.has-motion .hero__video { opacity: 0; animation: heroShow 0s linear 7s forwards; }
 html.has-motion .hero.is-revealed .hero__video { opacity: 1; animation: none; }
 @keyframes heroShow { to { opacity: 1; } }
+
+/* TT estudio site link (studio meta row + experience) */
+.estudio__site, .timeline__org-link {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(236, 232, 225, .3);
+  text-underline-offset: .25em;
+  transition: text-decoration-color var(--dur);
+}
+.estudio__site { display: inline-flex; align-items: center; gap: .35rem; }
+.estudio__site:hover, .timeline__org-link:hover { text-decoration-color: currentColor; }

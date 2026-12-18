@@ -61,6 +61,7 @@
       'studio.period': '2025 — present',
       'studio.based_label': 'Based in',
       'studio.based': 'Concepción, Chile — working remotely',
+      'studio.site_label': 'Site',
       'studio.clients_label': 'Clients',
 
       'client1.name': 'grIP Venture Collective',
@@ -581,6 +582,7 @@
       'studio.period': '2025 — presente',
       'studio.based_label': 'Base',
       'studio.based': 'Concepción, Chile — trabajo remoto',
+      'studio.site_label': 'Sitio',
       'studio.clients_label': 'Clientes',
 
       'client1.name': 'grIP Venture Collective',
