@@ -62,6 +62,7 @@
       'studio.based_label': 'Based in',
       'studio.based': 'Concepción, Chile — working remotely',
       'studio.site_label': 'Site',
+      'studio.cta': 'Visit TT estudio',
       'studio.clients_label': 'Clients',
 
       'client1.name': 'grIP Venture Collective',
@@ -583,6 +584,7 @@
       'studio.based_label': 'Base',
       'studio.based': 'Concepción, Chile — trabajo remoto',
       'studio.site_label': 'Sitio',
+      'studio.cta': 'Visita TT estudio',
       'studio.clients_label': 'Clientes',
 
       'client1.name': 'grIP Venture Collective',

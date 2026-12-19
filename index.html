@@ -29,7 +29,7 @@
 
   <link rel="icon" type="image/svg+xml" href="assets/JSDG-01.svg" />
 
-  <link rel="stylesheet" href="styles.css?v=20261218a" />
+  <link rel="stylesheet" href="styles.css?v=20261218c" />
   <link rel="stylesheet" href="cards.css?v=20261213h" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,6 +40,7 @@
   <script src="motion.js" defer></script>
   <script src="tilt.js?v=20261213m" defer></script>
   <script src="hero-ascii.js?v=20261213e" defer></script>
+  <script src="studio-field.js?v=20261219b" defer></script>
   <script src="deck.js?v=20261213b" defer></script>
 
   <script type="application/ld+json">
@@ -336,10 +337,14 @@
 
     <!-- ══ ESTUDIO ══════════════════════════════════════════════════════════ -->
     <section id="estudio" class="section section--alt" aria-labelledby="estudio-title">
+      <canvas class="studio-field" aria-hidden="true"></canvas>
       <div class="container">
         <header class="section-header reveal">
           <span class="section-num" aria-hidden="true">03</span>
           <h2 id="estudio-title" class="section-title" data-i18n="studio.title">The studio</h2>
+          <a class="studio-mark" href="https://ttestudio.amplify.app/" target="_blank" rel="noopener" aria-label="TT estudio — ttestudio.amplify.app">
+            <img src="assets/images/tt/tt-mark.webp" width="240" height="238" alt="" />
+          </a>
         </header>
 
         <div class="estudio__layout">
@@ -365,6 +370,7 @@
                 <dd><a href="https://ttestudio.amplify.app/" target="_blank" rel="noopener" class="estudio__site">ttestudio.amplify.app <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></dd>
               </div>
             </dl>
+            <a class="studio-cta" href="https://ttestudio.amplify.app/" target="_blank" rel="noopener"><span data-i18n="studio.cta">Visit TT estudio</span> <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
           </div>
 
           <div class="estudio__clients reveal" data-delay="0.1s">
